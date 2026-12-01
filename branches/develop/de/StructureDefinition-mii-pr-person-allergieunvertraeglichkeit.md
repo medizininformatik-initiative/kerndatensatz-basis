@@ -690,8 +690,26 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-perso
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "comment" : "Two-level binding to align with several specifications: the element is bound *preferred* to the IPS ValueSet, as in IPS and HL7 Europe Base (EHDS); the SNOMED CT slice is bound *extensible* to the KBV ValueSet, as in ISiK. The KBV substance codes are a subset of the IPS ValueSet.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Zweistufige Bindung zur Abstimmung mit mehreren Spezifikationen: Das Element ist *preferred* an das IPS-ValueSet gebunden, wie in IPS und HL7 Europe Base (EHDS); der SNOMED-CT-Slice ist *extensible* an das KBV-ValueSet gebunden, wie in ISiK. Die KBV-Substanzcodes sind eine Teilmenge des IPS-ValueSets."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "min" : 1,
-      "mustSupport" : true
+      "mustSupport" : true,
+      "binding" : {
+        "strength" : "preferred",
+        "valueSet" : "http://hl7.org/fhir/uv/ips/ValueSet/allergies-intolerances-uv-ips|2.0.1"
+      }
     },
     {
       "id" : "AllergyIntolerance.code.coding",
@@ -1118,7 +1136,25 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-perso
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "mustSupport" : true
+      "comment" : "Two-level binding to align with several specifications: the element is bound *preferred* to the IPS ValueSet, as in IPS and HL7 Europe Base (EHDS); the SNOMED CT slice is bound *extensible* to the KBV ValueSet, as in ISiK. A few KBV manifestation codes (e.g. loss of consciousness, low blood pressure) lie outside the IPS ValueSet; they remain valid, because the IPS binding is only preferred.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Zweistufige Bindung zur Abstimmung mit mehreren Spezifikationen: Das Element ist *preferred* an das IPS-ValueSet gebunden, wie in IPS und HL7 Europe Base (EHDS); der SNOMED-CT-Slice ist *extensible* an das KBV-ValueSet gebunden, wie in ISiK. Einige KBV-Manifestationscodes (z. B. Bewusstlosigkeit, niedriger Blutdruck) liegen außerhalb des IPS-ValueSets; sie bleiben gültig, da die IPS-Bindung nur preferred ist."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "mustSupport" : true,
+      "binding" : {
+        "strength" : "preferred",
+        "valueSet" : "http://hl7.org/fhir/uv/ips/ValueSet/allergy-reaction-uv-ips|2.0.1"
+      }
     },
     {
       "id" : "AllergyIntolerance.reaction.manifestation.coding",

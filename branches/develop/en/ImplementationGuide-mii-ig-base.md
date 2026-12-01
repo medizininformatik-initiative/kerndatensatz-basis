@@ -216,10 +216,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       }],
       "type" : "citation",
       "citation" : "Ammon, D., Kurscheidt, M., Buckow, K. et al. Arbeitsgruppe Interoperabilität: Kerndatensatz und Informationssysteme für Integration und Austausch von Daten in der Medizininformatik-Initiative. Bundesgesundheitsbl 67, 656–667 (2024). https://doi.org/10.1007/s00103-024-03888-4",
-      "url" : "https://doi.org/10.1007/s00103-024-03888-4",
-      "document" : {
-        "url" : "https://doi.org/10.1007/s00103-024-03888-4"
-      }
+      "url" : "https://doi.org/10.1007/s00103-024-03888-4"
     }
   },
   {
@@ -2410,10 +2407,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "exampleBoolean" : false
     }],
     "page" : {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-        "valueUrl" : "toc.html"
-      }],
       "nameUrl" : "toc.html",
       "title" : "Table of Contents",
       "_title" : {
@@ -2431,10 +2424,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       "generation" : "html",
       "page" : [{
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "index.html"
-        }],
         "nameUrl" : "index.html",
         "title" : "Home",
         "_title" : {
@@ -2453,10 +2442,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "guidance.html"
-        }],
         "nameUrl" : "guidance.html",
         "title" : "Guidance",
         "_title" : {
@@ -2474,10 +2459,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         },
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "researcher-guidance.html"
-          }],
           "nameUrl" : "researcher-guidance.html",
           "title" : "Guidance for Researchers",
           "_title" : {
@@ -2496,10 +2477,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "implementer-guidance.html"
-          }],
           "nameUrl" : "implementer-guidance.html",
           "title" : "Guidance for Implementers",
           "_title" : {
@@ -2518,10 +2495,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "datasets-and-descriptions.html"
-          }],
           "nameUrl" : "datasets-and-descriptions.html",
           "title" : "Datasets and Descriptions",
           "_title" : {
@@ -2540,10 +2513,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "uml-diagrams.html"
-          }],
           "nameUrl" : "uml-diagrams.html",
           "title" : "UML Diagrams",
           "_title" : {
@@ -2563,10 +2532,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "conformance.html"
-        }],
         "nameUrl" : "conformance.html",
         "title" : "Conformance",
         "_title" : {
@@ -2584,10 +2549,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         },
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "general-requirements.html"
-          }],
           "nameUrl" : "general-requirements.html",
           "title" : "General Requirements",
           "_title" : {
@@ -2606,19 +2567,11 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "must-support.html"
-          }],
           "nameUrl" : "must-support.html",
           "title" : "Must Support",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "missing-data.html"
-          }],
           "nameUrl" : "missing-data.html",
           "title" : "Handling Missing Data",
           "_title" : {
@@ -2638,10 +2591,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "profiles-and-extensions.html"
-        }],
         "nameUrl" : "profiles-and-extensions.html",
         "title" : "Profiles and Extensions",
         "_title" : {
@@ -2660,10 +2609,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "search-parameters-and-operations.html"
-        }],
         "nameUrl" : "search-parameters-and-operations.html",
         "title" : "Search Parameters and Operations",
         "_title" : {
@@ -2682,10 +2627,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "terminology.html"
-        }],
         "nameUrl" : "terminology.html",
         "title" : "Terminology",
         "_title" : {
@@ -2704,19 +2645,11 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "capability-statements.html"
-        }],
         "nameUrl" : "capability-statements.html",
         "title" : "Capability Statements",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "logical-models.html"
-        }],
         "nameUrl" : "logical-models.html",
         "title" : "Logical Models",
         "_title" : {
@@ -2735,10 +2668,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "examples.html"
-        }],
         "nameUrl" : "examples.html",
         "title" : "Examples",
         "_title" : {
@@ -2757,28 +2686,16 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "downloads.html"
-        }],
         "nameUrl" : "downloads.html",
         "title" : "Downloads",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "changes.html"
-        }],
         "nameUrl" : "changes.html",
         "title" : "Changelog",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "ballot-reconciliation.html"
-        }],
         "nameUrl" : "ballot-reconciliation.html",
         "title" : "Ballot Reconciliation 2027.0.0-ballot",
         "_title" : {
@@ -2797,10 +2714,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "ImplementationGuide-mii-ig-base.html"
-        }],
         "nameUrl" : "ImplementationGuide-mii-ig-base.html",
         "title" : "MII ImplementationGuide Resource",
         "_title" : {
@@ -2819,10 +2732,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "translationinfo.html"
-        }],
         "nameUrl" : "translationinfo.html",
         "title" : "Translation Information",
         "_title" : {
@@ -2841,10 +2750,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "metadata.html"
-        }],
         "nameUrl" : "metadata.html",
         "title" : "Metadata Overview",
         "_title" : {
@@ -2862,10 +2767,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         },
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "version-history.html"
-          }],
           "nameUrl" : "version-history.html",
           "title" : "Versioning",
           "_title" : {

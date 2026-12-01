@@ -51,11 +51,6 @@
       </coding>
     </valueCodeableConcept>
   </extension>
-  <extension url="http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod">
-    <valuePeriod>
-      <start value="2027"/>
-    </valuePeriod>
-  </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/artifact-topic">
     <valueCodeableConcept>
       <coding>
@@ -128,6 +123,11 @@
         <value value="https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"/>
       </telecom>
     </valueContactDetail>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod">
+    <valuePeriod>
+      <start value="2027"/>
+    </valuePeriod>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/modul-person/ValueSet/mii-vs-person-recordedsexorgender-snomed"/>
   <version value="2027.0.0-ballot"/>

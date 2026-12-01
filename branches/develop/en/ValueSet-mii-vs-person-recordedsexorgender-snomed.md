@@ -93,12 +93,6 @@ Enthaelt SNOMED CT Codes für das dokumentierte Geschlecht
     }
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
-    }
-  },
-  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
     "valueCodeableConcept" : {
       "coding" : [{
@@ -178,6 +172,12 @@ Enthaelt SNOMED CT Codes für das dokumentierte Geschlecht
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-person/ValueSet/mii-vs-person-recordedsexorgender-snomed",

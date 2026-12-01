@@ -43,14 +43,6 @@
       </coding>
     </valueCodeableConcept>
   </extension>
-  <extension url="http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod">
-    <valuePeriod>
-      <start value="2027"/>
-    </valuePeriod>
-  </extension>
-  <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
-    <valueDate value="2024-03-07"/>
-  </extension>
   <extension url="http://hl7.org/fhir/StructureDefinition/artifact-author">
     <valueContactDetail>
       <telecom>
@@ -107,6 +99,14 @@
         <code value="C15607"/>
       </coding>
     </valueCodeableConcept>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
+    <valueDate value="2024-03-07"/>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod">
+    <valuePeriod>
+      <start value="2027"/>
+    </valuePeriod>
   </extension>
   <url value="https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/CodeSystem/mii-cs-diagnose-lebensphase-supplement-snomed"/>
   <version value="2027.0.0-ballot"/>

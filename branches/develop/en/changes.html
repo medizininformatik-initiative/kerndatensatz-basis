@@ -271,6 +271,7 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
     <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
@@ -283,6 +284,7 @@
 
   </div>
 </div>
+
 
 
 
@@ -364,7 +366,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Added:</strong> <a href="ConceptMap-mii-cm-person-recordedsexorgender-snomed-administrative-gender.html">MII CM Person Recorded Sex or Gender SNOMED to Administrative Gender</a> — ConceptMap from the SNOMED CT codes of <a href="ValueSet-mii-vs-person-recordedsexorgender-snomed.html">MII VS Person Recorded Sex or Gender SNOMED</a> to <code class="language-plaintext highlighter-rouge">administrative-gender</code>. All relationships are qualified (<em>inexact</em>, <em>wider</em>) instead of equivalent, because recorded sex and administrative gender are different concepts. See: <a href="https://hl7germany.atlassian.net/browse/HDB-1068">HDB-1068</a></li>
   <li><strong>Added:</strong> <a href="StructureDefinition-mii-pr-person-patient.html">MII PR Person Patient</a> — documentation only: <code class="language-plaintext highlighter-rouge">Patient.birthDate</code> deliberately stays 0..1, unlike ISiK (1..1 with <code class="language-plaintext highlighter-rouge">data-absent-reason</code>); the note explains the deviation. See: <a href="https://hl7germany.atlassian.net/browse/HDB-1071">HDB-1071</a></li>
   <li><strong>Added:</strong> <a href="StructureDefinition-mii-pr-person-patient.html">MII PR Person Patient</a> — optional extension <a href="https://hl7.org/fhir/extensions/StructureDefinition-patient-sexParameterForClinicalUse.html"><code class="language-plaintext highlighter-rouge">patient-sexParameterForClinicalUse</code></a> (<code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.2.0) with Must Support on <code class="language-plaintext highlighter-rouge">value</code> (coding system and code) and <code class="language-plaintext highlighter-rouge">period</code>. Not added to the pseudonymised Patient profile or the logical model. See: <a href="https://hl7germany.atlassian.net/browse/HDB-1067">HDB-1067</a></li>
-  <li><strong>Changed:</strong> <a href="StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html">MII PR Person AllergieUnvertraeglichkeit</a> — the <em>preferred</em> IPS bindings on <code class="language-plaintext highlighter-rouge">AllergyIntolerance.code</code> and <code class="language-plaintext highlighter-rouge">AllergyIntolerance.reaction.manifestation</code> are replaced by optional slices <code class="language-plaintext highlighter-rouge">coding:snomed-ct</code> (0..1, Must Support), bound <em>extensible</em> to the KBV ValueSets <code class="language-plaintext highlighter-rouge">KBV_VS_AllergyIntolerance_Substance_SNOMED_CT</code> 1.0.0 and <code class="language-plaintext highlighter-rouge">KBV_VS_AllergyIntolerance_Manifestation_SNOMED_CT</code> 1.0.0, aligned with ISiK. The slices are not mandatory, because allergies may be documented with other codes only, for example ATC. New dependency <code class="language-plaintext highlighter-rouge">kbv.all.terminology.allergyintolerance</code> 1.0.0, which is only available on the <a href="https://terminologien.bfarm.de">BfArM ZTS</a> after accepting its download conditions. The example now uses a manifestation from the KBV ValueSet. See: <a href="https://hl7germany.atlassian.net/browse/HDB-1073">HDB-1073</a>, <a href="https://hl7germany.atlassian.net/browse/HDB-1019">HDB-1019</a></li>
+  <li><strong>Changed:</strong> <a href="StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html">MII PR Person AllergieUnvertraeglichkeit</a> — two-level bindings on <code class="language-plaintext highlighter-rouge">AllergyIntolerance.code</code> and <code class="language-plaintext highlighter-rouge">AllergyIntolerance.reaction.manifestation</code>, to align with IPS, HL7 Europe Base (EHDS) and ISiK: the elements keep their <em>preferred</em> bindings to the IPS ValueSets (as in IPS and HL7 Europe Base), and new optional slices <code class="language-plaintext highlighter-rouge">coding:snomed-ct</code> (0..1, Must Support) are bound <em>extensible</em> to the KBV ValueSets <code class="language-plaintext highlighter-rouge">KBV_VS_AllergyIntolerance_Substance_SNOMED_CT</code> 1.0.0 and <code class="language-plaintext highlighter-rouge">KBV_VS_AllergyIntolerance_Manifestation_SNOMED_CT</code> 1.0.0 (as in ISiK). The slices are not mandatory, because allergies may be documented with other codes only, for example ATC. New dependency <code class="language-plaintext highlighter-rouge">kbv.all.terminology.allergyintolerance</code> 1.0.0, which is only available on the <a href="https://terminologien.bfarm.de">BfArM ZTS</a> after accepting its download conditions. The example now uses a manifestation from the KBV ValueSet. See: <a href="https://hl7germany.atlassian.net/browse/HDB-1073">HDB-1073</a>, <a href="https://hl7germany.atlassian.net/browse/HDB-1019">HDB-1019</a></li>
   <li><strong>Added:</strong> <a href="StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html">MII PR Person AllergieUnvertraeglichkeit</a> — optional life-phase extension <code class="language-plaintext highlighter-rouge">http://fhir.de/StructureDefinition/lebensphase</code> on <code class="language-plaintext highlighter-rouge">AllergyIntolerance.onsetRange</code> and on <code class="language-plaintext highlighter-rouge">AllergyIntolerance.extension:abatement.valueRange</code> (<code class="language-plaintext highlighter-rouge">allergyintolerance-abatement</code>), with Must Support on the Range and the extension's coding, consistent with the Condition profile. Not breaking, because the profile is new in <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code>. See: <a href="https://hl7germany.atlassian.net/browse/HDB-1072">HDB-1072</a></li>
   <li><strong>Added:</strong> <a href="StructureDefinition-mii-pr-person-patient.html">MII PR Person Patient</a>, <a href="StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html">MII PR Fall Kontakt mit einer Gesundheitseinrichtung</a> — documentation only: new section "Mother and Newborn" on the mother–child relationship (<code class="language-plaintext highlighter-rouge">RelatedPerson</code>, <code class="language-plaintext highlighter-rouge">MTH</code>), the optional <code class="language-plaintext highlighter-rouge">Encounter.partOf</code> from the newborn's to the mother's delivery encounter with a traversal rule, conditional newborn billing cases, multiple pregnancy and multiple birth (<code class="language-plaintext highlighter-rouge">multipleBirth[x]</code>, twin example) and the HL7 v2 mapping. See: <a href="https://hl7germany.atlassian.net/browse/HDB-1035">HDB-1035</a>, <a href="https://hl7germany.atlassian.net/browse/HDB-1036">HDB-1036</a></li>
   <li><strong>Changed:</strong> <a href="StructureDefinition-mii-lm-person.html">MII LM Person</a> — <code class="language-plaintext highlighter-rouge">Name.Praefix</code> is now a BackboneElement with the child elements <code class="language-plaintext highlighter-rouge">Wert</code> (the prefix) and <code class="language-plaintext highlighter-rouge">ArtdesPraefixes</code> (its type), because a primitive <code class="language-plaintext highlighter-rouge">string</code> element cannot have child elements. See: <a href="https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/96">#96</a></li>
@@ -777,7 +779,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/en">Medical Informatics Initiative (MII)</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Nov 23, 2026 12:01+0000">2026-11-23</span>
+          Generated <span title="Tue, Dec 1, 2026 11:30+0000">2026-12-01</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -800,10 +802,23 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>
