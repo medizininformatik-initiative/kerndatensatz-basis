@@ -456,9 +456,8 @@ MII PR Person Vitalstatus
 <ul>
   <li>Dokumentation des Vitalstatus (lebend/verstorben) einer PatientIn zu bestimmten Zeitpunkten</li>
   <li>Nachverfolgung des letzten bekannten Lebenszeitpunktes für PatientInnen in klinischen und Forschungskontexten</li>
-  <li>Erfassung von Vitalstatus-Observationen bei jeder Krankenhausaufnahme und Entlassung</li>
+  <li>Erfassung des letzten bekannten Lebendzeitpunkts, z. B. anlässlich von Aufnahme, Entlassung oder ambulantem Kontakt</li>
   <li>Unterstützung von Mortalitätsanalysen und Überlebensstudien in Forschungsanwendungen</li>
-  <li>Pflege der Vitalstatus-Historie durch mehrere Observation-Instanzen über die Zeit</li>
 </ul>
 
 <h3 id="profilspezifische-implementierungshinweise">Profilspezifische Implementierungshinweise</h3>
@@ -467,16 +466,17 @@ MII PR Person Vitalstatus
 
 <h4 id="anforderungen-an-observation-instanzen">Anforderungen an Observation-Instanzen</h4>
 
-<p><strong>Mehrere Observationen:</strong></p>
+<p><strong>Letzter Status oder Historie:</strong></p>
 <ul>
-  <li>Für jede Beobachtung/Angabe des Vitalstatus einer PatientIn <strong>MUSS</strong> eine <strong>neue</strong> Observation-Instanz erzeugt werden</li>
-  <li>Alle Observation-Instanzen <strong>MÜSSEN</strong> <code class="language-plaintext highlighter-rouge">status='final'</code> haben</li>
   <li>Jede Instanz repräsentiert eine zeitpunktbezogene Aussage über den Vitalstatus der PatientIn</li>
+  <li>Alle Observation-Instanzen <strong>MÜSSEN</strong> <code class="language-plaintext highlighter-rouge">status='final'</code> haben</li>
+  <li>Für PatientInnen ohne bekannten Tod benötigen Überlebenszeitanalysen (z. B. Kaplan-Meier) nur den <strong>letzten bekannten Lebendzeitpunkt</strong>. Datenintegrationszentren <strong>KÖNNEN</strong> daher je PatientIn nur die jüngste Vitalstatus-Observation vorhalten: Sie wird aktualisiert, sobald ein neuerer Zeitpunkt bekannt wird, oder ältere, automatisch erzeugte Instanzen werden gelöscht. Eine Historie aus mehreren Instanzen <strong>KANN</strong> weiterhin geführt werden.</li>
+  <li>Das Fehlen von <code class="language-plaintext highlighter-rouge">Patient.deceased[x]</code> bedeutet <strong>nicht</strong>, dass die PatientIn lebt. Die Vitalstatus-Observation hält fest, wann die PatientIn nachweislich gelebt hat.</li>
 </ul>
 
 <p><strong>Häufigkeit der Dokumentation:</strong></p>
 <ul>
-  <li>Der Vitalstatus ("letzter bekannter Lebenszeitpunkt") <strong>SOLL</strong> mindestens bei jeder Aufnahme/Entlassung anlassbezogen als Observation erstellt werden</li>
+  <li>Der Vitalstatus ("letzter bekannter Lebenszeitpunkt") <strong>SOLL</strong> erstellt oder aktualisiert werden, sobald ein neuer gesicherter Lebendzeitpunkt bekannt wird, z. B. bei Aufnahme, Entlassung oder einem ambulanten Kontakt</li>
   <li>Die Häufigkeit der Erhebung ist ansonsten nicht weiter geregelt und kann variieren</li>
   <li>Die Quelldaten sind oft nur schwer zu erschließen und erfordern möglicherweise manuelle Recherche (z.B. Kontaktaufnahme, öffentliche Informationen wie Todesanzeigen)</li>
 </ul>
@@ -761,7 +761,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Annotation">Annotation</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Hinweis<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // ff99a87e-005a-482d-9b7f-7e13923c66e3
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 15a1b7f7-2387-445c-9d3b-dd62e8951dee
 document.getElementById('cbmii-pr-person-vitalstatusK-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-person-vitalstatusK'), 'binding', document.getElementById('cbmii-pr-person-vitalstatusK-binding').checked, document.getElementById('ppmii-pr-person-vitalstatusK'));
 document.getElementById('cbmii-pr-person-vitalstatusK-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1187,7 +1187,7 @@ filterDesc(document.getElementById('mii-pr-person-vitalstatusK'), 'obligation', 
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceStrikeout"></span><span class="xhtPieceStrikeout xhtPieceDeEmphasized">0</span><span class="xhtPieceStrikeout">..</span><span class="xhtPieceStrikeout">0</span></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceItalic xhtPieceDeEmphasized">Component results</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // ff99a87e-005a-482d-9b7f-7e13923c66e3
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 15a1b7f7-2387-445c-9d3b-dd62e8951dee
 document.getElementById('cbmii-pr-person-vitalstatusD-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-person-vitalstatusD'), 'binding', document.getElementById('cbmii-pr-person-vitalstatusD-binding').checked, document.getElementById('ppmii-pr-person-vitalstatusD'));
 document.getElementById('cbmii-pr-person-vitalstatusD-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1695,7 +1695,7 @@ The type is the Canonical URL of Resource Definition that is the type this refer
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="http://hl7.org/fhir/R4/documentreference.html">DocumentReference</a> | <a href="http://hl7.org/fhir/R4/imagingstudy.html">ImagingStudy</a> | <a href="http://hl7.org/fhir/R4/media.html">Media</a> | <a href="http://hl7.org/fhir/R4/questionnaireresponse.html">QuestionnaireResponse</a> | <a href="http://hl7.org/fhir/R4/observation.html">Observation</a> | <a href="http://hl7.org/fhir/R4/molecularsequence.html">MolecularSequence</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">Related measurements the observation is made from<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // ff99a87e-005a-482d-9b7f-7e13923c66e3
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 15a1b7f7-2387-445c-9d3b-dd62e8951dee
 document.getElementById('cbmii-pr-person-vitalstatusS-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-person-vitalstatusS'), 'binding', document.getElementById('cbmii-pr-person-vitalstatusS-binding').checked, document.getElementById('ppmii-pr-person-vitalstatusS'));
 document.getElementById('cbmii-pr-person-vitalstatusS-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -2468,7 +2468,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Annotation">Annotation</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Hinweis<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // ff99a87e-005a-482d-9b7f-7e13923c66e3
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 15a1b7f7-2387-445c-9d3b-dd62e8951dee
 document.getElementById('cbmii-pr-person-vitalstatusKA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-person-vitalstatusKA'), 'binding', document.getElementById('cbmii-pr-person-vitalstatusKA-binding').checked, document.getElementById('ppmii-pr-person-vitalstatusKA'));
 document.getElementById('cbmii-pr-person-vitalstatusKA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -2893,7 +2893,7 @@ filterDesc(document.getElementById('mii-pr-person-vitalstatusKA'), 'obligation',
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceStrikeout"></span><span class="xhtPieceStrikeout xhtPieceDeEmphasized">0</span><span class="xhtPieceStrikeout">..</span><span class="xhtPieceStrikeout">0</span></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceItalic xhtPieceDeEmphasized">Component results</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // ff99a87e-005a-482d-9b7f-7e13923c66e3
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 15a1b7f7-2387-445c-9d3b-dd62e8951dee
 document.getElementById('cbmii-pr-person-vitalstatusDA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-person-vitalstatusDA'), 'binding', document.getElementById('cbmii-pr-person-vitalstatusDA-binding').checked, document.getElementById('ppmii-pr-person-vitalstatusDA'));
 document.getElementById('cbmii-pr-person-vitalstatusDA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -3398,7 +3398,7 @@ The type is the Canonical URL of Resource Definition that is the type this refer
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="http://hl7.org/fhir/R4/documentreference.html">DocumentReference</a> | <a href="http://hl7.org/fhir/R4/imagingstudy.html">ImagingStudy</a> | <a href="http://hl7.org/fhir/R4/media.html">Media</a> | <a href="http://hl7.org/fhir/R4/questionnaireresponse.html">QuestionnaireResponse</a> | <a href="http://hl7.org/fhir/R4/observation.html">Observation</a> | <a href="http://hl7.org/fhir/R4/molecularsequence.html">MolecularSequence</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">Related measurements the observation is made from<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // ff99a87e-005a-482d-9b7f-7e13923c66e3
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 15a1b7f7-2387-445c-9d3b-dd62e8951dee
 document.getElementById('cbmii-pr-person-vitalstatusSA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-person-vitalstatusSA'), 'binding', document.getElementById('cbmii-pr-person-vitalstatusSA-binding').checked, document.getElementById('ppmii-pr-person-vitalstatusSA'));
 document.getElementById('cbmii-pr-person-vitalstatusSA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -4037,7 +4037,7 @@ Summary
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/en">Medical Informatics Initiative (MII)</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Tue, Dec 1, 2026 11:30+0000">2026-12-01</span>
+          Erstellt <span title="Mon, Dec 7, 2026 13:59+0000">2026-12-07</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

@@ -657,8 +657,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <tr>
       <td><a href="https://hl7germany.atlassian.net/browse/HDB-1021">HDB-1021</a></td>
       <td>Vitalstatus</td>
-      <td>No change. Vitalstatus is deliberately not derived from VitalSignDE: it records whether a patient is alive, deceased or unknown (LOINC 67162-8, category <code class="language-plaintext highlighter-rouge">survey</code>), not a measured vital sign, and deriving it would force <code class="language-plaintext highlighter-rouge">category = vital-signs</code>.</td>
-      <td>Rejected</td>
+      <td>No derivation from VitalSignDE: Vitalstatus records whether a patient is alive, deceased or unknown (LOINC 67162-8, category <code class="language-plaintext highlighter-rouge">survey</code>), not a measured vital sign, and deriving it would force <code class="language-plaintext highlighter-rouge">category = vital-signs</code>. Following the <a href="https://mii.zulipchat.com/#narrow/channel/430086-MII-Kerndatensatz/topic/Profil.20Vitalstatus">discussion on Zulip</a>, the profile page now allows keeping only the latest Vital Status Observation per patient (update, or delete older automatically generated instances) instead of requiring a new instance for each assessment, and states that a missing <code class="language-plaintext highlighter-rouge">Patient.deceased[x]</code> does not mean the patient is alive.</td>
+      <td>Rejected (derivation) · Accepted (docs)</td>
       <td>no</td>
     </tr>
     <tr>
@@ -763,7 +763,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/en">Medical Informatics Initiative (MII)</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Tue, Dec 1, 2026 11:30+0000">2026-12-01</span>
+          Generated <span title="Mon, Dec 7, 2026 13:59+0000">2026-12-07</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

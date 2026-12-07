@@ -18,9 +18,8 @@ Vitalstatus einer Patientin oder eines Patienten.
 
 * Dokumentation des Vitalstatus (lebend/verstorben) einer PatientIn zu bestimmten Zeitpunkten
 * Nachverfolgung des letzten bekannten Lebenszeitpunktes für PatientInnen in klinischen und Forschungskontexten
-* Erfassung von Vitalstatus-Observationen bei jeder Krankenhausaufnahme und Entlassung
+* Erfassung des letzten bekannten Lebendzeitpunkts, z. B. anlässlich von Aufnahme, Entlassung oder ambulantem Kontakt
 * Unterstützung von Mortalitätsanalysen und Überlebensstudien in Forschungsanwendungen
-* Pflege der Vitalstatus-Historie durch mehrere Observation-Instanzen über die Zeit
 
 ### Profilspezifische Implementierungshinweise
 
@@ -28,15 +27,16 @@ Dieser Abschnitt enthält detaillierte Implementierungshinweise für das MII-Vit
 
 #### Anforderungen an Observation-Instanzen
 
-**Mehrere Observationen:**
+**Letzter Status oder Historie:**
 
-* Für jede Beobachtung/Angabe des Vitalstatus einer PatientIn **MUSS** eine **neue** Observation-Instanz erzeugt werden
-* Alle Observation-Instanzen **MÜSSEN** `status='final'` haben
 * Jede Instanz repräsentiert eine zeitpunktbezogene Aussage über den Vitalstatus der PatientIn
+* Alle Observation-Instanzen **MÜSSEN** `status='final'` haben
+* Für PatientInnen ohne bekannten Tod benötigen Überlebenszeitanalysen (z. B. Kaplan-Meier) nur den **letzten bekannten Lebendzeitpunkt**. Datenintegrationszentren **KÖNNEN** daher je PatientIn nur die jüngste Vitalstatus-Observation vorhalten: Sie wird aktualisiert, sobald ein neuerer Zeitpunkt bekannt wird, oder ältere, automatisch erzeugte Instanzen werden gelöscht. Eine Historie aus mehreren Instanzen **KANN** weiterhin geführt werden.
+* Das Fehlen von `Patient.deceased[x]` bedeutet **nicht**, dass die PatientIn lebt. Die Vitalstatus-Observation hält fest, wann die PatientIn nachweislich gelebt hat.
 
 **Häufigkeit der Dokumentation:**
 
-* Der Vitalstatus ("letzter bekannter Lebenszeitpunkt") **SOLL** mindestens bei jeder Aufnahme/Entlassung anlassbezogen als Observation erstellt werden
+* Der Vitalstatus ("letzter bekannter Lebenszeitpunkt") **SOLL** erstellt oder aktualisiert werden, sobald ein neuer gesicherter Lebendzeitpunkt bekannt wird, z. B. bei Aufnahme, Entlassung oder einem ambulanten Kontakt
 * Die Häufigkeit der Erhebung ist ansonsten nicht weiter geregelt und kann variieren
 * Die Quelldaten sind oft nur schwer zu erschließen und erfordern möglicherweise manuelle Recherche (z.B. Kontaktaufnahme, öffentliche Informationen wie Todesanzeigen)
 
