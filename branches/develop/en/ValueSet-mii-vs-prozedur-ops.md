@@ -10,10 +10,10 @@
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/mii-vs-prozedur-ops | *Version*:2027.0.0-ballot |
 | Active as of 2026-09-01 | *Computable Name*:MII_VS_Prozedur_OPS |
-| **Copyright/Legal**: WHO, BfArM 1994 - 2025 - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM). | |
+| **Copyright/Legal**: WHO, BfArM - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM). | |
 
  
-Enthaelt OPS-Codes der aller verfügbarer Versionen 
+Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der OPS (ab 2010). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt. 
 
  **References** 
 
@@ -181,7 +181,7 @@ Enthaelt OPS-Codes der aller verfügbarer Versionen
       "value" : "https://www.medizininformatik-initiative.de/en"
     }]
   }],
-  "description" : "Enthaelt OPS-Codes der aller verfügbarer Versionen",
+  "description" : "Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der OPS (ab 2010). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -190,7 +190,7 @@ Enthaelt OPS-Codes der aller verfügbarer Versionen
     }]
   }],
   "purpose" : "Define OPS codes allowed for procedure coding.",
-  "copyright" : "WHO, BfArM 1994 - 2025 - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM).",
+  "copyright" : "WHO, BfArM - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM).",
   "compose" : {
     "include" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/ops",

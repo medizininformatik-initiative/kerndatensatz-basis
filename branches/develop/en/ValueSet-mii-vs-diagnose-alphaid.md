@@ -10,10 +10,10 @@
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-alphaid | *Version*:2027.0.0-ballot |
 | Active as of 2026-09-01 | *Computable Name*:MII_VS_Diagnose_AlphaID |
-| **Copyright/Legal**: WHO, BfArM 1994 - 2025 - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM). | |
+| **Copyright/Legal**: WHO, BfArM - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM). | |
 
  
-Enthaelt Alpha-ID-Codes der aller verfügbarer Versionen 
+Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der Alpha-ID (ab 2018). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt. 
 
  **References** 
 
@@ -181,7 +181,7 @@ Enthaelt Alpha-ID-Codes der aller verfügbarer Versionen
       "value" : "https://www.medizininformatik-initiative.de/en"
     }]
   }],
-  "description" : "Enthaelt Alpha-ID-Codes der aller verfügbarer Versionen",
+  "description" : "Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der Alpha-ID (ab 2018). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -190,7 +190,7 @@ Enthaelt Alpha-ID-Codes der aller verfügbarer Versionen
     }]
   }],
   "purpose" : "Define Alpha-ID codes allowed for diagnosis coding in the MII Diagnosis module.",
-  "copyright" : "WHO, BfArM 1994 - 2025 - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM).",
+  "copyright" : "WHO, BfArM - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM).",
   "compose" : {
     "include" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/alpha-id",

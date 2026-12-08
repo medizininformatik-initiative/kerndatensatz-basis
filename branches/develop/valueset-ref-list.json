@@ -123,8 +123,8 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "ConceptMap-mii-cm-person-recordedsexorgender-snomed-administrative-gender.html" : "MII CM Person Recorded Sex or Gender SNOMED to Administrative Gender",
     "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "ConceptMap-mii-cm-person-recordedsexorgender-snomed-administrative-gender.html" : "MII CM Person Recorded Sex or Gender SNOMED to Administrative Gender",
     "StructureDefinition-mii-lm-person.html" : "MII LM Person"
   },
   {
@@ -139,8 +139,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.133"],
     "uses" : {
     },
-    "StructureDefinition-mii-lm-person.html" : "MII LM Person",
-    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance"
+    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance",
+    "StructureDefinition-mii-lm-person.html" : "MII LM Person"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/allergy-intolerance-criticality",
@@ -154,8 +154,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.129"],
     "uses" : {
     },
-    "StructureDefinition-mii-lm-person.html" : "MII LM Person",
-    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance"
+    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance",
+    "StructureDefinition-mii-lm-person.html" : "MII LM Person"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/allergy-intolerance-type",
@@ -169,8 +169,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.131"],
     "uses" : {
     },
-    "StructureDefinition-mii-lm-person.html" : "MII LM Person",
-    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance"
+    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance",
+    "StructureDefinition-mii-lm-person.html" : "MII LM Person"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/allergyintolerance-clinical",
@@ -184,8 +184,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.1372"],
     "uses" : {
     },
-    "StructureDefinition-mii-lm-person.html" : "MII LM Person",
-    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance"
+    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance",
+    "StructureDefinition-mii-lm-person.html" : "MII LM Person"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/allergyintolerance-code",
@@ -213,8 +213,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.1370"],
     "uses" : {
     },
-    "StructureDefinition-mii-lm-person.html" : "MII LM Person",
-    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance"
+    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance",
+    "StructureDefinition-mii-lm-person.html" : "MII LM Person"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/clinical-findings",
@@ -269,8 +269,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.135"],
     "uses" : {
     },
-    "StructureDefinition-mii-lm-person.html" : "MII LM Person",
-    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance"
+    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance",
+    "StructureDefinition-mii-lm-person.html" : "MII LM Person"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/route-codes",
@@ -284,8 +284,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.98"],
     "uses" : {
     },
-    "StructureDefinition-mii-lm-person.html" : "MII LM Person",
-    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance"
+    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance",
+    "StructureDefinition-mii-lm-person.html" : "MII LM Person"
   },
   {
     "url" : "http://hl7.org/fhir/uv/ips/ValueSet/allergies-intolerances-uv-ips",
@@ -385,7 +385,7 @@
     "status" : "active",
     "name" : "MII_VS_Diagnose_AlphaID",
     "title" : "MII VS Diagnose Alpha-ID",
-    "description" : "Enthaelt Alpha-ID-Codes der aller verfügbarer Versionen",
+    "description" : "Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der Alpha-ID (ab 2018). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt.",
     "systems" : ["http://fhir.de/CodeSystem/bfarm/alpha-id"],
     "uses" : {
     },
@@ -409,7 +409,7 @@
     "status" : "active",
     "name" : "MII_VS_Diagnose_ICD10GM",
     "title" : "MII VS Diagnose ICD-10-GM",
-    "description" : "Enthaelt ICD-10-GM-Codes der aller verfügbarer Versionen",
+    "description" : "Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der ICD-10-GM (ab 2009). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt.",
     "systems" : ["http://fhir.de/CodeSystem/bfarm/icd-10-gm"],
     "uses" : {
     },
@@ -494,7 +494,7 @@
     "status" : "active",
     "name" : "MII_VS_Prozedur_OPS",
     "title" : "MII VS Prozedur OPS",
-    "description" : "Enthaelt OPS-Codes der aller verfügbarer Versionen",
+    "description" : "Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der OPS (ab 2010). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt.",
     "systems" : ["http://fhir.de/CodeSystem/bfarm/ops"],
     "uses" : {
     },
@@ -522,8 +522,8 @@
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-mii-ex-prozedur-durchfuehrungsabsicht.html" : "MII EX Prozedur Durchführungsabsicht",
-    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure"
+    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
+    "StructureDefinition-mii-ex-prozedur-durchfuehrungsabsicht.html" : "MII EX Prozedur Durchführungsabsicht"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-sct",
@@ -547,7 +547,7 @@
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "ConceptMap-mii-cm-person-recordedsexorgender-snomed-administrative-gender.html" : "MII CM Person Recorded Sex or Gender SNOMED to Administrative Gender",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "ConceptMap-mii-cm-person-recordedsexorgender-snomed-administrative-gender.html" : "MII CM Person Recorded Sex or Gender SNOMED to Administrative Gender"
   }]
 }

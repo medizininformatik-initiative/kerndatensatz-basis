@@ -48,6 +48,8 @@ Compared to previous versions, the Krankenversicherten-ID in `Patient.identifier
 
 Use the code `KVZ10` from `http://fhir.de/CodeSystem/identifier-type-de-basis` as `Identifier.type`. The codes `GKV` and `PKV` have retired status. See constraint **kvid-2** in the profile [IdentifierKvid10](https://simplifier.net/packages/de.basisprofil.r4/1.5.4/files/2879564) in the German FHIR Base Profiles.
 
+**Numbers that are not a KVID:** The warning **kvid-1** (also from `IdentifierKvid10`) checks that the unchangeable part of the KVID has 10 characters and starts with an uppercase letter. Older or insurer-specific numbers, for example contract numbers of private insurers, are not a KVID and **SHOULD NOT** be given in `Patient.identifier:versichertenId`; they **MAY** be given as another `Patient.identifier` with the insurer's own `system`. The warning therefore points to a number that does not belong in this slice ([#93](https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/93)).
+
 #### Patient Name
 
 Patient names follow the [German Base Profile for HumanName](https://ig.fhir.de/basisprofile-de/1.5.4/ig-markdown-Ressourcen-Patient-Name.html):

@@ -58,10 +58,10 @@ These define sets of codes used by systems conforming to this implementation gui
 
 | | |
 | :--- | :--- |
-| [ MII VS Diagnose Alpha-ID  ](ValueSet-mii-vs-diagnose-alphaid.md) | Enthaelt Alpha-ID-Codes der aller verfügbarer Versionen |
+| [ MII VS Diagnose Alpha-ID  ](ValueSet-mii-vs-diagnose-alphaid.md) | Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der Alpha-ID (ab 2018). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt. |
 | [ MII VS Diagnose BodyStructure SNOMED  ](ValueSet-mii-vs-diagnose-bodystructure-snomed.md) | Enthaelt alle SNOMED Body structure codes |
 | [ MII VS Diagnose Diagnose-Codes SNOMED  ](ValueSet-mii-vs-diagnose-diagnosecodes-snomed.md) | Enthaelt alle SNOMED Clinical finding, Event und Situation with explicit context codes |
-| [ MII VS Diagnose ICD-10-GM  ](ValueSet-mii-vs-diagnose-icd10gm.md) | Enthaelt ICD-10-GM-Codes der aller verfügbarer Versionen |
+| [ MII VS Diagnose ICD-10-GM  ](ValueSet-mii-vs-diagnose-icd10gm.md) | Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der ICD-10-GM (ab 2009). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt. |
 | [ MII VS Diagnose Orphanet  ](ValueSet-mii-vs-diagnose-orphanet.md) | Enthaelt alle Orpha-Kennnummern (ORPHAcodes) |
 | [ MII VS Fall Diagnosis Use  ](ValueSet-mii-vs-fall-diagnosis-use.md) | Diagnosetyp |
 | [ MII VS Fall Identifier Type Codes  ](ValueSet-mii-vs-fall-identifier-type-codes.md) | A coded type for an identifier that can be used to determine which identifier to use for a specific purpose. |
@@ -70,7 +70,7 @@ These define sets of codes used by systems conforming to this implementation gui
 | [ MII VS Person Recorded Sex or Gender SNOMED  ](ValueSet-mii-vs-person-recordedsexorgender-snomed.md) | Enthaelt SNOMED CT Codes für das dokumentierte Geschlecht |
 | [ MII VS Person Vitalstatus  ](ValueSet-mii-vs-person-vitalstatus.md) | Enthält alle Werte, die den Vitalstatus einer Person beschreiben. |
 | [ MII VS Prozedur Durchführungsabsicht [SNOMED CT]  ](ValueSet-mii-vs-prozedur-durchfuehrungsabsicht-snomedct.md) | Durchführungsabsicht / Intention mit der Prozedur ausgeführt wird |
-| [ MII VS Prozedur OPS  ](ValueSet-mii-vs-prozedur-ops.md) | Enthaelt OPS-Codes der aller verfügbarer Versionen |
+| [ MII VS Prozedur OPS  ](ValueSet-mii-vs-prozedur-ops.md) | Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der OPS (ab 2010). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt. |
 | [ MII VS Prozedur OPS Kategorien [SNOMED CT]  ](ValueSet-mii-vs-prozedur-opskategorien-snomedct.md) | Enthaelt alle SNOMED CT Codes für ein Mapping der OPS Klassentitel |
 | [ MII VS Prozedur Prozeduren [SNOMED CT]  ](ValueSet-mii-vs-prozedur-prozeduren-snomedct.md) | Enthaelt alle SNOMED CT Procedure Codes |
 

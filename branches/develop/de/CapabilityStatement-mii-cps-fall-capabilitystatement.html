@@ -490,8 +490,14 @@ Searches on <code>Encounter.serviceProvider</code>. For further details see <a h
 </div></td></tr><tr><td><b>SHALL</b></td><td><a href="http://hl7.org/fhir/R4/encounter.html#search">part-of</a></td><td><code>reference</code></td><td><div><p><strong>Example:</strong>
 <code>GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD</code>
 <code>GET [base]/Encounter?part-of=DHPYT7SPS2RNMVLD</code></p>
+<p><strong>Retrieving a whole encounter hierarchy:</strong>
+Below a facility contact (Einrichtungskontakt), the department contacts and, via a chained search, the care unit contacts:
+<code>GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD</code>
+<code>GET [base]/Encounter?part-of:Encounter.part-of=Encounter/DHPYT7SPS2RNMVLD</code>
+Above a care unit contact (Versorgungsstellenkontakt), one level per request:
+<code>GET [base]/Encounter?_id=DHPYT7SPBO7ZVNCG&amp;_include=Encounter:part-of</code></p>
 <p><strong>Notes:</strong>
-Searches on <code>Encounter.partOf</code>. For further details see <a href="https://hl7.org/fhir/R4/search.html#reference">FHIR core specification</a>.</p>
+Searches on <code>Encounter.partOf</code>. For further details see <a href="https://hl7.org/fhir/R4/search.html#reference">FHIR core specification</a>. Servers that support the optional <code>:iterate</code> modifier can return a hierarchy in one request (<code>_revinclude:iterate=Encounter:part-of</code> downwards, <code>_include:iterate=Encounter:part-of</code> upwards); Blaze 1.14.0 ignores <code>:iterate</code> without an error and returns only the matched Encounter. Only literal references (<code>partOf.reference</code>) can be followed this way; logical references (<code>partOf.identifier</code>) cannot.</p>
 </div></td></tr><tr><td><b>SHALL</b></td><td><a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0-ballot/SearchParameter-mii-sp-meta-encounter-servicetype.html">service-type</a></td><td><code>token</code></td><td><div><p><strong>Example:</strong>
 <code>GET [base]/Encounter?service-type=http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel|1500</code>
 <code>GET [base]/Encounter?service-type=1500</code></p>
@@ -547,7 +553,7 @@ Searches on <code>Encounter.account</code>. Use the <code>:identifier</code> mod
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/en">Medical Informatics Initiative (MII)</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Dec 7, 2026 13:59+0000">2026-12-07</span>
+          Erstellt <span title="Tue, Dec 8, 2026 11:29+0000">2026-12-08</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

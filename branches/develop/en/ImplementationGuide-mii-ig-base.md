@@ -2149,7 +2149,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ValueSet/mii-vs-diagnose-alphaid"
       },
       "name" : "MII VS Diagnose Alpha-ID",
-      "description" : "Enthaelt Alpha-ID-Codes der aller verfügbarer Versionen",
+      "description" : "Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der Alpha-ID (ab 2018). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt.",
       "exampleBoolean" : false
     },
     {
@@ -2197,7 +2197,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ValueSet/mii-vs-diagnose-icd10gm"
       },
       "name" : "MII VS Diagnose ICD-10-GM",
-      "description" : "Enthaelt ICD-10-GM-Codes der aller verfügbarer Versionen",
+      "description" : "Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der ICD-10-GM (ab 2009). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt.",
       "exampleBoolean" : false
     },
     {
@@ -2341,7 +2341,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "reference" : "ValueSet/mii-vs-prozedur-ops"
       },
       "name" : "MII VS Prozedur OPS",
-      "description" : "Enthaelt OPS-Codes der aller verfügbarer Versionen",
+      "description" : "Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der OPS (ab 2010). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt.",
       "exampleBoolean" : false
     },
     {

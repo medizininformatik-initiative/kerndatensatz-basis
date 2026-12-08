@@ -10,10 +10,10 @@
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm | *Version*:2027.0.0-ballot |
 | Active as of 2026-09-01 | *Computable Name*:MII_VS_Diagnose_ICD10GM |
-| **Copyright/Legal**: WHO, BfArM 1994 - 2025 - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM). | |
+| **Copyright/Legal**: WHO, BfArM - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM). | |
 
  
-Enthaelt ICD-10-GM-Codes der aller verfügbarer Versionen 
+Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der ICD-10-GM (ab 2009). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt. 
 
  **References** 
 
@@ -181,7 +181,7 @@ Enthaelt ICD-10-GM-Codes der aller verfügbarer Versionen
       "value" : "https://www.medizininformatik-initiative.de/en"
     }]
   }],
-  "description" : "Enthaelt ICD-10-GM-Codes der aller verfügbarer Versionen",
+  "description" : "Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der ICD-10-GM (ab 2009). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -190,7 +190,7 @@ Enthaelt ICD-10-GM-Codes der aller verfügbarer Versionen
     }]
   }],
   "purpose" : "Define ICD-10-GM codes allowed for diagnosis coding.",
-  "copyright" : "WHO, BfArM 1994 - 2025 - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM).",
+  "copyright" : "WHO, BfArM - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM).",
   "compose" : {
     "include" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",

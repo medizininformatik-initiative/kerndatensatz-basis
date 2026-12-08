@@ -478,8 +478,14 @@ Searches on &lt;code&gt;Encounter.serviceProvider&lt;/code&gt;. For further deta
 &lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;SHALL&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;http://hl7.org/fhir/R4/encounter.html#search&quot;&gt;part-of&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;reference&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;div&gt;&lt;p&gt;&lt;strong&gt;Example:&lt;/strong&gt;
 &lt;code&gt;GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD&lt;/code&gt;
 &lt;code&gt;GET [base]/Encounter?part-of=DHPYT7SPS2RNMVLD&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Retrieving a whole encounter hierarchy:&lt;/strong&gt;
+Below a facility contact (Einrichtungskontakt), the department contacts and, via a chained search, the care unit contacts:
+&lt;code&gt;GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD&lt;/code&gt;
+&lt;code&gt;GET [base]/Encounter?part-of:Encounter.part-of=Encounter/DHPYT7SPS2RNMVLD&lt;/code&gt;
+Above a care unit contact (Versorgungsstellenkontakt), one level per request:
+&lt;code&gt;GET [base]/Encounter?_id=DHPYT7SPBO7ZVNCG&amp;amp;_include=Encounter:part-of&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt;
-Searches on &lt;code&gt;Encounter.partOf&lt;/code&gt;. For further details see &lt;a href=&quot;https://hl7.org/fhir/R4/search.html#reference&quot;&gt;FHIR core specification&lt;/a&gt;.&lt;/p&gt;
+Searches on &lt;code&gt;Encounter.partOf&lt;/code&gt;. For further details see &lt;a href=&quot;https://hl7.org/fhir/R4/search.html#reference&quot;&gt;FHIR core specification&lt;/a&gt;. Servers that support the optional &lt;code&gt;:iterate&lt;/code&gt; modifier can return a hierarchy in one request (&lt;code&gt;_revinclude:iterate=Encounter:part-of&lt;/code&gt; downwards, &lt;code&gt;_include:iterate=Encounter:part-of&lt;/code&gt; upwards); Blaze 1.14.0 ignores &lt;code&gt;:iterate&lt;/code&gt; without an error and returns only the matched Encounter. Only literal references (&lt;code&gt;partOf.reference&lt;/code&gt;) can be followed this way; logical references (&lt;code&gt;partOf.identifier&lt;/code&gt;) cannot.&lt;/p&gt;
 &lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;SHALL&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;a href=&quot;https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0-ballot/SearchParameter-mii-sp-meta-encounter-servicetype.html&quot;&gt;service-type&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;token&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;div&gt;&lt;p&gt;&lt;strong&gt;Example:&lt;/strong&gt;
 &lt;code&gt;GET [base]/Encounter?service-type=http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel|1500&lt;/code&gt;
 &lt;code&gt;GET [base]/Encounter?service-type=1500&lt;/code&gt;&lt;/p&gt;
@@ -919,8 +925,15 @@ Searches on `Encounter.serviceProvider`. For further details see [FHIR core spec
 `GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD`
 `GET [base]/Encounter?part-of=DHPYT7SPS2RNMVLD`
 
+**Retrieving a whole encounter hierarchy:**
+Below a facility contact (Einrichtungskontakt), the department contacts and, via a chained search, the care unit contacts:
+`GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD`
+`GET [base]/Encounter?part-of:Encounter.part-of=Encounter/DHPYT7SPS2RNMVLD`
+Above a care unit contact (Versorgungsstellenkontakt), one level per request:
+`GET [base]/Encounter?_id=DHPYT7SPBO7ZVNCG&amp;amp;_include=Encounter:part-of`
+
 **Notes:**
-Searches on `Encounter.partOf`. For further details see [FHIR core specification](https://hl7.org/fhir/R4/search.html#reference).&quot;/&gt;
+Searches on `Encounter.partOf`. For further details see [FHIR core specification](https://hl7.org/fhir/R4/search.html#reference). Servers that support the optional `:iterate` modifier can return a hierarchy in one request (`_revinclude:iterate=Encounter:part-of` downwards, `_include:iterate=Encounter:part-of` upwards); Blaze 1.14.0 ignores `:iterate` without an error and returns only the matched Encounter. Only literal references (`partOf.reference`) can be followed this way; logical references (`partOf.identifier`) cannot.&quot;/&gt;
       &lt;/<a href="http://hl7.org/fhir/R4/capabilitystatement.html#CapabilityStatement.rest.resource.searchParam">searchParam</a>&gt;
       &lt;<a href="http://hl7.org/fhir/R4/capabilitystatement.html#CapabilityStatement.rest.resource.searchParam">searchParam</a>&gt;
         &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Element#CapabilityStatement.rest.resource.searchParam.extension">extension</a>
@@ -1038,7 +1051,7 @@ Searches on `Encounter.account`. Use the `:identifier` modifier to search by Fal
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/en">Medical Informatics Initiative (MII)</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Mon, Dec 7, 2026 13:59+0000">2026-12-07</span>
+          Generated <span title="Tue, Dec 8, 2026 11:29+0000">2026-12-08</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

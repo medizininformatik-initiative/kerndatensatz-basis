@@ -86,8 +86,14 @@ Searches on <code>Encounter.serviceProvider</code>. For further details see <a h
 </div></td></tr><tr><td><b>SHALL</b></td><td><a href="http://hl7.org/fhir/R4/encounter.html#search">part-of</a></td><td><code>reference</code></td><td><div><p><strong>Example:</strong>
 <code>GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD</code>
 <code>GET [base]/Encounter?part-of=DHPYT7SPS2RNMVLD</code></p>
+<p><strong>Retrieving a whole encounter hierarchy:</strong>
+Below a facility contact (Einrichtungskontakt), the department contacts and, via a chained search, the care unit contacts:
+<code>GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD</code>
+<code>GET [base]/Encounter?part-of:Encounter.part-of=Encounter/DHPYT7SPS2RNMVLD</code>
+Above a care unit contact (Versorgungsstellenkontakt), one level per request:
+<code>GET [base]/Encounter?_id=DHPYT7SPBO7ZVNCG&amp;_include=Encounter:part-of</code></p>
 <p><strong>Notes:</strong>
-Searches on <code>Encounter.partOf</code>. For further details see <a href="https://hl7.org/fhir/R4/search.html#reference">FHIR core specification</a>.</p>
+Searches on <code>Encounter.partOf</code>. For further details see <a href="https://hl7.org/fhir/R4/search.html#reference">FHIR core specification</a>. Servers that support the optional <code>:iterate</code> modifier can return a hierarchy in one request (<code>_revinclude:iterate=Encounter:part-of</code> downwards, <code>_include:iterate=Encounter:part-of</code> upwards); Blaze 1.14.0 ignores <code>:iterate</code> without an error and returns only the matched Encounter. Only literal references (<code>partOf.reference</code>) can be followed this way; logical references (<code>partOf.identifier</code>) cannot.</p>
 </div></td></tr><tr><td><b>SHALL</b></td><td><a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0-ballot/SearchParameter-mii-sp-meta-encounter-servicetype.html">service-type</a></td><td><code>token</code></td><td><div><p><strong>Example:</strong>
 <code>GET [base]/Encounter?service-type=http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel|1500</code>
 <code>GET [base]/Encounter?service-type=1500</code></p>
@@ -177,8 +183,14 @@ Searches on <code>Encounter.serviceProvider</code>. For further details see <a h
 </div></td></tr><tr><td><b>SHALL</b></td><td><a href="http://hl7.org/fhir/R4/encounter.html#search">part-of</a></td><td><code>reference</code></td><td><div><p><strong>Example:</strong>
 <code>GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD</code>
 <code>GET [base]/Encounter?part-of=DHPYT7SPS2RNMVLD</code></p>
+<p><strong>Retrieving a whole encounter hierarchy:</strong>
+Below a facility contact (Einrichtungskontakt), the department contacts and, via a chained search, the care unit contacts:
+<code>GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD</code>
+<code>GET [base]/Encounter?part-of:Encounter.part-of=Encounter/DHPYT7SPS2RNMVLD</code>
+Above a care unit contact (Versorgungsstellenkontakt), one level per request:
+<code>GET [base]/Encounter?_id=DHPYT7SPBO7ZVNCG&amp;_include=Encounter:part-of</code></p>
 <p><strong>Notes:</strong>
-Searches on <code>Encounter.partOf</code>. For further details see <a href="https://hl7.org/fhir/R4/search.html#reference">FHIR core specification</a>.</p>
+Searches on <code>Encounter.partOf</code>. For further details see <a href="https://hl7.org/fhir/R4/search.html#reference">FHIR core specification</a>. Servers that support the optional <code>:iterate</code> modifier can return a hierarchy in one request (<code>_revinclude:iterate=Encounter:part-of</code> downwards, <code>_include:iterate=Encounter:part-of</code> upwards); Blaze 1.14.0 ignores <code>:iterate</code> without an error and returns only the matched Encounter. Only literal references (<code>partOf.reference</code>) can be followed this way; logical references (<code>partOf.identifier</code>) cannot.</p>
 </div></td></tr><tr><td><b>SHALL</b></td><td><a href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0-ballot/SearchParameter-mii-sp-meta-encounter-servicetype.html">service-type</a></td><td><code>token</code></td><td><div><p><strong>Example:</strong>
 <code>GET [base]/Encounter?service-type=http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel|1500</code>
 <code>GET [base]/Encounter?service-type=1500</code></p>
@@ -488,7 +500,7 @@ Searches on <code>Encounter.account</code>. Use the <code>:identifier</code> mod
         <name value="part-of"/>
         <definition value="http://hl7.org/fhir/SearchParameter/Encounter-part-of"/>
         <type value="reference"/>
-        <documentation value="**Example:**&#xA;`GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD`&#xA;`GET [base]/Encounter?part-of=DHPYT7SPS2RNMVLD`&#xA;&#xA;**Notes:**&#xA;Searches on `Encounter.partOf`. For further details see [FHIR core specification](https://hl7.org/fhir/R4/search.html#reference)."/>
+        <documentation value="**Example:**&#xA;`GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD`&#xA;`GET [base]/Encounter?part-of=DHPYT7SPS2RNMVLD`&#xA;&#xA;**Retrieving a whole encounter hierarchy:**&#xA;Below a facility contact (Einrichtungskontakt), the department contacts and, via a chained search, the care unit contacts:&#xA;`GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD`&#xA;`GET [base]/Encounter?part-of:Encounter.part-of=Encounter/DHPYT7SPS2RNMVLD`&#xA;Above a care unit contact (Versorgungsstellenkontakt), one level per request:&#xA;`GET [base]/Encounter?_id=DHPYT7SPBO7ZVNCG&amp;_include=Encounter:part-of`&#xA;&#xA;**Notes:**&#xA;Searches on `Encounter.partOf`. For further details see [FHIR core specification](https://hl7.org/fhir/R4/search.html#reference). Servers that support the optional `:iterate` modifier can return a hierarchy in one request (`_revinclude:iterate=Encounter:part-of` downwards, `_include:iterate=Encounter:part-of` upwards); Blaze 1.14.0 ignores `:iterate` without an error and returns only the matched Encounter. Only literal references (`partOf.reference`) can be followed this way; logical references (`partOf.identifier`) cannot."/>
       </searchParam>
       <searchParam>
         <extension url="http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation">

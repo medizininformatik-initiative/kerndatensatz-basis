@@ -37,6 +37,8 @@ Das MII-Fall-Modul unterscheidet drei Ebenen von Kontakten mittels `Encounter.ty
 
 Diese Ebenen werden mittels `Encounter.partOf` verknüpft, um eine hierarchische Struktur zu erstellen.
 
+**Form der `partOf`-Referenz:** Ein Versorgungsstellenkontakt **SOLL** seinen Abteilungskontakt über eine literale Referenz (`partOf.reference`) referenzieren, da der Abteilungskontakt in der Regel im selben Datenbestand vorliegt. Ein Abteilungskontakt **SOLL** seinen Einrichtungskontakt ebenfalls über `partOf.reference` referenzieren; liegt der Einrichtungskontakt nicht als Ressource vor, **KANN** er ihn nur über eine logische Referenz (`partOf.identifier`, die Aufnahmenummer) referenzieren. Datennutzende **SOLLEN** beide Formen auflösen ([#43](https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/43)).
+
  **`partOf` über Patienten hinweg:** Innerhalb der Kontakthierarchie referenziert `Encounter.partOf` einen Encounter desselben Patienten. Einzige Ausnahme: Der Einrichtungskontakt eines Neugeborenen **KANN** auf den Entbindungs-Einrichtungskontakt der Mutter verweisen (siehe [Mutter und Neugeborenes](StructureDefinition-mii-pr-person-patient.md#mother-and-newborn)). Eine solche Referenz auf einen Encounter mit anderem `Encounter.subject` drückt nur die geburtshilfliche Zuordnung aus: Die Traversierung der Hierarchie **MUSS** an einem Encounter enden, dessen `partOf`-Ziel ein anderes `subject` hat.
 
 **Beispiel einer Kontakthierarchie:**
@@ -163,6 +165,8 @@ Auch für ambulante Kontakte **SOLLEN** alle drei Encounter-Hierarchieebenen –
 
 Wenn die beteiligten Organisationseinheiten bekannt sind, **SOLLEN** sie durch die entsprechenden Encounter-Ressourcen abgebildet werden. Sind diese Informationen nicht verfügbar, **SOLLEN** die Encounter-Ressourcen für die Hierarchieebenen dennoch angelegt werden. Eine Ambulanz **KANN** gleichzeitig auf Einrichtungs-, Abteilungs- und Versorgungsstellenebene repräsentiert werden und somit auf allen drei Encounter-Hierarchieebenen vorkommen.
 
+Ein abgeschlossener ambulanter Kontakt (`Encounter.class` = `AMB`) **SOLL** `Encounter.period.start` angeben (Warn-Invariante `mii-enc-8`, übernommen aus `ISiK-enc-1`).
+
 Wenn kein echtes Patiententracking verfügbar ist, **SOLLEN** Zeitstempel **NICHT** erfunden und `Encounter.period.start` und `Encounter.period.end` **NICHT** lediglich zur Angabe eines Endzeitpunkts auf denselben Wert gesetzt werden. Fehlt der Endzeitpunkt, **SOLL** die Data-Absent-Reason-Extension am Element `Encounter.period.end` mit `valueCode = unsupported` gesetzt werden. Gleichzeitig **SOLL** `Encounter.status` auf `finished` gesetzt werden.
 
 #### Angaben zu Diagnosen
@@ -185,7 +189,7 @@ Da `Encounter.diagnosis.use` die Kardinalität 1..1 hat, benötigt eine Diagnose
 
 **Hinweis zur CC/CM-Klassifikation:** Wenn Sie eine Diagnose als CC (Komplikation oder Komorbidität) oder CM (Komorbidität) klassifizieren möchten, handelt es sich hierbei typischerweise um abrechnungsrelevante Informationen, die in der Account-Ressource und nicht in `Encounter.diagnosis` platziert werden **SOLLEN**. Die Account-Ressource ist der geeignete Ort für Abrechnungsfallkontext und DRG-relevante Klassifikationen.
 
-**Hinweis zu DRG-Diagnosen:** Gleiches gilt für die DRG-Haupt- und Nebendiagnose (`principle-DRG`, `secondary-DRG`) sowie für `hospital-main-diagnosis` aus `http://fhir.de/CodeSystem/KontaktDiagnoseProzedur`. Da das Binding von `Encounter.diagnosis.use` extensible ist, ist eine solche Codierung technisch zulässig. Diese Rollen beschreiben jedoch den Abrechnungsfall und nicht einen einzelnen Kontakt. Sie **SOLLEN** daher am Account mit der Extension `http://fhir.de/StructureDefinition/ExtensionAbrechnungsDiagnoseProzedur` (ValueSet `http://fhir.de/ValueSet/AbrechnungsDiagnoseProzedur`) angegeben werden, wie im ISiK-Profil Abrechnungsfall (siehe [Best Practice - Aufnahmenummer vs. Fallnummer](#best-practice-aufnahmenummer-vs-fallnummer)).
+**Hinweis zu DRG-Diagnosen:** Gleiches gilt für die DRG-Haupt- und Nebendiagnose (`principle-DRG`, `secondary-DRG`) sowie für `hospital-main-diagnosis` aus `http://fhir.de/CodeSystem/KontaktDiagnoseProzedur`. Da das Binding von `Encounter.diagnosis.use` extensible ist, ist eine solche Codierung technisch zulässig. Diese Rollen beschreiben jedoch den Abrechnungsfall und nicht einen einzelnen Kontakt. Sie **SOLLEN** daher am Account mit der Extension `http://fhir.de/StructureDefinition/ExtensionAbrechnungsDiagnoseProzedur` (ValueSet `http://fhir.de/ValueSet/AbrechnungsDiagnoseProzedur`) angegeben werden, wie im ISiK-Profil Abrechnungsfall (siehe [Best Practice - Aufnahmenummer vs. Fallnummer](#best-practice-aufnahmenummer-vs-fallnummer)). Aus demselben Grund **SOLL** der Code `billing` aus `http://terminology.hl7.org/CodeSystem/diagnosis-role` in `Encounter.diagnosis.use` **NICHT** verwendet werden, obwohl `mii-vs-fall-diagnosis-use` ihn enthält; ISiK 6.0.0 verbietet ihn (`ISiK-enc-8`).
 
 #### Kontaktort
 
@@ -233,12 +237,14 @@ Geplante Kontakte werden mit `Encounter.status = planned` abgebildet und SOLLEN 
 
 #### Abweichungen von ISiK 6.0.0
 
-Die folgenden Kardinalitäten weichen zur Rückwärtskompatibilität mit früheren MII-Versionen bewusst von [ISiK Kontakt Gesundheitseinrichtung 6.0.0](https://gemspec.gematik.de/ig/fhir/isik/basis/6.0.0/StructureDefinition-ISiKKontaktGesundheitseinrichtung.html) ab ([HDB-1016](https://hl7germany.atlassian.net/browse/HDB-1016)):
+Die folgenden Kardinalitäten und Constraints weichen zur Rückwärtskompatibilität mit früheren MII-Versionen bewusst von [ISiK Kontakt Gesundheitseinrichtung 6.0.0](https://gemspec.gematik.de/ig/fhir/isik/basis/6.0.0/StructureDefinition-ISiKKontaktGesundheitseinrichtung.html) ab ([HDB-1016](https://hl7germany.atlassian.net/browse/HDB-1016)):
 
 | | | | |
 | :--- | :--- | :--- | :--- |
 | `Encounter.type:Kontaktebene` | 0..1 | 1..1, fest auf`abteilungskontakt` | Die MII bildet alle drei Kontaktebenen ab, ISiK nur den Abteilungskontakt |
 | `Encounter.diagnosis.use.coding:Diagnosetyp` | 0..1 | 1..1 | zur Rückwärtskompatibilität nicht verschärft |
+| Startzeitpunkt abgeschlossener ambulanter Kontakte (`AMB`) | `mii-enc-8`, Warnung | `ISiK-enc-1`, Fehler | neu in 2027.0.0; als Warnung, damit bestehende Instanzen gültig bleiben |
+| `Encounter.diagnosis.use`=`billing` | im ValueSet enthalten,**SOLL NICHT**verwendet werden | verboten (`ISiK-enc-8`, Fehler) | ValueSet zur Rückwärtskompatibilität unverändert; Abrechnungsrollen gehören an den Account |
 
 #### Identifikation von Kontakten
 
@@ -605,6 +611,13 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-fall-
         "severity" : "warning",
         "human" : "Kontakte mit unbekannten Status SOLLTEN einen Start-Zeitpunkt angeben",
         "expression" : "status = 'unknown' implies period.start.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung"
+      },
+      {
+        "key" : "mii-enc-8",
+        "severity" : "warning",
+        "human" : "Abgeschlossene, ambulante Kontakte SOLLTEN einen Start-Zeitpunkt angeben",
+        "expression" : "status = 'finished' and class.code = 'AMB' implies period.start.exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung"
       }]
     },

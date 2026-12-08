@@ -364,7 +364,7 @@ Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktione
         "name" : "part-of",
         "definition" : "http://hl7.org/fhir/SearchParameter/Encounter-part-of",
         "type" : "reference",
-        "documentation" : "**Example:**\n`GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD`\n`GET [base]/Encounter?part-of=DHPYT7SPS2RNMVLD`\n\n**Notes:**\nSearches on `Encounter.partOf`. For further details see [FHIR core specification](https://hl7.org/fhir/R4/search.html#reference)."
+        "documentation" : "**Example:**\n`GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD`\n`GET [base]/Encounter?part-of=DHPYT7SPS2RNMVLD`\n\n**Retrieving a whole encounter hierarchy:**\nBelow a facility contact (Einrichtungskontakt), the department contacts and, via a chained search, the care unit contacts:\n`GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD`\n`GET [base]/Encounter?part-of:Encounter.part-of=Encounter/DHPYT7SPS2RNMVLD`\nAbove a care unit contact (Versorgungsstellenkontakt), one level per request:\n`GET [base]/Encounter?_id=DHPYT7SPBO7ZVNCG&_include=Encounter:part-of`\n\n**Notes:**\nSearches on `Encounter.partOf`. For further details see [FHIR core specification](https://hl7.org/fhir/R4/search.html#reference). Servers that support the optional `:iterate` modifier can return a hierarchy in one request (`_revinclude:iterate=Encounter:part-of` downwards, `_include:iterate=Encounter:part-of` upwards); Blaze 1.14.0 ignores `:iterate` without an error and returns only the matched Encounter. Only literal references (`partOf.reference`) can be followed this way; logical references (`partOf.identifier`) cannot."
       },
       {
         "extension" : [{
