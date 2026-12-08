@@ -1404,6 +1404,18 @@
         "valueString" : "Condition"
       }],
       "reference" : {
+        "reference" : "Condition/mii-exa-diagnose-wundinfektion-ursache"
+      },
+      "name" : "MII EXA Diagnose Condition Wundinfektion mit Ursache",
+      "description" : "Condition: Surgical site infection coded with SNOMED CT only; extension:Ursache (condition-dueTo) references the appendectomy as its cause",
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Condition"
+      }],
+      "reference" : {
         "reference" : "Condition/mii-exa-diagnose-mehrfachcodierung-primaercode"
       },
       "name" : "MII EXA Diagnose Mehrfachcodierung Primaercode",

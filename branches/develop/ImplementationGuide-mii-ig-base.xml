@@ -1094,6 +1094,17 @@
         <valueString value="Condition"/>
       </extension>
       <reference>
+        <reference value="Condition/mii-exa-diagnose-wundinfektion-ursache"/>
+      </reference>
+      <name value="MII EXA Diagnose Condition Wundinfektion mit Ursache"/>
+      <description value="Condition: Surgical site infection coded with SNOMED CT only; extension:Ursache (condition-dueTo) references the appendectomy as its cause"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
         <reference value="Condition/mii-exa-diagnose-mehrfachcodierung-primaercode"/>
       </reference>
       <name value="MII EXA Diagnose Mehrfachcodierung Primaercode"/>

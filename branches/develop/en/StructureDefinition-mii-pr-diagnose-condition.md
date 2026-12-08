@@ -76,7 +76,19 @@ This section provides detailed implementation guidance for the MII Diagnose (Dia
 * If diagnostic certainty differs between primary and secondary diagnoses, ensure the certainty of the primary Condition applies to the associated Alpha-ID
 * This prevents inconsistencies when rare disease codes (Alpha-ID/Orphanet) are associated with uncertain etiological diagnoses
 
-**Example:** See example resources for Alpha-ID `I97525` with ICD-10-GM `A54.4†` (etiology) and `M73.09*` (manifestation).
+**Example:** See example resources for Alpha-ID `I97525` with ICD-10-GM `A54.4†` (etiology) and `M73.04*` (manifestation).
+
+#### Causes Outside the Cross-Dagger System
+
+The slice `extension:Ursache` ([Condition Due To](http://hl7.org/fhir/R4/extension-condition-dueto.html)) gives a known cause of the condition. It **MAY** be used when the cause is not expressed by the ICD-10-GM cross-dagger system, for example:
+
+* the condition is coded only with SNOMED CT or Orphanet, so no cross-dagger marker carries the causal relationship;
+* the cause is a procedure or a medication (complication of treatment); `condition-dueTo` can reference a Condition, Procedure, MedicationStatement, MedicationAdministration or Immunization;
+* a clinically documented causal relationship between two ICD-10-GM diagnoses that are not coded as a cross-dagger pair.
+
+For cross-dagger pairs, `extension:Ursache` **SHOULD NOT** be used: the † and * markers already define which condition is the etiology and which the manifestation, and `extension:ReferenzPrimaerdiagnose` links them, as in ISiK. A second reference to the same Condition would be redundant.
+
+Example: [surgical site infection caused by an appendectomy](Condition-mii-exa-diagnose-wundinfektion-ursache.md).
 
 #### Body Site Documentation
 
@@ -154,7 +166,7 @@ The three elements describe different points in time and **SHOULD NOT** be used 
 
 **Usages:**
 
-* Examples for this Profile: [Condition/mii-exa-diagnose-appendicitis](Condition-mii-exa-diagnose-appendicitis.md), [Condition/mii-exa-diagnose-condition-elbow-contusion](Condition-mii-exa-diagnose-condition-elbow-contusion.md), [Condition/mii-exa-diagnose-condition-multiple-codings](Condition-mii-exa-diagnose-condition-multiple-codings.md), [Condition/mii-exa-diagnose-mehrfachcodierung-primaercode](Condition-mii-exa-diagnose-mehrfachcodierung-primaercode.md) and [Condition/mii-exa-diagnose-mehrfachcodierung-sekundaercode](Condition-mii-exa-diagnose-mehrfachcodierung-sekundaercode.md)
+* Examples for this Profile: [Condition/mii-exa-diagnose-appendicitis](Condition-mii-exa-diagnose-appendicitis.md), [Condition/mii-exa-diagnose-condition-elbow-contusion](Condition-mii-exa-diagnose-condition-elbow-contusion.md), [Condition/mii-exa-diagnose-condition-multiple-codings](Condition-mii-exa-diagnose-condition-multiple-codings.md), [Condition/mii-exa-diagnose-mehrfachcodierung-primaercode](Condition-mii-exa-diagnose-mehrfachcodierung-primaercode.md)... Show 2 more, [Condition/mii-exa-diagnose-mehrfachcodierung-sekundaercode](Condition-mii-exa-diagnose-mehrfachcodierung-sekundaercode.md) and [Condition/mii-exa-diagnose-wundinfektion-ursache](Condition-mii-exa-diagnose-wundinfektion-ursache.md)
 * CapabilityStatements using this Profile: [MII CPS Diagnose CapabilityStatement](CapabilityStatement-mii-cps-diagnose-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.base|current/StructureDefinition/StructureDefinition-mii-pr-diagnose-condition.json)
@@ -594,6 +606,67 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-diagnose-c
       "id" : "Condition.extension:Feststellungsdatum.value[x]",
       "path" : "Condition.extension.value[x]",
       "mustSupport" : true
+    },
+    {
+      "id" : "Condition.extension:Ursache",
+      "path" : "Condition.extension",
+      "sliceName" : "Ursache",
+      "short" : "Ursache der Diagnose",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Ursache der Diagnose"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Cause of the condition"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Bekannte Ursache der Diagnose, z. B. eine Condition, Procedure oder Medikation, die nicht über das ICD-10-GM-Kreuz-Stern-System ausgedrückt wird. Für Kreuz-Stern-Paare wird nur ReferenzPrimaerdiagnose verwendet.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Bekannte Ursache der Diagnose, z. B. eine Condition, Procedure oder Medikation, die nicht über das ICD-10-GM-Kreuz-Stern-System ausgedrückt wird. Für Kreuz-Stern-Paare wird nur ReferenzPrimaerdiagnose verwendet."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Known cause of the condition, e.g. a Condition, Procedure or medication, that is not expressed by the ICD-10-GM dagger-asterisk system. Dagger-asterisk pairs use ReferenzPrimaerdiagnose only."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "*",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["http://hl7.org/fhir/StructureDefinition/condition-dueTo"]
+      }]
     },
     {
       "id" : "Condition.clinicalStatus",

@@ -76,7 +76,19 @@ Dieser Abschnitt enthält detaillierte Implementierungshinweise für das MII-Dia
 * Bei abweichenden Diagnosesicherheiten zwischen Primär- und Sekundärdiagnose MUSS sichergestellt werden, dass die Diagnosesicherheit der Primärcondition auf die assoziierte Alpha-ID zutrifft
 * Dies verhindert Inkonsistenzen, wenn bspw. Seltene-Erkrankungen-Codes (Alpha-ID/Orphanet) mit unsicheren ätiologischen Diagnosen verknüpft sind
 
-**Beispiel:** Siehe Beispielressourcen für Alpha-ID `I97525` mit ICD-10-GM `A54.4†` (Ätiologie) und `M73.09*` (Manifestation).
+**Beispiel:** Siehe Beispielressourcen für Alpha-ID `I97525` mit ICD-10-GM `A54.4†` (Ätiologie) und `M73.04*` (Manifestation).
+
+#### Ursachen außerhalb des Kreuz-Stern-Systems
+
+Der Slice `extension:Ursache` ([Extension Condition Due To](http://hl7.org/fhir/R4/extension-condition-dueto.html)) gibt eine bekannte Ursache der Diagnose an. Er **KANN** verwendet werden, wenn die Ursache nicht über das ICD-10-GM-Kreuz-Stern-System ausgedrückt wird, z. B.:
+
+* die Diagnose ist nur mit SNOMED CT oder Orphanet codiert, sodass kein Kreuz-Stern-Kennzeichen die Kausalität trägt;
+* die Ursache ist eine Prozedur oder Medikation (Komplikation der Behandlung); `condition-dueTo` kann auf Condition, Procedure, MedicationStatement, MedicationAdministration oder Immunization verweisen;
+* eine klinisch dokumentierte Kausalität zwischen zwei ICD-10-GM-Diagnosen, die nicht als Kreuz-Stern-Paar codiert sind.
+
+Bei Kreuz-Stern-Paaren **SOLL** `extension:Ursache` **NICHT** verwendet werden: Die Kennzeichen † und * legen bereits fest, welche Diagnose die Ätiologie und welche die Manifestation ist, und `extension:ReferenzPrimaerdiagnose` verknüpft sie, wie in ISiK. Eine zweite Referenz auf dieselbe Condition wäre redundant.
+
+Beispiel: [Postoperative Wundinfektion mit Appendektomie als Ursache](Condition-mii-exa-diagnose-wundinfektion-ursache.md).
 
 #### Dokumentation der Körperstelle
 
@@ -155,7 +167,7 @@ Die drei Elemente beschreiben unterschiedliche Zeitpunkte und **SOLLEN NICHT** g
 
 **Usages:**
 
-* Examples for this Profil: [Condition/mii-exa-diagnose-appendicitis](Condition-mii-exa-diagnose-appendicitis.md), [Condition/mii-exa-diagnose-condition-elbow-contusion](Condition-mii-exa-diagnose-condition-elbow-contusion.md), [Condition/mii-exa-diagnose-condition-multiple-codings](Condition-mii-exa-diagnose-condition-multiple-codings.md), [Condition/mii-exa-diagnose-mehrfachcodierung-primaercode](Condition-mii-exa-diagnose-mehrfachcodierung-primaercode.md) and [Condition/mii-exa-diagnose-mehrfachcodierung-sekundaercode](Condition-mii-exa-diagnose-mehrfachcodierung-sekundaercode.md)
+* Examples for this Profil: [Condition/mii-exa-diagnose-appendicitis](Condition-mii-exa-diagnose-appendicitis.md), [Condition/mii-exa-diagnose-condition-elbow-contusion](Condition-mii-exa-diagnose-condition-elbow-contusion.md), [Condition/mii-exa-diagnose-condition-multiple-codings](Condition-mii-exa-diagnose-condition-multiple-codings.md), [Condition/mii-exa-diagnose-mehrfachcodierung-primaercode](Condition-mii-exa-diagnose-mehrfachcodierung-primaercode.md)... Show 2 more, [Condition/mii-exa-diagnose-mehrfachcodierung-sekundaercode](Condition-mii-exa-diagnose-mehrfachcodierung-sekundaercode.md) and [Condition/mii-exa-diagnose-wundinfektion-ursache](Condition-mii-exa-diagnose-wundinfektion-ursache.md)
 * CapabilityStatements using this Profil: [MII CPS Diagnose CapabilityStatement](CapabilityStatement-mii-cps-diagnose-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.base|current/StructureDefinition/StructureDefinition-mii-pr-diagnose-condition.json)
@@ -635,6 +647,67 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-diagn
       "id" : "Condition.extension:Feststellungsdatum.value[x]",
       "path" : "Condition.extension.value[x]",
       "mustSupport" : true
+    },
+    {
+      "id" : "Condition.extension:Ursache",
+      "path" : "Condition.extension",
+      "sliceName" : "Ursache",
+      "short" : "Ursache der Diagnose",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Ursache der Diagnose"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Cause of the condition"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Bekannte Ursache der Diagnose, z. B. eine Condition, Procedure oder Medikation, die nicht über das ICD-10-GM-Kreuz-Stern-System ausgedrückt wird. Für Kreuz-Stern-Paare wird nur ReferenzPrimaerdiagnose verwendet.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Bekannte Ursache der Diagnose, z. B. eine Condition, Procedure oder Medikation, die nicht über das ICD-10-GM-Kreuz-Stern-System ausgedrückt wird. Für Kreuz-Stern-Paare wird nur ReferenzPrimaerdiagnose verwendet."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Known cause of the condition, e.g. a Condition, Procedure or medication, that is not expressed by the ICD-10-GM dagger-asterisk system. Dagger-asterisk pairs use ReferenzPrimaerdiagnose only."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "*",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["http://hl7.org/fhir/StructureDefinition/condition-dueTo"]
+      }]
     },
     {
       "id" : "Condition.clinicalStatus",

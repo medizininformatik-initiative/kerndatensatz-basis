@@ -65,8 +65,20 @@ This section provides detailed implementation guidance for the MII Diagnose (Dia
   <li>This prevents inconsistencies when rare disease codes (Alpha-ID/Orphanet) are associated with uncertain etiological diagnoses</li>
 </ul>
 
-<p><strong>Example:</strong> See example resources for Alpha-ID <code>I97525</code> with ICD-10-GM <code>A54.4†</code> (etiology) and <code>M73.09*</code> (manifestation).</p>
+<p><strong>Example:</strong> See example resources for Alpha-ID <code>I97525</code> with ICD-10-GM <code>A54.4†</code> (etiology) and <code>M73.04*</code> (manifestation).</p>
 </div>
+
+#### Causes Outside the Cross-Dagger System
+
+The slice `extension:Ursache` (<a href="http://hl7.org/fhir/R4/extension-condition-dueto.html">Condition Due To</a>) gives a known cause of the condition. It **MAY** be used when the cause is not expressed by the ICD-10-GM cross-dagger system, for example:
+
+- the condition is coded only with SNOMED CT or Orphanet, so no cross-dagger marker carries the causal relationship;
+- the cause is a procedure or a medication (complication of treatment); `condition-dueTo` can reference a Condition, Procedure, MedicationStatement, MedicationAdministration or Immunization;
+- a clinically documented causal relationship between two ICD-10-GM diagnoses that are not coded as a cross-dagger pair.
+
+For cross-dagger pairs, `extension:Ursache` **SHOULD NOT** be used: the † and * markers already define which condition is the etiology and which the manifestation, and `extension:ReferenzPrimaerdiagnose` links them, as in ISiK. A second reference to the same Condition would be redundant.
+
+Example: [surgical site infection caused by an appendectomy](Condition-mii-exa-diagnose-wundinfektion-ursache.html).
 
 #### Body Site Documentation
 

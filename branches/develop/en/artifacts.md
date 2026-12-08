@@ -102,6 +102,7 @@ These are example instances that show what data produced and consumed by systems
 | [ MII EXA Base Test Data Bundle 1  ](Bundle-mii-exa-base-test-data-bundle-1.md) | Bundle: collection of example scenario resources as transaction bundle |
 | [ MII EXA Diagnose Condition Appendicitis  ](Condition-mii-exa-diagnose-appendicitis.md) | Condition: Acute appendicitis diagnosis as admission diagnosis |
 | [ MII EXA Diagnose Condition Contusion Elbow  ](Condition-mii-exa-diagnose-condition-elbow-contusion.md) | Condition: Elbow contusion diagnosis |
+| [ MII EXA Diagnose Condition Wundinfektion mit Ursache  ](Condition-mii-exa-diagnose-wundinfektion-ursache.md) | Condition: Surgical site infection coded with SNOMED CT only; extension:Ursache (condition-dueTo) references the appendectomy as its cause |
 | [ MII EXA Diagnose Mehrfachcodierung Primaercode  ](Condition-mii-exa-diagnose-mehrfachcodierung-primaercode.md) | Condition: Primary code (†) - gonococcal bursitis etiology |
 | [ MII EXA Diagnose Mehrfachcodierung Sekundaercode  ](Condition-mii-exa-diagnose-mehrfachcodierung-sekundaercode.md) | Condition: Secondary code (*) - bursitis manifestation |
 | [ MII EXA Diagnose Multiple Codings  ](Condition-mii-exa-diagnose-condition-multiple-codings.md) | Condition: Multiple coding systems - ICD-10-GM, Alpha-ID, and Orphanet |
