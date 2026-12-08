@@ -231,6 +231,16 @@
               }
             ]
           }
+        },
+        {
+          "source": "valid/kontakt-valid-finished-outpatient.json",
+          "description": "Valid finished outpatient encounter (class=AMB) with period.start (mii-enc-8 satisfied)",
+          "valid": true
+        },
+        {
+          "source": "valid/kontakt-valid-mii-enc-8-warning.json",
+          "description": "Still valid: finished outpatient encounter (class=AMB) without period.start only triggers the warning mii-enc-8, not an error",
+          "valid": true
         }
       ]
     }

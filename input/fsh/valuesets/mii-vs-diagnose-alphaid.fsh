@@ -1,9 +1,9 @@
 ValueSet: MII_VS_Diagnose_AlphaID
 Id: mii-vs-diagnose-alphaid
 Title: "MII VS Diagnose Alpha-ID"
-Description: "Enthaelt Alpha-ID-Codes der aller verfügbarer Versionen" 
+Description: "Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der Alpha-ID (ab 2018). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt." 
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
-* ^copyright = "WHO, BfArM 1994 - 2025 - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM)."
+* ^copyright = "WHO, BfArM - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM)."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-alphaid"
 * insert PR_CS_VS_Version
 * insert Publisher

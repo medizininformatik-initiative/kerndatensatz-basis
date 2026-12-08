@@ -1,9 +1,9 @@
 ValueSet: MII_VS_Prozedur_OPS
 Id: mii-vs-prozedur-ops
 Title: "MII VS Prozedur OPS"
-Description: "Enthaelt OPS-Codes der aller verfügbarer Versionen" 
+Description: "Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der OPS (ab 2010). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt." 
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
-* ^copyright = "WHO, BfArM 1994 - 2025 - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM)."
+* ^copyright = "WHO, BfArM - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM)."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/mii-vs-prozedur-ops"
 * insert PR_CS_VS_Version
 * insert Publisher

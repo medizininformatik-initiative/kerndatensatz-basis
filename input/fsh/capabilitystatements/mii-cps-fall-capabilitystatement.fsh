@@ -131,8 +131,15 @@ Searches on `Encounter.serviceProvider`. For further details see [FHIR core spec
 `GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD`
 `GET [base]/Encounter?part-of=DHPYT7SPS2RNMVLD`
 
+**Retrieving a whole encounter hierarchy:**
+Below a facility contact (Einrichtungskontakt), the department contacts and, via a chained search, the care unit contacts:
+`GET [base]/Encounter?part-of=Encounter/DHPYT7SPS2RNMVLD`
+`GET [base]/Encounter?part-of:Encounter.part-of=Encounter/DHPYT7SPS2RNMVLD`
+Above a care unit contact (Versorgungsstellenkontakt), one level per request:
+`GET [base]/Encounter?_id=DHPYT7SPBO7ZVNCG&_include=Encounter:part-of`
+
 **Notes:**
-Searches on `Encounter.partOf`. For further details see [FHIR core specification](https://hl7.org/fhir/R4/search.html#reference)."""
+Searches on `Encounter.partOf`. For further details see [FHIR core specification](https://hl7.org/fhir/R4/search.html#reference). Servers that support the optional `:iterate` modifier can return a hierarchy in one request (`_revinclude:iterate=Encounter:part-of` downwards, `_include:iterate=Encounter:part-of` upwards); Blaze 1.14.0 ignores `:iterate` without an error and returns only the matched Encounter. Only literal references (`partOf.reference`) can be followed this way; logical references (`partOf.identifier`) cannot."""
 * insert SupportSearchParam(service-type, https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-servicetype, #token, #SHALL)
 * rest.resource[=].searchParam[=].documentation = """**Example:**
 `GET [base]/Encounter?service-type=http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel|1500`
