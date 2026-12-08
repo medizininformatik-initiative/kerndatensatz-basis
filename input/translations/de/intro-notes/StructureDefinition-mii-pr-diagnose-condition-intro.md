@@ -65,8 +65,20 @@ Dieser Abschnitt enthält detaillierte Implementierungshinweise für das MII-Dia
   <li>Dies verhindert Inkonsistenzen, wenn bspw. Seltene-Erkrankungen-Codes (Alpha-ID/Orphanet) mit unsicheren ätiologischen Diagnosen verknüpft sind</li>
 </ul>
 
-<p><strong>Beispiel:</strong> Siehe Beispielressourcen für Alpha-ID <code>I97525</code> mit ICD-10-GM <code>A54.4†</code> (Ätiologie) und <code>M73.09*</code> (Manifestation).</p>
+<p><strong>Beispiel:</strong> Siehe Beispielressourcen für Alpha-ID <code>I97525</code> mit ICD-10-GM <code>A54.4†</code> (Ätiologie) und <code>M73.04*</code> (Manifestation).</p>
 </div>
+
+#### Ursachen außerhalb des Kreuz-Stern-Systems
+
+Der Slice `extension:Ursache` (<a href="http://hl7.org/fhir/R4/extension-condition-dueto.html">Extension Condition Due To</a>) gibt eine bekannte Ursache der Diagnose an. Er **KANN** verwendet werden, wenn die Ursache nicht über das ICD-10-GM-Kreuz-Stern-System ausgedrückt wird, z. B.:
+
+- die Diagnose ist nur mit SNOMED CT oder Orphanet codiert, sodass kein Kreuz-Stern-Kennzeichen die Kausalität trägt;
+- die Ursache ist eine Prozedur oder Medikation (Komplikation der Behandlung); `condition-dueTo` kann auf Condition, Procedure, MedicationStatement, MedicationAdministration oder Immunization verweisen;
+- eine klinisch dokumentierte Kausalität zwischen zwei ICD-10-GM-Diagnosen, die nicht als Kreuz-Stern-Paar codiert sind.
+
+Bei Kreuz-Stern-Paaren **SOLL** `extension:Ursache` **NICHT** verwendet werden: Die Kennzeichen † und * legen bereits fest, welche Diagnose die Ätiologie und welche die Manifestation ist, und `extension:ReferenzPrimaerdiagnose` verknüpft sie, wie in ISiK. Eine zweite Referenz auf dieselbe Condition wäre redundant.
+
+Beispiel: [Postoperative Wundinfektion mit Appendektomie als Ursache](Condition-mii-exa-diagnose-wundinfektion-ursache.html).
 
 #### Dokumentation der Körperstelle
 

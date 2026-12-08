@@ -38,6 +38,7 @@ Alias: $alpha-id-vs = http://fhir.de/ValueSet/bfarm/alpha-id
 Alias: $orpha = http://www.orpha.net
 Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701
 Alias: $condition-related = http://hl7.org/fhir/StructureDefinition/condition-related
+Alias: $condition-dueTo = http://hl7.org/fhir/StructureDefinition/condition-dueTo
 Alias: $icd-o-3 = http://terminology.hl7.org/CodeSystem/icd-o-3
 Alias: $condition-assertedDate = http://hl7.org/fhir/StructureDefinition/condition-assertedDate
 Alias: $bodySite-reference = http://hl7.org/fhir/StructureDefinition/bodySite

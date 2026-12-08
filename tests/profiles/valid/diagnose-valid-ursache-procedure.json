@@ -1,0 +1,30 @@
+{
+  "resourceType": "Condition",
+  "id": "diagnose-valid-ursache-procedure",
+  "meta": {
+    "profile": [
+      "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose"
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/condition-dueTo",
+      "valueReference": {
+        "reference": "Procedure/appendectomy-1"
+      }
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "433202001",
+        "display": "Surgical site infection"
+      }
+    ]
+  },
+  "subject": {
+    "display": "Test Patient"
+  },
+  "recordedDate": "2024-01-15"
+}

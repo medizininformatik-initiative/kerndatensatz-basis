@@ -31,7 +31,8 @@ Description: "Dieses Profil beschreibt eine Diagnose der Medizininformatik Initi
 * meta.profile MS
 * extension contains 
     $condition-related named ReferenzPrimaerdiagnose 0..1 MS and
-    $condition-assertedDate named Feststellungsdatum 0..1 MS
+    $condition-assertedDate named Feststellungsdatum 0..1 MS and
+    $condition-dueTo named Ursache 0..*
 * extension[Feststellungsdatum] ^short = "Feststellungsdatum"
 * insert Translation(extension[Feststellungsdatum] ^short, de-DE, Feststellungsdatum)
 * insert Translation(extension[Feststellungsdatum] ^short, en-US, Asserted date)
@@ -48,6 +49,12 @@ Description: "Dieses Profil beschreibt eine Diagnose der Medizininformatik Initi
 * insert Translation(extension[ReferenzPrimaerdiagnose] ^definition, en-US, Reference from a secondary diagnosis\, e.g. an asterisk or exclamation mark code in the ICD-10-GM dagger-asterisk system\, to the associated primary diagnosis with the dagger code.)
 * extension[ReferenzPrimaerdiagnose].url MS
 * extension[ReferenzPrimaerdiagnose].valueReference MS
+* extension[Ursache] ^short = "Ursache der Diagnose"
+* insert Translation(extension[Ursache] ^short, de-DE, Ursache der Diagnose)
+* insert Translation(extension[Ursache] ^short, en-US, Cause of the condition)
+* extension[Ursache] ^definition = "Bekannte Ursache der Diagnose, z. B. eine Condition, Procedure oder Medikation, die nicht über das ICD-10-GM-Kreuz-Stern-System ausgedrückt wird. Für Kreuz-Stern-Paare wird nur ReferenzPrimaerdiagnose verwendet."
+* insert Translation(extension[Ursache] ^definition, de-DE, Bekannte Ursache der Diagnose\, z. B. eine Condition\, Procedure oder Medikation\, die nicht über das ICD-10-GM-Kreuz-Stern-System ausgedrückt wird. Für Kreuz-Stern-Paare wird nur ReferenzPrimaerdiagnose verwendet.)
+* insert Translation(extension[Ursache] ^definition, en-US, Known cause of the condition\, e.g. a Condition\, Procedure or medication\, that is not expressed by the ICD-10-GM dagger-asterisk system. Dagger-asterisk pairs use ReferenzPrimaerdiagnose only.)
 * clinicalStatus MS
 * clinicalStatus ^short = "Klinischer Status"
 * insert Translation(clinicalStatus ^short, de-DE, Klinischer Status)
