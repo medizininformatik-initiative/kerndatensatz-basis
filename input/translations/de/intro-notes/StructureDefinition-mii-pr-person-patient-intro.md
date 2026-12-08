@@ -32,6 +32,8 @@ Die Patienten-Identifikation verwendet je nach Kontext verschiedene Identifier-T
 <p>Im Vergleich zu Vorversionen wird die Krankenversicherten-ID in <code>Patient.identifier</code> nicht mehr in GKV und PKV unterschieden. <code>Patient.identifier:versichertenId</code> gilt für alle Krankenversichertennummern, unabhängig davon, ob es sich um GKV, PKV oder Sonderkostenträger handelt.</p>
 
 <p>Als <code>Identifier.type</code> SOLL der Code <code>KVZ10</code> aus <code>http://fhir.de/CodeSystem/identifier-type-de-basis</code> verwendet werden. Die Codes <code>GKV</code> und <code>PKV</code> haben den Status <code>retired</code>. Siehe Constraint <strong>kvid-2</strong> im Profil <a href="https://simplifier.net/packages/de.basisprofil.r4/1.5.4/files/2879564">IdentifierKvid10</a> in den Deutschen FHIR-Basisprofilen.</p>
+
+<p><strong>Nummern, die keine KVID sind:</strong> Die Warnung <strong>kvid-1</strong> (ebenfalls aus <code>IdentifierKvid10</code>) prüft, dass der unveränderliche Teil der KVID 10-stellig ist und mit einem Großbuchstaben beginnt. Ältere oder versicherungsspezifische Nummern, z. B. Vertragsnummern privater Krankenversicherungen, sind keine KVID und <strong>SOLLEN NICHT</strong> in <code>Patient.identifier:versichertenId</code> angegeben werden; sie <strong>KÖNNEN</strong> als weiterer <code>Patient.identifier</code> mit dem <code>system</code> des Versicherers angegeben werden. Die Warnung weist also auf eine Nummer hin, die nicht in diesen Slice gehört (<a href="https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/93">#93</a>).</p>
 </div>
 
 #### Patientenname
