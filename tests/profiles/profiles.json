@@ -57,6 +57,11 @@
           "valid": true
         },
         {
+          "source": "valid/diagnose-valid-ursache-procedure.json",
+          "description": "Valid: SNOMED CT-coded Condition with extension:Ursache (condition-dueTo) referencing a Procedure (#106)",
+          "valid": true
+        },
+        {
           "source": "invalid/diagnose-invalid-missing-code.json",
           "description": "Invalid: Condition.code is absent (violates code 1..)",
           "valid": false,
