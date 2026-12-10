@@ -15,7 +15,7 @@ Die meisten in diesem Leitfaden verwendeten ValueSets verweisen auf externe Code
 
 **Hinweis:** Die ValueSet-Expansionen in diesem Implementierungsleitfaden wurden mit dem Terminologieserver der Service Unit Terminologische Dienste (SU-TermServ) generiert: [https://mii-termserv.de/](https://mii-termserv.de/). Für Validierungszwecke MÜSSEN Expansionen über einen FHIR-Terminologieserver erstellt werden.
 
-**SNOMED CT Version:** ValueSets, die SNOMED CT verwenden, nutzen für Expansionen die Version `http://snomed.info/sct/900000000000207008/version/20260701` (Juli 2025).
+**SNOMED CT Version:** ValueSets, die SNOMED CT verwenden, nutzen für Expansionen die Version `http://snomed.info/sct/11000274103/version/20261115` (SNOMED CT German Edition, November 2026, basierend auf der International Edition vom 2026-10-01).
 
 #### Modul Person ValueSets
 

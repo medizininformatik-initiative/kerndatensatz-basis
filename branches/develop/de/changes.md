@@ -59,6 +59,10 @@ Diese Seite dokumentiert die Änderungen und Updates über Versionen des MII-Imp
 * **Changed:** [MII PR Prozedur Procedure](StructureDefinition-mii-pr-prozedur-procedure.md) — nur Dokumentation: Definition von `bodySite` präzisiert (SNOMED-CT-Prozedurcodes enthalten Körperstelle und Lateralität in der Regel präkoordiniert; `bodySite` SOLL diese nicht lediglich wiederholen) und erläutert, warum keine Invariante redundante Seitenangaben prüft. Siehe: [HDB-1077](https://hl7germany.atlassian.net/browse/HDB-1077)
 * **Changed:** [MII VS Prozedur OPS](ValueSet-mii-vs-prozedur-ops.md) — Beschreibung unabhängig von den enthaltenen Jahresversionen formuliert, Tippfehler korrigiert und Jahresspanne aus `copyright` entfernt. Keine Änderung der enthaltenen Codes. Siehe: [#82](https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/82)
 
+#### Terminologie-Updates
+
+* **Changed:** Alle SNOMED-CT-ValueSets und das [Terminologie-Manifest](Parameters-mii-param-base-manifest.md) verwenden jetzt die SNOMED CT German Edition `http://snomed.info/sct/11000274103/version/20261115` (November 2026, basierend auf der International Edition vom 2026-10-01) statt der International Edition `http://snomed.info/sct/900000000000207008/version/20260701`, wie im Modul Meta. Expansionen der intensional definierten SNOMED-CT-ValueSets können sich ändern, weil zwischen 2026-07-01 und 2026-10-01 Konzepte neu angelegt, geändert oder inaktiviert wurden; alle in diesem Leitfaden direkt verwendeten SNOMED-CT-Codes sind in der neuen Version aktiv. Siehe: [#110](https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/110)
+
 ### Version 2027.0.0-ballot
 
 **Datum:** 2026-09-10

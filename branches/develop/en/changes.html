@@ -410,6 +410,12 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Changed:</strong> <a href="ValueSet-mii-vs-prozedur-ops.html">MII VS Prozedur OPS</a> — description made independent of the included annual versions, typos fixed, and the year range removed from <code class="language-plaintext highlighter-rouge">copyright</code>. No change to the included codes. See: <a href="https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/82">#82</a></li>
 </ul>
 
+<h4 id="terminology-updates">Terminology Updates</h4>
+
+<ul>
+  <li><strong>Changed:</strong> All SNOMED CT ValueSets and the <a href="Parameters-mii-param-base-manifest.html">terminology manifest</a> now use the SNOMED CT German Edition <code class="language-plaintext highlighter-rouge">http://snomed.info/sct/11000274103/version/20261115</code> (November 2026, based on the International Edition of 2026-10-01) instead of the International Edition <code class="language-plaintext highlighter-rouge">http://snomed.info/sct/900000000000207008/version/20260701</code>, as in the Meta module. Expansions of the intensionally defined SNOMED CT ValueSets may change, because concepts were added, changed or inactivated between 2026-07-01 and 2026-10-01; all SNOMED CT codes used directly in this guide are active in the new version. See: <a href="https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/110">#110</a></li>
+</ul>
+
 <h3 id="version-202700-ballot">Version 2027.0.0-ballot</h3>
 
 <p><strong>Date:</strong> 2026-09-10</p>
@@ -454,7 +460,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Added:</strong> The <code class="language-plaintext highlighter-rouge">Procedure.bodySite</code> element now includes the FHIR core extension <code class="language-plaintext highlighter-rouge">http://hl7.org/fhir/StructureDefinition/bodySite</code> to support a detailed anatomic reference such as a <code class="language-plaintext highlighter-rouge">BodyStructure</code>. See: <a href="https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/85">#85</a></li>
 </ul>
 
-<h4 id="terminology-updates">Terminology Updates</h4>
+<h4 id="terminology-updates-1">Terminology Updates</h4>
 
 <ul>
   <li><strong>Added:</strong> The new <a href="ValueSet-mii-vs-person-recordedsexorgender-snomed.html">MII ValueSet Person Recorded Sex or Gender SNOMED</a> is bound with <code class="language-plaintext highlighter-rouge">preferred</code> strength to <code class="language-plaintext highlighter-rouge">Patient.extension:recordedSexOrGender.extension:value</code>. It includes SNOMED CT findings related to biological sex and the <code class="language-plaintext highlighter-rouge">Unknown</code> qualifier value.</li>
@@ -481,7 +487,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Changed:</strong> Versioning documentation now clarifies the Calendar Versioning scheme as a SemVer-compatible <code class="language-plaintext highlighter-rouge">YYYY.MINOR.PATCH[-label]</code> format and documents that published artifacts use the same version as the IG package</li>
 </ul>
 
-<h4 id="terminology-updates-1">Terminology Updates</h4>
+<h4 id="terminology-updates-2">Terminology Updates</h4>
 
 <ul>
   <li><strong>Added:</strong> ICD-10-GM 2026, OPS 2026, and Alpha-ID 2026 versions to respective ValueSet definitions <a href="https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/67">#67</a>, <a href="https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/66">#66</a></li>
@@ -514,7 +520,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Package ID:</strong> <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.base</code></li>
 </ul>
 
-<h4 id="terminology-updates-2">Terminology Updates</h4>
+<h4 id="terminology-updates-3">Terminology Updates</h4>
 
 <ul>
   <li><strong>Updated:</strong> Resources use SNOMED CT version <code class="language-plaintext highlighter-rouge">http://snomed.info/sct/900000000000207008/version/20250701</code> (July 2025) across modules to ensure stable <a href="http://hl7.org/fhir/R4/valueset.html#expansion">ValueSet expansion</a></li>
@@ -788,7 +794,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/en">Medical Informatics Initiative (MII)</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Tue, Dec 8, 2026 12:45+0000">2026-12-08</span>
+          Generated <span title="Thu, Dec 10, 2026 19:56+0000">2026-12-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
