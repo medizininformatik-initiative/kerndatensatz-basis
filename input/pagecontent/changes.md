@@ -52,6 +52,10 @@ Changes from the ballot reconciliation of `2027.0.0-ballot`. From this version o
 - **Changed:** [MII PR Prozedur Procedure](StructureDefinition-mii-pr-prozedur-procedure.html) — documentation only: clarified the definition of `bodySite` (SNOMED CT procedure codes usually include body site and laterality precoordinated; `bodySite` SHOULD NOT merely repeat them) and explained why no invariant checks redundant laterality statements. See: [HDB-1077](https://hl7germany.atlassian.net/browse/HDB-1077)
 - **Changed:** [MII VS Prozedur OPS](ValueSet-mii-vs-prozedur-ops.html) — description made independent of the included annual versions, typos fixed, and the year range removed from `copyright`. No change to the included codes. See: [#82](https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/82)
 
+#### Terminology Updates
+
+- **Changed:** All SNOMED CT ValueSets and the [terminology manifest](Parameters-mii-param-base-manifest.html) now use the SNOMED CT German Edition `http://snomed.info/sct/11000274103/version/20261115` (November 2026, based on the International Edition of 2026-10-01) instead of the International Edition `http://snomed.info/sct/900000000000207008/version/20260701`, as in the Meta module. Expansions of the intensionally defined SNOMED CT ValueSets may change, because concepts were added, changed or inactivated between 2026-07-01 and 2026-10-01; all SNOMED CT codes used directly in this guide are active in the new version. See: [#110](https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/110)
+
 ### Version 2027.0.0-ballot
 
 **Date:** 2026-09-10
