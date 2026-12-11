@@ -31,11 +31,15 @@
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem|2.0.0"
+    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem|3.0.0-ballot"
+  },
+  {
+    "name" : "default-canonical-version",
+    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem|3.0.0-ballot"
   },
   {
     "name" : "system-version",
-    "valueCanonical" : "http://terminology.hl7.org/CodeSystem/v3-ActCode|10.0.0"
+    "valueCanonical" : "http://terminology.hl7.org/CodeSystem/v3-ActCode|11.0.0"
   },
   {
     "name" : "system-version",
@@ -47,23 +51,19 @@
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem|2.0.0"
-  },
-  {
-    "name" : "default-canonical-version",
     "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.2"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset|2.0.0"
+    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset|3.0.0-ballot"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset|2.0.0"
+    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset|3.0.0-ballot"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset|2.0.0"
+    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-computablevalueset|3.0.0-ballot"
   },
   {
     "name" : "default-valueset-version",
@@ -103,11 +103,11 @@
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecapabilitystatement|2.0.0"
+    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecapabilitystatement|3.0.0-ballot"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecapabilitystatement|2.0.0"
+    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecapabilitystatement|3.0.0-ballot"
   },
   {
     "name" : "default-canonical-version",
@@ -447,15 +447,15 @@
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide|2.0.0"
+    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide|3.0.0-ballot"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableimplementationguide|2.0.0"
+    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableimplementationguide|3.0.0-ballot"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-implementationguide|2.0.0"
+    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-implementationguide|3.0.0-ballot"
   },
   {
     "name" : "default-canonical-version",
@@ -491,11 +491,11 @@
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|2.0.0"
+    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|2.0.0"
+    "valueCanonical" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|3.0.0-ballot"
   },
   {
     "name" : "default-canonical-version",
@@ -591,15 +591,15 @@
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/condition-related|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/condition-related|5.4.1"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/condition-assertedDate|5.4.1"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/condition-dueTo|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/condition-dueTo|5.4.1"
   },
   {
     "name" : "default-canonical-version",
@@ -643,7 +643,7 @@
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/bodySite|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/bodySite|5.4.1"
   },
   {
     "name" : "default-valueset-version",
@@ -755,19 +755,19 @@
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/allergyintolerance-abatement|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/allergyintolerance-abatement|5.4.1"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/patient-birthPlace|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/patient-birthPlace|5.4.1"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/patient-citizenship|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/patient-citizenship|5.4.1"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/patient-nationality|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/patient-nationality|5.4.1"
   },
   {
     "name" : "default-canonical-version",
@@ -779,7 +779,7 @@
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/data-absent-reason|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/data-absent-reason|5.4.1"
   },
   {
     "name" : "default-valueset-version",
@@ -811,23 +811,23 @@
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-precinct|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-precinct|5.4.1"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetName|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetName|5.4.1"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-houseNumber|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-houseNumber|5.4.1"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-additionalLocator|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-additionalLocator|5.4.1"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-postBox|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-postBox|5.4.1"
   },
   {
     "name" : "default-canonical-version",
@@ -839,7 +839,7 @@
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/iso21090-codedString|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/iso21090-codedString|5.4.1"
   },
   {
     "name" : "default-valueset-version",
@@ -851,11 +851,11 @@
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender|5.4.1"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/patient-sexParameterForClinicalUse|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/patient-sexParameterForClinicalUse|5.4.1"
   },
   {
     "name" : "default-valueset-version",
@@ -883,15 +883,15 @@
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/humanname-own-name|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/humanname-own-name|5.4.1"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/humanname-own-prefix|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/humanname-own-prefix|5.4.1"
   },
   {
     "name" : "default-canonical-version",
-    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/iso21090-EN-qualifier|5.3.0"
+    "valueCanonical" : "http://hl7.org/fhir/StructureDefinition/iso21090-EN-qualifier|5.4.1"
   },
   {
     "name" : "default-valueset-version",

@@ -358,6 +358,13 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Änderungen aus der Ballot-Kommentierung zu <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code>. Ab dieser Version beginnt jeder Eintrag mit einem Link auf das betroffene Artefakt.</p>
 
+<h4 id="dokumentation">Dokumentation</h4>
+
+<ul>
+  <li><strong>Changed:</strong> Abhängigkeiten aktualisiert, abgestimmt mit dem Modul Meta: <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.1.0 → 7.5.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.2.0 → 5.4.1. Module, die von Basis und Meta abhängen, verwenden damit eine einzige CRMI-Version.</li>
+  <li><strong>Changed:</strong> <a href="CodeSystem-mii-cs-fall-supplement-act-encounter-code.html">MII CS Fall Supplement ActEncounterCode</a>, <a href="CodeSystem-mii-cs-fall-supplement-patient-class.html">MII CS Fall Supplement PatientClass</a>, <a href="CodeSystem-mii-cs-diagnose-lebensphase-supplement-snomed.html">MII CS Diagnose Lebensphase Supplement SNOMED</a> — beanspruchen jetzt auch das CRMI-Profil ShareableCodeSystem. CRMI 3.0.0-ballot fordert <code class="language-plaintext highlighter-rouge">CodeSystem.caseSensitive</code> nicht mehr, das ein Supplement nicht angeben soll.</li>
+</ul>
+
 <h4 id="modul-person">Modul Person</h4>
 
 <ul>
@@ -420,7 +427,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p><strong>Datum:</strong> 2026-09-10</p>
 
-<h4 id="dokumentation">Dokumentation</h4>
+<h4 id="dokumentation-1">Dokumentation</h4>
 
 <ul>
   <li><strong>Added:</strong> Allgemeine Leitlinien zum Umgang mit Storno-Kennzeichen aus Quellsystemen ergänzt, einschließlich ressourcenspezifischer Statusabbildungen, Filterung bei der Erstbeladung, späterer Korrekturen und Filterung für die Datennutzung. Siehe: <a href="https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/71">#71</a></li>
@@ -473,7 +480,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p><strong>Datum:</strong> 2026-07-20</p>
 
-<h4 id="dokumentation-1">Dokumentation</h4>
+<h4 id="dokumentation-2">Dokumentation</h4>
 
 <ul>
   <li><strong>Added:</strong> Eine Liste der Konformitätsanforderungen ist in der englischen Version der <a href="conformance.html">Conformance Seite</a> verfügbar</li>
@@ -794,7 +801,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/en">Medical Informatics Initiative (MII)</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Thu, Dec 10, 2026 19:56+0000">2026-12-10</span>
+          Erstellt <span title="Fri, Dec 11, 2026 10:26+0000">2026-12-11</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
