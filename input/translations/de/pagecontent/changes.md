@@ -8,6 +8,11 @@ Diese Seite dokumentiert die Änderungen und Updates über Versionen des MII-Imp
 
 Änderungen aus der Ballot-Kommentierung zu `2027.0.0-ballot`. Ab dieser Version beginnt jeder Eintrag mit einem Link auf das betroffene Artefakt.
 
+#### Dokumentation
+
+- **Changed:** Abhängigkeiten aktualisiert, abgestimmt mit dem Modul Meta: `hl7.fhir.uv.crmi` 2.0.0 → 3.0.0-ballot, `hl7.terminology.r4` 7.1.0 → 7.5.0, `hl7.fhir.uv.extensions.r4` 5.2.0 → 5.4.1. Module, die von Basis und Meta abhängen, verwenden damit eine einzige CRMI-Version.
+- **Changed:** [MII CS Fall Supplement ActEncounterCode](CodeSystem-mii-cs-fall-supplement-act-encounter-code.html), [MII CS Fall Supplement PatientClass](CodeSystem-mii-cs-fall-supplement-patient-class.html), [MII CS Diagnose Lebensphase Supplement SNOMED](CodeSystem-mii-cs-diagnose-lebensphase-supplement-snomed.html) — beanspruchen jetzt auch das CRMI-Profil ShareableCodeSystem. CRMI 3.0.0-ballot fordert `CodeSystem.caseSensitive` nicht mehr, das ein Supplement nicht angeben soll.
+
 #### Modul Person
 
 - **Changed:** [MII PR Person Patient](StructureDefinition-mii-pr-person-patient.html), [MII PR Person Patient (Pseudonymisiert)](StructureDefinition-mii-pr-person-patient-pseudonymisiert.html) — Die Invariante `pat-cnt-2or3-char` (Schweregrad warning) an den Adress-Slices prüft jetzt die Extension `Address.country.extension:countryCode` (`iso21090-codedString`, ISO 3166-1 alpha-2) statt `Address.country`, sodass `Address.country` auch andere Werte wie DEÜV-Länderschlüssel enthalten darf. Alpha-3-Codes werden nicht mehr akzeptiert, da `AddressDeBasis` die Extension an alpha-2 bindet (*required*). Die Beispiele codieren das Land jetzt in der Extension. Siehe: [HDB-1069](https://hl7germany.atlassian.net/browse/HDB-1069), [HDB-935](https://hl7germany.atlassian.net/browse/HDB-935)
