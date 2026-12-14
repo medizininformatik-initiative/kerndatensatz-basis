@@ -68,6 +68,29 @@ RuleSet: CRMIArtifactContributors
 * ^extension[=].valueContactDetail.telecom[+].system = #url
 * ^extension[=].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
 
+RuleSet: CRMIArtifactContributorsBiobank
+* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-author"
+* ^extension[=].valueContactDetail.telecom[+].system = #email
+* ^extension[=].valueContactDetail.telecom[=].value = "noemi.deppenwiese@uk-erlangen.de"
+* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-editor"
+* ^extension[=].valueContactDetail.name = "Taskforce Core Data Set"
+* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-reviewer"
+* ^extension[=].valueContactDetail.name = "Interoperability Working Group"
+* ^extension[=].valueContactDetail.telecom[+].system = #url
+* ^extension[=].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-reviewer"
+* ^extension[=].valueContactDetail.name = "National Steering Committee"
+* ^extension[=].valueContactDetail.telecom[+].system = #url
+* ^extension[=].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
+* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-endorser"
+* ^extension[=].valueContactDetail.name = "Interoperability Working Group"
+* ^extension[=].valueContactDetail.telecom[+].system = #url
+* ^extension[=].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/interoperability-working-group"
+* ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-endorser"
+* ^extension[=].valueContactDetail.name = "National Steering Committee"
+* ^extension[=].valueContactDetail.telecom[+].system = #url
+* ^extension[=].valueContactDetail.telecom[=].value = "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
+
 RuleSet: CRMIArtifactContributorsInstance
 * extension[+].url = "http://hl7.org/fhir/StructureDefinition/artifact-author"
 * extension[=].valueContactDetail.telecom[+].system = #email
