@@ -1,18 +1,6 @@
-# MII PR Person Patient (Pseudonymisiert) - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Person Patient (Pseudonymisiert)**
+# MII PR Person Patient (Pseudonymisiert) - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Resource Profile: MII PR Person Patient (Pseudonymisiert) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_PR_Person_PatientPseudonymisiert |
-
- 
-Demographics and other administrative information about a patient. 
 
 **Example Usage Scenarios:**
 
@@ -21,7 +9,7 @@ Demographics and other administrative information about a patient.
 * Enable health insurance-based analyses (e.g., NUM-CON-MON use case) using IK numbers without revealing individual insurance IDs
 * Maintain coarse demographic granularity for research cohort formation while preventing re-identification
 
-##### ⚠️ Important: Pseudonymization Validation Limitations
+### ⚠️ Important: Pseudonymization Validation Limitations
 
 This profile **does not contain rules to validate correct pseudonymization**. Successful validation against this profile does **not** guarantee that technically or legally compliant pseudonymization has been performed.
 
@@ -31,7 +19,7 @@ Pseudonymization requirements vary by project context and cannot be fully repres
 
 This section provides detailed implementation guidance for the MII Pseudonymized Patient Profile.
 
-##### FHIR Core Extension Note
+#### FHIR Core Extension Note
 
 The pseudonymized Patient profile also carries the FHIR core Patient extensions `patient-birthPlace`, `patient-citizenship`, and `patient-nationality` to represent the patient's place of birth, legal citizenship, and nationality where available under the pseudonymized representation.
 
@@ -105,7 +93,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -131,7 +119,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-person-pat
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -248,7 +236,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-person-pat
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Person_PatientPseudonymisiert",
   "title" : "MII PR Person Patient (Pseudonymisiert)",
   "_title" : {
@@ -1074,8 +1062,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-person-pat
       "constraint" : [{
         "key" : "pat-cnt-2or3-char",
         "severity" : "warning",
-        "human" : "The content of the country element (if present) SHALL be selected EITHER from ValueSet ISO Country Alpha-2 http://hl7.org/fhir/ValueSet/iso3166-1-2 OR MAY be selected from ISO Country Alpha-3 Value Set http://hl7.org/fhir/ValueSet/iso3166-1-3, IF the country is not specified in value Set ISO Country Alpha-2 http://hl7.org/fhir/ValueSet/iso3166-1-2.",
-        "expression" : "country.empty() or (country.memberOf('http://hl7.org/fhir/ValueSet/iso3166-1-2') or country.memberOf('http://hl7.org/fhir/ValueSet/iso3166-1-3'))",
+        "human" : "If the country element is present, the country SHOULD also be coded in the extension countryCode (http://hl7.org/fhir/StructureDefinition/iso21090-codedString) with a code from ValueSet ISO Country Alpha-2 http://hl7.org/fhir/ValueSet/iso3166-1-2. Address.country itself may carry other values (e.g. DEÜV country codes).",
+        "expression" : "country.empty() or country.extension('http://hl7.org/fhir/StructureDefinition/iso21090-codedString').where(value.memberOf('http://hl7.org/fhir/ValueSet/iso3166-1-2')).exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert"
       }],
       "mustSupport" : true

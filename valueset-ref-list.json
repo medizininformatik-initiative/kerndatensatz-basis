@@ -9,8 +9,8 @@
     "systems" : ["http://fhir.de/CodeSystem/KontaktDiagnoseProzedur"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html" : "MII PR Fall Kontakt mit einer Gesundheitseinrichtung",
-    "ValueSet-mii-vs-fall-diagnosis-use.html" : "MII VS Fall Diagnosis Use"
+    "ValueSet-mii-vs-fall-diagnosis-use.html" : "MII VS Fall Diagnosis Use",
+    "StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html" : "MII PR Fall Kontakt mit einer Gesundheitseinrichtung"
   },
   {
     "url" : "http://fhir.de/ValueSet/Diagnosesubtyp",
@@ -23,8 +23,8 @@
     "http://fhir.de/CodeSystem/KontaktDiagnoseProzedur"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html" : "MII PR Fall Kontakt mit einer Gesundheitseinrichtung",
-    "ValueSet-mii-vs-fall-diagnosis-use.html" : "MII VS Fall Diagnosis Use"
+    "ValueSet-mii-vs-fall-diagnosis-use.html" : "MII VS Fall Diagnosis Use",
+    "StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html" : "MII PR Fall Kontakt mit einer Gesundheitseinrichtung"
   },
   {
     "url" : "http://fhir.de/ValueSet/EncounterClassDE",
@@ -123,8 +123,9 @@
     "uses" : {
     },
     "StructureDefinition-mii-lm-person.html" : "MII LM Person",
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "ConceptMap-mii-cm-person-recordedsexorgender-snomed-administrative-gender.html" : "MII CM Person Recorded Sex or Gender SNOMED to Administrative Gender",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/allergy-intolerance-category",
@@ -253,8 +254,8 @@
     "systems" : ["urn:iso:std:iso:3166"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/reaction-event-severity",
@@ -343,8 +344,58 @@
     "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
   },
   {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0916",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "Hl7VSRelevantClincialInformation",
+    "title" : "hl7VS-relevantClincialInformation",
+    "description" : "Value Set of codes that specify additional clinical information about the patient or specimen to report the supporting and/or suspected diagnosis and clinical findings on requests for interpreted diagnostic studies.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0916"],
+    "oids" : ["2.16.840.1.113883.21.440"],
+    "sources" : ["2.16.840.1.113883.21.440"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "https://fhir.kbv.de/ValueSet/KBV_VS_AllergyIntolerance_Manifestation_SNOMED_CT",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "KBV_VS_AllergyIntolerance_Manifestation_SNOMED_CT",
+    "title" : "Allergien Überempfindlichkeitsreaktionen Manifestation",
+    "description" : "Dieses Valueset enthält Konzepte über die mögliche Manifestation von allergischen und anderen Überempfindlichkeitsreaktionen. Es erhebt keinen Anspruch auf Vollständigkeit, sondern wird bedarfsgesteuert weiterentwickelt werden.",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance"
+  },
+  {
+    "url" : "https://fhir.kbv.de/ValueSet/KBV_VS_AllergyIntolerance_Substance_SNOMED_CT",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "KBV_VS_AllergyIntolerance_Substance_SNOMED_CT",
+    "title" : "Allergien Überempfindlichkeitsreaktionen Auslösende Substanz",
+    "description" : "Dieses Valueset enthält Konzepte über auslösende Substanzen von allergischen und anderen Überempfindlichkeitsreaktionen. Es erhebt keinen Anspruch auf Vollständigkeit, sondern wird bedarfsgesteuert weiterentwickelt werden.",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance"
+  },
+  {
+    "url" : "https://terminologien.bfarm.de/fhir/ValueSet/icdo-topography",
+    "version" : "3.2",
+    "status" : "active",
+    "name" : "ICDO_Topography",
+    "title" : "ICD-O-3 Topographische Schlüsselnummern",
+    "description" : "Die Internationale Klassifikation der Krankheiten für die Onkologie, Dritte Ausgabe (ICD-O-3) Zweite Revision 2019 ist die amtliche Klassifikation zur Verschlüsselung von Tumorerkrankungen, die vorrangig in Krebsregistern in Deutschland verwendet wird. Die ICD-O-3 ist eine duale Klassifikation. Sie enthält einen Schlüssel für die Lokalisation und einen Schlüssel für die Histologie einer Neubildung. Der Lokalisationskode beschreibt den Sitz der Neubildung und verwendet in der Regel dieselben drei- und vierstelligen Schlüsselnummern, die in der ICD-10 für die bösartigen Neubildungen benutzt werden. Dies führt zu einer größeren Genauigkeit bei der Kodierung der Lokalisation benigner Tumoren, als sie in der ICD-10 erreicht wird. Der morphologische Kode beschreibt den Zelltyp der Neubildung und ihr biologisches Verhalten. Er charakterisiert sozusagen die Neubildung selbst. ValueSet mit allen topographischen Schlüsselnummern der ICD-O-3",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/icd-o-3"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Diagnose_DiagnoseCodes_SNOMED",
     "title" : "MII VS Diagnose Diagnose-Codes SNOMED",
@@ -356,11 +407,11 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-alphaid",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Diagnose_AlphaID",
     "title" : "MII VS Diagnose Alpha-ID",
-    "description" : "Enthaelt Alpha-ID-Codes der aller verfügbarer Versionen",
+    "description" : "Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der Alpha-ID (ab 2018). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt.",
     "systems" : ["http://fhir.de/CodeSystem/bfarm/alpha-id"],
     "uses" : {
     },
@@ -368,7 +419,7 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-bodystructure-snomed",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Diagnose_BodyStructure_SNOMED",
     "title" : "MII VS Diagnose BodyStructure SNOMED",
@@ -380,11 +431,11 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Diagnose_ICD10GM",
     "title" : "MII VS Diagnose ICD-10-GM",
-    "description" : "Enthaelt ICD-10-GM-Codes der aller verfügbarer Versionen",
+    "description" : "Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der ICD-10-GM (ab 2009). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt.",
     "systems" : ["http://fhir.de/CodeSystem/bfarm/icd-10-gm"],
     "uses" : {
     },
@@ -392,7 +443,7 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Diagnose_Orphanet",
     "title" : "MII VS Diagnose Orphanet",
@@ -404,7 +455,7 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/identifier-type-codes",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Fall_IdentifierTypeCodes",
     "title" : "MII VS Fall Identifier Type Codes",
@@ -416,7 +467,7 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/location-physical-type",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Fall_LocationPhysicalType",
     "title" : "MII VS Fall Location Physical Type",
@@ -428,7 +479,7 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/mii-vs-fall-diagnosis-use",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Fall_Diagnosis_Use",
     "title" : "MII VS Fall Diagnosis Use",
@@ -441,7 +492,7 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/Vitalstatus",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Person_Vitalstatus",
     "title" : "MII VS Person Vitalstatus",
@@ -453,7 +504,7 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/mii-vs-person-icd10who",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Person_ICD10WHO",
     "title" : "MII VS Person ICD-10-WHO",
@@ -465,11 +516,11 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/mii-vs-prozedur-ops",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Prozedur_OPS",
     "title" : "MII VS Prozedur OPS",
-    "description" : "Enthaelt OPS-Codes der aller verfügbarer Versionen",
+    "description" : "Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der OPS (ab 2010). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt.",
     "systems" : ["http://fhir.de/CodeSystem/bfarm/ops"],
     "uses" : {
     },
@@ -477,7 +528,7 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-category-sct",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Prozedur_OpsKategorien_SNOMEDCT",
     "title" : "MII VS Prozedur OPS Kategorien [SNOMED CT]",
@@ -489,7 +540,7 @@
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-intend",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Prozedur_Durchfuehrungsabsicht_SNOMEDCT",
     "title" : "MII VS Prozedur Durchführungsabsicht [SNOMED CT]",
@@ -497,12 +548,12 @@
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
-    "StructureDefinition-mii-ex-prozedur-durchfuehrungsabsicht.html" : "MII EX Prozedur Durchführungsabsicht"
+    "StructureDefinition-mii-ex-prozedur-durchfuehrungsabsicht.html" : "MII EX Prozedur Durchführungsabsicht",
+    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-sct",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Prozedur_Prozeduren_SNOMEDCT",
     "title" : "MII VS Prozedur Prozeduren [SNOMED CT]",
@@ -513,8 +564,92 @@
     "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure"
   },
   {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-biosafety-level-snomedct",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Biosafety_Level_SNOMEDCT",
+    "title" : "MII VS Biobank Biosafety-Level Einstufung [SNOMED CT]",
+    "description" : "ValueSet zur Auswahl der Biosafety-Level-Einstufung einer Probe (SNOMED CT), inklusive eines Codes für 'keine Infektionsgefahr bekannt'.",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-ex-biobank-biosafety-level.html" : "MII EX Biobank Biosafety-Level"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-body-structures-sct",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_BodyStructures_SCT",
+    "title" : "MII VS Biobank BodyStructures SCT",
+    "description" : "Value Set for Specimen Collection Body Structures (SNOMED CT)",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-containertyp-sct",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Containertyp_SCT",
+    "title" : "MII VS Biobank Containertyp SCT",
+    "description" : "Value Set for Container Types (SNOMED CT)",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-laboratory-procedure-sct",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Laboratory_Procedure_SCT",
+    "title" : "MII VS Biobank Laboratory Procedure SCT",
+    "description" : "Value Set for Specimen Processing Laboratory Procedures (SNOMED CT)",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenart-sct",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Probenart_SCT",
+    "title" : "MII VS Biobank Probenart SCT",
+    "description" : "Value Set for Sample Types (SNOMED CT)",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenebene",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Probenebene",
+    "title" : "MII VS Biobank Probenebene",
+    "description" : "Value Set for specimen hierarchy levels in Biobanking",
+    "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-ex-biobank-ebene.html" : "MII EX Biobank Ebene"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-substance-additive-sct",
+    "version" : "2027.0.0",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Substance_Additive_SCT",
+    "title" : "MII VS Biobank Substance Additive",
+    "description" : "Value Set for Substance Additives (SNOMED CT)",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-substance-additiv.html" : "MII PR Biobank Substance Additiv"
+  },
+  {
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-person/ValueSet/mii-vs-person-recordedsexorgender-snomed",
-    "version" : "2027.0.0-ballot",
+    "version" : "2027.0.0",
     "status" : "active",
     "name" : "MII_VS_Person_recordedSexOrGender_SNOMED",
     "title" : "MII VS Person Recorded Sex or Gender SNOMED",
@@ -522,6 +657,7 @@
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "ConceptMap-mii-cm-person-recordedsexorgender-snomed-administrative-gender.html" : "MII CM Person Recorded Sex or Gender SNOMED to Administrative Gender"
   }]
 }

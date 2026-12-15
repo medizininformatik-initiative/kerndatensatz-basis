@@ -1,18 +1,6 @@
-# MII CS Person Vitalstatus - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Person Vitalstatus**
+# MII CS Person Vitalstatus - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## CodeSystem: MII CS Person Vitalstatus 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_CS_Person_Vitalstatus |
-
- 
-Vitalstatus des Patienten 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
@@ -42,7 +30,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -80,16 +68,6 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
         "display" : "Package"
       }]
     }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
-    }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2024-03-07"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
@@ -163,9 +141,19 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
         "code" : "C25717"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2024-03-07"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CS_Person_Vitalstatus",
   "title" : "MII CS Person Vitalstatus",
   "status" : "active",

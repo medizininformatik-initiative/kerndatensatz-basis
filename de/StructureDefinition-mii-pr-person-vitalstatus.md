@@ -1,26 +1,13 @@
-# MII PR Person Vitalstatus - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Person Vitalstatus**
+# MII PR Person Vitalstatus - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Ressourcenprofil: MII PR Person Vitalstatus 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_PR_Person_Vitalstatus |
-
- 
-Vitalstatus einer Patientin oder eines Patienten. 
 
 **Beispielhafte Anwendungsszenarien:**
 
 * Dokumentation des Vitalstatus (lebend/verstorben) einer PatientIn zu bestimmten Zeitpunkten
 * Nachverfolgung des letzten bekannten Lebenszeitpunktes für PatientInnen in klinischen und Forschungskontexten
-* Erfassung von Vitalstatus-Observationen bei jeder Krankenhausaufnahme und Entlassung
+* Erfassung des letzten bekannten Lebendzeitpunkts, z. B. anlässlich von Aufnahme, Entlassung oder ambulantem Kontakt
 * Unterstützung von Mortalitätsanalysen und Überlebensstudien in Forschungsanwendungen
-* Pflege der Vitalstatus-Historie durch mehrere Observation-Instanzen über die Zeit
 
 ### Profilspezifische Implementierungshinweise
 
@@ -28,15 +15,16 @@ Dieser Abschnitt enthält detaillierte Implementierungshinweise für das MII-Vit
 
 #### Anforderungen an Observation-Instanzen
 
-**Mehrere Observationen:**
+**Letzter Status oder Historie:**
 
-* Für jede Beobachtung/Angabe des Vitalstatus einer PatientIn **MUSS** eine **neue** Observation-Instanz erzeugt werden
-* Alle Observation-Instanzen **MÜSSEN** `status='final'` haben
 * Jede Instanz repräsentiert eine zeitpunktbezogene Aussage über den Vitalstatus der PatientIn
+* Alle Observation-Instanzen **MÜSSEN** `status='final'` haben
+* Für PatientInnen ohne bekannten Tod benötigen Überlebenszeitanalysen (z. B. Kaplan-Meier) nur den **letzten bekannten Lebendzeitpunkt**. Datenintegrationszentren **KÖNNEN** daher je PatientIn nur die jüngste Vitalstatus-Observation vorhalten: Sie wird aktualisiert, sobald ein neuerer Zeitpunkt bekannt wird, oder ältere, automatisch erzeugte Instanzen werden gelöscht. Eine Historie aus mehreren Instanzen **KANN** weiterhin geführt werden.
+* Das Fehlen von `Patient.deceased[x]` bedeutet **nicht**, dass die PatientIn lebt. Die Vitalstatus-Observation hält fest, wann die PatientIn nachweislich gelebt hat.
 
 **Häufigkeit der Dokumentation:**
 
-* Der Vitalstatus ("letzter bekannter Lebenszeitpunkt") **SOLL** mindestens bei jeder Aufnahme/Entlassung anlassbezogen als Observation erstellt werden
+* Der Vitalstatus ("letzter bekannter Lebenszeitpunkt") **SOLL** erstellt oder aktualisiert werden, sobald ein neuer gesicherter Lebendzeitpunkt bekannt wird, z. B. bei Aufnahme, Entlassung oder einem ambulanten Kontakt
 * Die Häufigkeit der Erhebung ist ansonsten nicht weiter geregelt und kann variieren
 * Die Quelldaten sind oft nur schwer zu erschließen und erfordern möglicherweise manuelle Recherche (z.B. Kontaktaufnahme, öffentliche Informationen wie Todesanzeigen)
 
@@ -93,8 +81,8 @@ Siehe [Formal Views](#profile) für das vollständige ValueSet-Binding.
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-person-observation-vitalstatus-discharge](Observation-mii-exa-person-observation-vitalstatus-discharge.md) and [Observation/mii-exa-person-observation-vitalstatus](Observation-mii-exa-person-observation-vitalstatus.md)
-* CapabilityStatements using this Profile: [MII CPS Person CapabilityStatement](CapabilityStatement-mii-cps-person-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-person-observation-vitalstatus-discharge](Observation-mii-exa-person-observation-vitalstatus-discharge.md) and [Observation/mii-exa-person-observation-vitalstatus](Observation-mii-exa-person-observation-vitalstatus.md)
+* CapabilityStatements using this Profil: [MII CPS Person CapabilityStatement](CapabilityStatement-mii-cps-person-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.base|current/StructureDefinition/StructureDefinition-mii-pr-person-vitalstatus.json)
 
@@ -122,21 +110,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 13 elements
- Must-Support: 25 elements
- Fixed: 1 element
- Prohibited: 4 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.value[x].coding
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -156,21 +129,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 13 elements
- Must-Support: 25 elements
- Fixed: 1 element
- Prohibited: 4 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.value[x].coding
 
  
 
@@ -196,7 +154,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-perso
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -313,7 +271,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-perso
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Person_Vitalstatus",
   "title" : "MII PR Person Vitalstatus",
   "_title" : {

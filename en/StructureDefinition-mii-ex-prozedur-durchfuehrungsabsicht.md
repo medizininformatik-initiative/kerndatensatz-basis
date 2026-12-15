@@ -1,17 +1,6 @@
-# MII EX Prozedur Durchführungsabsicht - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Prozedur Durchführungsabsicht**
+# MII EX Prozedur Durchführungsabsicht - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Extension: MII EX Prozedur Durchführungsabsicht 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_EX_Prozedur_Durchfuehrungsabsicht |
-
-Intention der Prozedur
 
 **Context of Use**
 
@@ -26,7 +15,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Extension Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -52,7 +41,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-prozedur-d
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -178,7 +167,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-prozedur-d
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Prozedur_Durchfuehrungsabsicht",
   "title" : "MII EX Prozedur Durchführungsabsicht",
   "status" : "active",

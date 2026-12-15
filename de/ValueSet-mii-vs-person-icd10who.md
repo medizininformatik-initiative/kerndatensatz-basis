@@ -1,19 +1,6 @@
-# MII VS Person ICD-10-WHO - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Person ICD-10-WHO**
+# MII VS Person ICD-10-WHO - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## ValueSet: MII VS Person ICD-10-WHO (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/mii-vs-person-icd10who | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_VS_Person_ICD10WHO |
-| **Copyright/Rechtliches**: BfArM - Bundesinstitut für Arzneimittel und Medizinprodukte | |
-
- 
-MII VS Person ICD-10-WHO 
 
  **References** 
 
@@ -49,7 +36,7 @@ MII VS Person ICD-10-WHO
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -90,12 +77,6 @@ MII VS Person ICD-10-WHO
         "code" : "package",
         "display" : "Package"
       }]
-    }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
     }
   },
   {
@@ -154,10 +135,6 @@ MII VS Person ICD-10-WHO
     }
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2024-03-07"
-  },
-  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
     "valueCodeableConcept" : {
       "coding" : [{
@@ -174,9 +151,19 @@ MII VS Person ICD-10-WHO
         "code" : "C15607"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2024-03-07"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/mii-vs-person-icd10who",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Person_ICD10WHO",
   "title" : "MII VS Person ICD-10-WHO",
   "status" : "active",

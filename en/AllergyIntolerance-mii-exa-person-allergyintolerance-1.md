@@ -1,8 +1,4 @@
-# mii-exa-person-allergyintolerance-1 - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-person-allergyintolerance-1**
+# mii-exa-person-allergyintolerance-1 - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Example AllergyIntolerance: mii-exa-person-allergyintolerance-1
 
@@ -26,9 +22,9 @@ Profile: [MII PR Person Allergy Intolerance](StructureDefinition-mii-pr-person-a
 
 **code**: Penicillin
 
-**patient**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1998-09-19 ( Medical record number (use: usual, ))](Patient-mii-exa-person-patient-1.md)
+**patient**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1998-09-19 ( Medical record number: 42285243 (use: usual))](Patient-mii-exa-person-patient-1.md)
 
-**encounter**: [Encounter: extension = ; identifier = Visit number; status = finished; class = ambulatory (ActCode#AMB); type = Abteilungskontakt; priority = emergency; period = 2020-01-08 07:00:00+0100 --> 2020-01-08 09:00:00+0100](Encounter-mii-exa-fall-kontakt-gesundheitseinrichtung-9.md)
+**encounter**: [Encounter: extension = ; identifier = Visit number: A1E; status = finished; class = ambulatory (ActCode#AMB); type = Abteilungskontakt; priority = emergency; period = 2020-01-08 07:00:00+0100 --> 2020-01-08 09:00:00+0100](Encounter-mii-exa-fall-kontakt-gesundheitseinrichtung-9.md)
 
 **recordedDate**: 2020-01-08
 
@@ -37,7 +33,7 @@ Profile: [MII PR Person Allergy Intolerance](StructureDefinition-mii-pr-person-a
 | | | |
 | :--- | :--- | :--- |
 | - | **Manifestation** | **Severity** |
-| * | Atopic dermatitis | Severe |
+| * | Maculopapular eruption | Severe |
 
 
 
@@ -83,8 +79,8 @@ Profile: [MII PR Person Allergy Intolerance](StructureDefinition-mii-pr-person-a
     "manifestation" : [{
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "code" : "24079001",
-        "display" : "Atopic dermatitis"
+        "code" : "247471006",
+        "display" : "Maculopapular eruption"
       }]
     }],
     "severity" : "severe"

@@ -1,8 +1,4 @@
-# General Requirements - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Conformance**](conformance.md)
-* **General Requirements**
+# General Requirements - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## General Requirements
 

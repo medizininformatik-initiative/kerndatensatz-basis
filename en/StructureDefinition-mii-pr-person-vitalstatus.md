@@ -1,26 +1,13 @@
-# MII PR Person Vitalstatus - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Person Vitalstatus**
+# MII PR Person Vitalstatus - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Resource Profile: MII PR Person Vitalstatus 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_PR_Person_Vitalstatus |
-
- 
-Vital status of a patient. 
 
 **Example Usage Scenarios:**
 
 * Document the vital status (alive/deceased) of a patient at specific points in time
 * Track the last known alive timepoint for patients in clinical and research contexts
-* Record vital status observations at each hospital admission and discharge
+* Record the last known alive timepoint, e.g. on admission, discharge or an outpatient encounter
 * Support mortality analyses and survival studies in research use cases
-* Maintain vital status history through multiple observation instances over time
 
 ### Profile Specific Implementation Guidance
 
@@ -28,15 +15,16 @@ This section provides detailed implementation guidance for the MII Vital Status 
 
 #### Observation Instance Requirements
 
-**Multiple Observations:**
+**Latest Status or History:**
 
-* A **new** Observation instance **MUST** be created for each observation/documentation of a patient's vital status
-* All Observation instances **MUST** have `status='final'`
 * Each instance represents a point-in-time assertion about the patient's vital status
+* All Observation instances **MUST** have `status='final'`
+* For patients without a known death, survival analyses (e.g. Kaplan-Meier) only need the **last known alive timepoint**. Data integration centres **MAY** therefore keep only the latest Vital Status Observation per patient: update it when a newer timepoint becomes known, or delete older, automatically generated instances. Keeping a history of several instances **MAY** still be done.
+* The absence of `Patient.deceased[x]` does **not** mean that the patient is alive. The Vital Status Observation records when the patient was verifiably alive.
 
 **Frequency of Documentation:**
 
-* Vital status ("last known alive timepoint") **SHOULD** be documented as an event-based Observation at least at each admission/discharge
+* Vital status ("last known alive timepoint") **SHOULD** be documented or updated as soon as a newer verified alive timepoint becomes known, e.g. on admission, discharge or an outpatient encounter
 * Frequency of vital status assessment is otherwise not strictly regulated and may vary
 * Source data is often difficult to obtain and may require manual research (e.g., contact attempts, public information such as death notices)
 
@@ -100,7 +88,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -126,7 +114,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-person-vit
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -243,7 +231,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-person-vit
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Person_Vitalstatus",
   "title" : "MII PR Person Vitalstatus",
   "_title" : {

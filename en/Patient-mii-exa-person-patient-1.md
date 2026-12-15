@@ -1,8 +1,4 @@
-# MII EXA Person Patient - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Person Patient**
+# MII EXA Person Patient - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Example Patient: MII EXA Person Patient
 
@@ -12,18 +8,18 @@
 
 -------
 
-Profile: [MII PR Person Patient](StructureDefinition-mii-pr-person-patient.md) version: 2027.0.0-ballot
+Profile: [MII PR Person Patient](StructureDefinition-mii-pr-person-patient.md) version: 2027.0.0
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-Maja Julia Van-der-Dussen (official) Female, DoB: 1998-09-19 ( Medical record number (use: usual, ))
+Maja Julia Van-der-Dussen (official) Female, DoB: 1998-09-19 ( Medical record number: 42285243 (use: usual))
 
 -------
 
 | | |
 | :--- | :--- |
 | Deceased: | false |
-| Other Id: | Krankenversichertennummer/A999999999 (use: official, ) |
+| Other Id: | Krankenversichertennummer/A999999999 (use: official) |
 | Alt. Name: | Bachmann (Name changed for Marriage) |
 | Contact Detail | Anna-Louisa-Karsch Str. 2 Berlin DE-BE 10178 DE |
 
@@ -43,7 +39,7 @@ Maja Julia Van-der-Dussen (official) Female, DoB: 1998-09-19 ( Medical record nu
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -51,7 +47,7 @@ Maja Julia Van-der-Dussen (official) Female, DoB: 1998-09-19 ( Medical record nu
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
     }],
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient|2027.0.0-ballot"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient|2027.0.0"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",
@@ -134,7 +130,17 @@ Maja Julia Van-der-Dussen (official) Female, DoB: 1998-09-19 ( Medical record nu
     },
     "state" : "DE-BE",
     "postalCode" : "10178",
-    "country" : "DE"
+    "country" : "DE",
+    "_country" : {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/iso21090-codedString",
+        "valueCoding" : {
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }
+      }]
+    }
   }]
 }
 

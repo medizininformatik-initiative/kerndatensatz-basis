@@ -1,19 +1,6 @@
-# MII VS Prozedur OPS Kategorien [SNOMED CT] - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Prozedur OPS Kategorien [SNOMED CT]**
+# MII VS Prozedur OPS Kategorien [SNOMED CT] - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## ValueSet: MII VS Prozedur OPS Kategorien [SNOMED CT] 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-category-sct | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_VS_Prozedur_OpsKategorien_SNOMEDCT |
-| **Copyright/Legal**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
-
- 
-Enthaelt alle SNOMED CT Codes für ein Mapping der OPS Klassentitel 
 
  **References** 
 
@@ -49,7 +36,7 @@ Enthaelt alle SNOMED CT Codes für ein Mapping der OPS Klassentitel
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -89,12 +76,6 @@ Enthaelt alle SNOMED CT Codes für ein Mapping der OPS Klassentitel
         "code" : "package",
         "display" : "Package"
       }]
-    }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
     }
   },
   {
@@ -153,10 +134,6 @@ Enthaelt alle SNOMED CT Codes für ein Mapping der OPS Klassentitel
     }
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2024-03-07"
-  },
-  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
     "valueCodeableConcept" : {
       "coding" : [{
@@ -164,9 +141,19 @@ Enthaelt alle SNOMED CT Codes für ein Mapping der OPS Klassentitel
         "code" : "C25218"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2024-03-07"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-category-sct",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Prozedur_OpsKategorien_SNOMEDCT",
   "title" : "MII VS Prozedur OPS Kategorien [SNOMED CT]",
   "status" : "active",
@@ -193,7 +180,7 @@ Enthaelt alle SNOMED CT Codes für ein Mapping der OPS Klassentitel
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "165197003",
         "display" : "Diagnostic assessment"

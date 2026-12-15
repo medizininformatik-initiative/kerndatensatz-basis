@@ -1,18 +1,6 @@
-# MII VS Fall Identifier Type Codes - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Fall Identifier Type Codes**
+# MII VS Fall Identifier Type Codes - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## ValueSet: MII VS Fall Identifier Type Codes 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/identifier-type-codes | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_VS_Fall_IdentifierTypeCodes |
-
- 
-A coded type for an identifier that can be used to determine which identifier to use for a specific purpose. 
 
  **References** 
 
@@ -48,7 +36,7 @@ A coded type for an identifier that can be used to determine which identifier to
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -89,12 +77,6 @@ A coded type for an identifier that can be used to determine which identifier to
         "code" : "package",
         "display" : "Package"
       }]
-    }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
     }
   },
   {
@@ -153,10 +135,6 @@ A coded type for an identifier that can be used to determine which identifier to
     }
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2024-03-07"
-  },
-  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
     "valueCodeableConcept" : {
       "coding" : [{
@@ -164,9 +142,19 @@ A coded type for an identifier that can be used to determine which identifier to
         "code" : "C154624"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2024-03-07"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/identifier-type-codes",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Fall_IdentifierTypeCodes",
   "title" : "MII VS Fall Identifier Type Codes",
   "status" : "active",

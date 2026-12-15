@@ -1,18 +1,6 @@
-# MII PR Person Allergy Intolerance - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Person Allergy Intolerance**
+# MII PR Person Allergy Intolerance - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Ressourcenprofil: MII PR Person Allergy Intolerance 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-person/StructureDefinition/AllergieUnvertraeglichkeit | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-04 | *Maschinenlesbarer Name*:MII_PR_Person_AllergieUnvertraeglichkeit |
-
- 
-Eine dokumentierte Allergie oder Unverträglichkeit der Patientin oder des Patienten. 
 
 Das MII-Profil Allergie / Unverträglichkeit ist eine neue Ergänzung des Moduls Person und strebt eine abgestimmte Abbildung patientenbezogener Allergien und Unverträglichkeiten an mit:
 
@@ -20,10 +8,18 @@ Das MII-Profil Allergie / Unverträglichkeit ist eine neue Ergänzung des Moduls
 * [ISiK 6.0.0](https://gemspec.gematik.de/ig/fhir/isik/basis/6.0.0/StructureDefinition-ISiKAllergieUnvertraeglichkeit.html)
 * und [HL7 Europe Base 2.0.0](https://hl7.eu/fhir/base/2.0.0/StructureDefinition-allergyIntolerance-eu-core.html)
 
+### Terminologie
+
+`code.coding:snomed-ct` und `reaction.manifestation.coding:snomed-ct` sind wie in ISiK **extensible** an die von der mio42 GmbH gemeinsam mit dem BfArM erarbeiteten ValueSets der auslösenden Substanzen und Manifestationen gebunden (`KBV_VS_AllergyIntolerance_Substance_SNOMED_CT` und `KBV_VS_AllergyIntolerance_Manifestation_SNOMED_CT`, Version 1.0.0). Die SNOMED-CT-Slices sind optional: Allergien, die nur mit anderen Codes, z.B. ATC, dokumentiert sind, bleiben valide. Die ValueSets sind im Paket `kbv.all.terminology.allergyintolerance` 1.0.0 veröffentlicht, das nur auf dem [BfArM-ZTS](https://terminologien.bfarm.de) nach Akzeptanz der Downloadbedingungen verfügbar ist.
+
+### Beginn und Ende als Lebensphase
+
+Sind Beginn oder Ende nur als Lebensphase bekannt (z.B. Kindheit), kann die Extension [Lebensphase](http://fhir.de/StructureDefinition/lebensphase) aus den deutschen Basisprofilen an `onsetRange` und an `extension:abatement.valueRange` verwendet werden, wie im Condition-Profil. Der Kontext der Extension lässt `Age` nicht zu.
+
 **Usages:**
 
-* Examples for this Profile: [AllergyIntolerance/mii-exa-person-allergyintolerance-1](AllergyIntolerance-mii-exa-person-allergyintolerance-1.md)
-* CapabilityStatements using this Profile: [MII CPS Person CapabilityStatement](CapabilityStatement-mii-cps-person-capabilitystatement.md)
+* Examples for this Profil: [AllergyIntolerance/mii-exa-person-allergyintolerance-1](AllergyIntolerance-mii-exa-person-allergyintolerance-1.md)
+* CapabilityStatements using this Profil: [MII CPS Person CapabilityStatement](CapabilityStatement-mii-cps-person-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.base|current/StructureDefinition/StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.json)
 
@@ -51,24 +47,6 @@ Diese Struktur ist abgeleitet von [AllergyIntolerance](http://hl7.org/fhir/R4/al
 
 Diese Struktur ist abgeleitet von [AllergyIntolerance](http://hl7.org/fhir/R4/allergyintolerance.html) 
 
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 37 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/allergyintolerance-abatement](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-allergyintolerance-abatement.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of AllergyIntolerance.extension.value[x]
-* The element 1 is sliced based on the value of AllergyIntolerance.onset[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -88,24 +66,6 @@ Diese Struktur ist abgeleitet von [AllergyIntolerance](http://hl7.org/fhir/R4/al
 #### Constraints
 
 Diese Struktur ist abgeleitet von [AllergyIntolerance](http://hl7.org/fhir/R4/allergyintolerance.html) 
-
-** Summary **
-
-Mandatory: 1 element
- Must-Support: 37 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/allergyintolerance-abatement](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-allergyintolerance-abatement.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of AllergyIntolerance.extension.value[x]
-* The element 1 is sliced based on the value of AllergyIntolerance.onset[x]
 
  
 
@@ -131,7 +91,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-perso
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -253,7 +213,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-perso
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-person/StructureDefinition/AllergieUnvertraeglichkeit",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Person_AllergieUnvertraeglichkeit",
   "title" : "MII PR Person Allergy Intolerance",
   "_title" : {
@@ -401,6 +361,95 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-perso
       "type" : [{
         "code" : "dateTime"
       }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "AllergyIntolerance.extension:abatement.value[x]:valueRange",
+      "path" : "AllergyIntolerance.extension.value[x]",
+      "sliceName" : "valueRange",
+      "short" : "End as age range",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Ende als Altersbereich"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Range"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "AllergyIntolerance.extension:abatement.value[x]:valueRange.extension:Lebensphase-Ende",
+      "path" : "AllergyIntolerance.extension.value[x].extension",
+      "sliceName" : "Lebensphase-Ende",
+      "short" : "Life phase in which the allergy or intolerance ended",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Lebensphase des Endes"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "comment" : "Alternative when a more precise period cannot be given, especially for anamnestic information.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Alternative Angabe, wenn genauere Eingrenzungen des Zeitraums nicht möglich sind, insbesondere im Kontext anamnestischer Angaben."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["http://fhir.de/StructureDefinition/lebensphase"]
+      }]
+    },
+    {
+      "id" : "AllergyIntolerance.extension:abatement.value[x]:valueRange.extension:Lebensphase-Ende.url",
+      "path" : "AllergyIntolerance.extension.value[x].extension.url",
+      "mustSupport" : true
+    },
+    {
+      "id" : "AllergyIntolerance.extension:abatement.value[x]:valueRange.extension:Lebensphase-Ende.value[x]",
+      "path" : "AllergyIntolerance.extension.value[x].extension.value[x]",
+      "mustSupport" : true
+    },
+    {
+      "id" : "AllergyIntolerance.extension:abatement.value[x]:valueRange.extension:Lebensphase-Ende.value[x].coding",
+      "path" : "AllergyIntolerance.extension.value[x].extension.value[x].coding",
+      "mustSupport" : true
+    },
+    {
+      "id" : "AllergyIntolerance.extension:abatement.value[x]:valueRange.extension:Lebensphase-Ende.value[x].coding.system",
+      "path" : "AllergyIntolerance.extension.value[x].extension.value[x].coding.system",
+      "mustSupport" : true
+    },
+    {
+      "id" : "AllergyIntolerance.extension:abatement.value[x]:valueRange.extension:Lebensphase-Ende.value[x].coding.code",
+      "path" : "AllergyIntolerance.extension.value[x].extension.value[x].coding.code",
       "mustSupport" : true
     },
     {
@@ -629,16 +678,37 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-perso
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "comment" : "Two-level binding to align with several specifications: the element is bound *preferred* to the IPS ValueSet, as in IPS and HL7 Europe Base (EHDS); the SNOMED CT slice is bound *extensible* to the KBV ValueSet, as in ISiK. The KBV substance codes are a subset of the IPS ValueSet.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Zweistufige Bindung zur Abstimmung mit mehreren Spezifikationen: Das Element ist *preferred* an das IPS-ValueSet gebunden, wie in IPS und HL7 Europe Base (EHDS); der SNOMED-CT-Slice ist *extensible* an das KBV-ValueSet gebunden, wie in ISiK. Die KBV-Substanzcodes sind eine Teilmenge des IPS-ValueSets."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "min" : 1,
       "mustSupport" : true,
       "binding" : {
         "strength" : "preferred",
-        "valueSet" : "http://hl7.org/fhir/uv/ips/ValueSet/allergies-intolerances-uv-ips"
+        "valueSet" : "http://hl7.org/fhir/uv/ips/ValueSet/allergies-intolerances-uv-ips|2.0.1"
       }
     },
     {
       "id" : "AllergyIntolerance.code.coding",
       "path" : "AllergyIntolerance.code.coding",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "pattern",
+          "path" : "$this"
+        }],
+        "rules" : "open"
+      },
       "mustSupport" : true
     },
     {
@@ -650,6 +720,95 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-perso
       "id" : "AllergyIntolerance.code.coding.code",
       "path" : "AllergyIntolerance.code.coding.code",
       "mustSupport" : true
+    },
+    {
+      "id" : "AllergyIntolerance.code.coding:snomed-ct",
+      "path" : "AllergyIntolerance.code.coding",
+      "sliceName" : "snomed-ct",
+      "short" : "SNOMED CT Code",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "SNOMED CT Code"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "SNOMED CT code"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Ein Verweis auf einen von SNOMED CT definierten Code",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Ein Verweis auf einen von SNOMED CT definierten Code"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "A reference to a code defined by SNOMED CT"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "comment" : "The substance ValueSet was developed by mio42 GmbH together with BfArM; it is bound extensible because its completeness cannot be guaranteed. Aligned with ISiK.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Das ValueSet der auslösenden Substanzen wurde von der mio42 GmbH gemeinsam mit dem BfArM erarbeitet; es ist extensible gebunden, da seine Vollständigkeit nicht garantiert werden kann. Abgestimmt mit ISiK."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "1",
+      "patternCoding" : {
+        "system" : "http://snomed.info/sct"
+      },
+      "mustSupport" : true,
+      "binding" : {
+        "strength" : "extensible",
+        "valueSet" : "https://fhir.kbv.de/ValueSet/KBV_VS_AllergyIntolerance_Substance_SNOMED_CT|1.0.0"
+      }
+    },
+    {
+      "id" : "AllergyIntolerance.code.coding:snomed-ct.system",
+      "path" : "AllergyIntolerance.code.coding.system",
+      "min" : 1
+    },
+    {
+      "id" : "AllergyIntolerance.code.coding:snomed-ct.code",
+      "path" : "AllergyIntolerance.code.coding.code",
+      "min" : 1
     },
     {
       "id" : "AllergyIntolerance.patient",
@@ -780,6 +939,95 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-perso
       "mustSupport" : true
     },
     {
+      "id" : "AllergyIntolerance.onset[x]:onsetRange",
+      "path" : "AllergyIntolerance.onset[x]",
+      "sliceName" : "onsetRange",
+      "short" : "Onset as age range",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Beginn als Altersbereich"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Range"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "AllergyIntolerance.onset[x]:onsetRange.extension:Lebensphase-Beginn",
+      "path" : "AllergyIntolerance.onset[x].extension",
+      "sliceName" : "Lebensphase-Beginn",
+      "short" : "Life phase in which the allergy or intolerance began",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Lebensphase des Beginns"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "comment" : "Alternative when a more precise period cannot be given, especially for anamnestic information.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Alternative Angabe, wenn genauere Eingrenzungen des Zeitraums nicht möglich sind, insbesondere im Kontext anamnestischer Angaben."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["http://fhir.de/StructureDefinition/lebensphase"]
+      }]
+    },
+    {
+      "id" : "AllergyIntolerance.onset[x]:onsetRange.extension:Lebensphase-Beginn.url",
+      "path" : "AllergyIntolerance.onset[x].extension.url",
+      "mustSupport" : true
+    },
+    {
+      "id" : "AllergyIntolerance.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x]",
+      "path" : "AllergyIntolerance.onset[x].extension.value[x]",
+      "mustSupport" : true
+    },
+    {
+      "id" : "AllergyIntolerance.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x].coding",
+      "path" : "AllergyIntolerance.onset[x].extension.value[x].coding",
+      "mustSupport" : true
+    },
+    {
+      "id" : "AllergyIntolerance.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x].coding.system",
+      "path" : "AllergyIntolerance.onset[x].extension.value[x].coding.system",
+      "mustSupport" : true
+    },
+    {
+      "id" : "AllergyIntolerance.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x].coding.code",
+      "path" : "AllergyIntolerance.onset[x].extension.value[x].coding.code",
+      "mustSupport" : true
+    },
+    {
       "id" : "AllergyIntolerance.recordedDate",
       "path" : "AllergyIntolerance.recordedDate",
       "short" : "Date when the allergy or intolerance was recorded",
@@ -876,15 +1124,36 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-perso
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
+      "comment" : "Two-level binding to align with several specifications: the element is bound *preferred* to the IPS ValueSet, as in IPS and HL7 Europe Base (EHDS); the SNOMED CT slice is bound *extensible* to the KBV ValueSet, as in ISiK. A few KBV manifestation codes (e.g. loss of consciousness, low blood pressure) lie outside the IPS ValueSet; they remain valid, because the IPS binding is only preferred.",
+      "_comment" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Zweistufige Bindung zur Abstimmung mit mehreren Spezifikationen: Das Element ist *preferred* an das IPS-ValueSet gebunden, wie in IPS und HL7 Europe Base (EHDS); der SNOMED-CT-Slice ist *extensible* an das KBV-ValueSet gebunden, wie in ISiK. Einige KBV-Manifestationscodes (z. B. Bewusstlosigkeit, niedriger Blutdruck) liegen außerhalb des IPS-ValueSets; sie bleiben gültig, da die IPS-Bindung nur preferred ist."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "mustSupport" : true,
       "binding" : {
         "strength" : "preferred",
-        "valueSet" : "http://hl7.org/fhir/uv/ips/ValueSet/allergy-reaction-uv-ips"
+        "valueSet" : "http://hl7.org/fhir/uv/ips/ValueSet/allergy-reaction-uv-ips|2.0.1"
       }
     },
     {
       "id" : "AllergyIntolerance.reaction.manifestation.coding",
       "path" : "AllergyIntolerance.reaction.manifestation.coding",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "pattern",
+          "path" : "$this"
+        }],
+        "rules" : "open"
+      },
       "mustSupport" : true
     },
     {
@@ -896,6 +1165,81 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-perso
       "id" : "AllergyIntolerance.reaction.manifestation.coding.code",
       "path" : "AllergyIntolerance.reaction.manifestation.coding.code",
       "mustSupport" : true
+    },
+    {
+      "id" : "AllergyIntolerance.reaction.manifestation.coding:snomed-ct",
+      "path" : "AllergyIntolerance.reaction.manifestation.coding",
+      "sliceName" : "snomed-ct",
+      "short" : "SNOMED CT Code",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "SNOMED CT Code"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "SNOMED CT code"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Ein Verweis auf einen von SNOMED CT definierten Code",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Ein Verweis auf einen von SNOMED CT definierten Code"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "A reference to a code defined by SNOMED CT"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "1",
+      "patternCoding" : {
+        "system" : "http://snomed.info/sct"
+      },
+      "mustSupport" : true,
+      "binding" : {
+        "strength" : "extensible",
+        "valueSet" : "https://fhir.kbv.de/ValueSet/KBV_VS_AllergyIntolerance_Manifestation_SNOMED_CT|1.0.0"
+      }
+    },
+    {
+      "id" : "AllergyIntolerance.reaction.manifestation.coding:snomed-ct.system",
+      "path" : "AllergyIntolerance.reaction.manifestation.coding.system",
+      "min" : 1
+    },
+    {
+      "id" : "AllergyIntolerance.reaction.manifestation.coding:snomed-ct.code",
+      "path" : "AllergyIntolerance.reaction.manifestation.coding.code",
+      "min" : 1
     },
     {
       "id" : "AllergyIntolerance.reaction.severity",

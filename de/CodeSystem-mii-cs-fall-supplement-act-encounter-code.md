@@ -1,18 +1,6 @@
-# MII CS Fall Supplement ActEncounterCode - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Fall Supplement ActEncounterCode**
+# MII CS Fall Supplement ActEncounterCode - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## CodeSystem: MII CS Fall Supplement ActEncounterCode 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-fall/CodeSystem/SupplementActEncounterCode | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_CS_Fall_SupplementActEncounterCode |
-
- 
-CodeSystem Supplement für ActEncounterCode 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
@@ -42,7 +30,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -50,7 +38,8 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
     }],
-    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem"]
+    "profile" : ["http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem"]
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
@@ -59,6 +48,10 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
       "code" : "semver",
       "display" : "SemVer"
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
+    "valueCode" : "shareable"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -73,16 +66,6 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
         "code" : "package",
         "display" : "Package"
       }]
-    }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2024-03-07"
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
     }
   },
   {
@@ -148,9 +131,19 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
         "code" : "C154624"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2024-03-07"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/CodeSystem/SupplementActEncounterCode",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CS_Fall_SupplementActEncounterCode",
   "title" : "MII CS Fall Supplement ActEncounterCode",
   "status" : "active",

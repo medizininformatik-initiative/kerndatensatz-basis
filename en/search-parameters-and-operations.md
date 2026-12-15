@@ -1,7 +1,4 @@
-# Search Parameters and Operations - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* **Search Parameters and Operations**
+# Search Parameters and Operations - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Search Parameters and Operations
 

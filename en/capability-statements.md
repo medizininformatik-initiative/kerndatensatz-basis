@@ -1,7 +1,4 @@
-# Capability Statements - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* **Capability Statements**
+# Capability Statements - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Capability Statements
 

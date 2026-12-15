@@ -1,19 +1,6 @@
-# MII VS Diagnose Diagnose-Codes SNOMED - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Diagnose Diagnose-Codes SNOMED**
+# MII VS Diagnose Diagnose-Codes SNOMED - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## ValueSet: MII VS Diagnose Diagnose-Codes SNOMED (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_VS_Diagnose_DiagnoseCodes_SNOMED |
-| **Copyright/Legal**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
-
- 
-Enthaelt alle SNOMED Clinical finding, Event und Situation with explicit context codes 
 
  **References** 
 
@@ -49,7 +36,7 @@ Enthaelt alle SNOMED Clinical finding, Event und Situation with explicit context
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -90,12 +77,6 @@ Enthaelt alle SNOMED Clinical finding, Event und Situation with explicit context
         "code" : "package",
         "display" : "Package"
       }]
-    }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
     }
   },
   {
@@ -165,9 +146,15 @@ Enthaelt alle SNOMED Clinical finding, Event und Situation with explicit context
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
     "valueDate" : "2024-03-07"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Diagnose_DiagnoseCodes_SNOMED",
   "title" : "MII VS Diagnose Diagnose-Codes SNOMED",
   "status" : "active",
@@ -194,7 +181,7 @@ Enthaelt alle SNOMED Clinical finding, Event und Situation with explicit context
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -203,7 +190,7 @@ Enthaelt alle SNOMED Clinical finding, Event und Situation with explicit context
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -212,7 +199,7 @@ Enthaelt alle SNOMED Clinical finding, Event und Situation with explicit context
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",

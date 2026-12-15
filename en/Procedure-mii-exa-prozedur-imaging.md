@@ -1,8 +1,4 @@
-# MII EXA Prozedur Procedure Imaging CT Abdomen - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Prozedur Procedure Imaging CT Abdomen**
+# MII EXA Prozedur Procedure Imaging CT Abdomen - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Example Procedure: MII EXA Prozedur Procedure Imaging CT Abdomen
 
@@ -12,9 +8,9 @@
 
 -------
 
-Profile: [MII PR Prozedur Procedure](StructureDefinition-mii-pr-prozedur-procedure.md) version: 2027.0.0-ballot
+Profile: [MII PR Prozedur Procedure](StructureDefinition-mii-pr-prozedur-procedure.md) version: 2027.0.0
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
 **ExtensionProzedurDokumentationsdatum**: 2020-01-08 10:30:00+0100
 
@@ -26,9 +22,9 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
 
 **code**: Native Computertomographie des Abdomens
 
-**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1998-09-19 ( Medical record number (use: usual, ))](Patient-mii-exa-person-patient-1.md)
+**subject**: [Maja Julia Van-der-Dussen (official) Female, DoB: 1998-09-19 ( Medical record number: 42285243 (use: usual))](Patient-mii-exa-person-patient-1.md)
 
-**encounter**: [Encounter: identifier = Visit number; status = finished; class = inpatient encounter (ActCode#IMP); type = Abteilungskontakt; serviceType = Allgemeine Chirurgie; period = 2020-01-08 09:00:00+0100 --> 2020-01-11 23:59:00+0100](Encounter-mii-exa-fall-kontakt-gesundheitseinrichtung-2.md)
+**encounter**: [Encounter: identifier = Visit number: A2E; status = finished; class = inpatient encounter (ActCode#IMP); type = Abteilungskontakt; serviceType = Allgemeine Chirurgie; period = 2020-01-08 09:00:00+0100 --> 2020-01-11 23:59:00+0100](Encounter-mii-exa-fall-kontakt-gesundheitseinrichtung-2.md)
 
 **performed**: 2020-01-08 10:00:00+0100
 
@@ -50,7 +46,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -58,7 +54,7 @@ Security Label: [test health data (Details: ActReason code HTEST = 'test health 
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
     }],
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure|2027.0.0-ballot"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure|2027.0.0"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",

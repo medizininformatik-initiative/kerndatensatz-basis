@@ -1,19 +1,6 @@
-# MII VS Diagnose ICD-10-GM - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Diagnose ICD-10-GM**
+# MII VS Diagnose ICD-10-GM - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## ValueSet: MII VS Diagnose ICD-10-GM 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_VS_Diagnose_ICD10GM |
-| **Copyright/Legal**: WHO, BfArM 1994 - 2025 - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM). | |
-
- 
-Enthaelt ICD-10-GM-Codes der aller verfügbarer Versionen 
 
  **References** 
 
@@ -49,7 +36,7 @@ Enthaelt ICD-10-GM-Codes der aller verfügbarer Versionen
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -90,12 +77,6 @@ Enthaelt ICD-10-GM-Codes der aller verfügbarer Versionen
         "code" : "package",
         "display" : "Package"
       }]
-    }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
     }
   },
   {
@@ -165,9 +146,15 @@ Enthaelt ICD-10-GM-Codes der aller verfügbarer Versionen
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
     "valueDate" : "2024-03-07"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Diagnose_ICD10GM",
   "title" : "MII VS Diagnose ICD-10-GM",
   "status" : "active",
@@ -181,7 +168,7 @@ Enthaelt ICD-10-GM-Codes der aller verfügbarer Versionen
       "value" : "https://www.medizininformatik-initiative.de/en"
     }]
   }],
-  "description" : "Enthaelt ICD-10-GM-Codes der aller verfügbarer Versionen",
+  "description" : "Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der ICD-10-GM (ab 2009). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -190,7 +177,7 @@ Enthaelt ICD-10-GM-Codes der aller verfügbarer Versionen
     }]
   }],
   "purpose" : "Define ICD-10-GM codes allowed for diagnosis coding.",
-  "copyright" : "WHO, BfArM 1994 - 2025 - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM).",
+  "copyright" : "WHO, BfArM - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM).",
   "compose" : {
     "include" : [{
       "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",

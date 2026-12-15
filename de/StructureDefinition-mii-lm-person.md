@@ -1,18 +1,6 @@
-# MII LM Person - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII LM Person**
+# MII LM Person - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Logisches Modell: MII LM Person 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/LogicalModel/Person | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_LM_Person |
-
- 
-Logische Repräsentation des Basismoduls Person 
 
 **Usages:**
 
@@ -24,15 +12,10 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
  [Beschreibung von Profilen, Differentials, Snapshots und deren Repräsentationen](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
-*  [Schlüsselelemente-Tabelle](#tabs-key) 
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
 *  [Alle](#tabs-all) 
-
-#### Terminology Bindings
-
-#### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
 
@@ -43,16 +26,6 @@ Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.htm
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 0 element(15 nested mandatory elements)
-
- **Schlüsselelemente-Ansicht** 
-
-#### Terminology Bindings
-
-#### Constraints
 
  **Differential-Ansicht** 
 
@@ -67,10 +40,6 @@ Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.htm
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 0 element(15 nested mandatory elements)
 
  
 
@@ -90,7 +59,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-perso
 | Person.Name.Familienname | string | Der vollständige Familienname, einschließlich aller Vorsatz- und Zusatzwörter, mit Leerzeichen getrennt. |
 | Person.Name.Vorsatzwort | string | Vorsatzwort wie z.B.: von, van, zu Vgl. auch VSDM-Spezifikation der Gematik (Versichertenstammdatenmanagement, "eGK") |
 | Person.Name.Namenszusatz | string | Namenszusatz als Bestandteil das Nachnamens, wie in VSDM (Versichertenstammdatenmanagement, "eGK") definiert. Beispiele: Gräfin, Prinz oder Fürst |
-| Person.Name.Praefix | string | Namensteile vor dem Vornamen, z.B. akademischer Grad |
+| Person.Name.Praefix | BackboneElement | Namensteile vor dem Vornamen, z.B. akademischer Grad |
+| Person.Name.Praefix.Wert | string | Präfix, z.B. akademischer Grad |
 | Person.Name.Praefix.ArtdesPraefixes | code | Art des Präfixes, z.B. "AC" für Akademische Titel |
 | Person.Name.Geburtsname | string | Familienname einer Person zum Zeitpunkt ihrer Geburt. Kann sich danach z.B. durch Heirat und Annahme eines anderen Familiennamens ändern. |
 | Person.Demographie | BackboneElement | Das Basismodul Demographie enthält demographische Parameter (Alter, Geschlecht etc.). |
@@ -182,6 +152,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-perso
 | Person.Name.Namenszusatz | Patient.name.family.extension.namenszusatz |
 | Person.Name.Praefix | Patient.name.prefix |
 | Person.Name.Praefix.ArtdesPraefixes | Patient.name.prefix.extension-prefix-qualifier |
+| Person.Name.Praefix.Wert | Patient.name.prefix |
 | Person.Name.Vorname | Patient.name.given |
 | Person.Name.Vorsatzwort | Patient.name.family.extension.vorsatzwort |
 | Person.PatientIn.PatientenIdentifikator.PatientenIdentifikator | Patient.identifier:pid |
@@ -212,7 +183,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-perso
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -356,7 +327,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-perso
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/LogicalModel/Person",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Person",
   "title" : "MII LM Person",
   "status" : "active",
@@ -603,6 +574,34 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-perso
       "definition" : "Namensteile vor dem Vornamen, z.B. akademischer Grad",
       "min" : 0,
       "max" : "*",
+      "type" : [{
+        "code" : "BackboneElement"
+      }],
+      "mapping" : [{
+        "identity" : "FHIR",
+        "map" : "Patient.name.prefix"
+      }]
+    },
+    {
+      "id" : "Person.Name.Praefix.Wert",
+      "path" : "Person.Name.Praefix.Wert",
+      "short" : "Präfix, z.B. akademischer Grad",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Prefix, e.g. academic degree"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Präfix, z.B. akademischer Grad",
+      "min" : 1,
+      "max" : "1",
       "type" : [{
         "code" : "string"
       }],

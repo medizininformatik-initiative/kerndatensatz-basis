@@ -1,18 +1,6 @@
-# MII LM Diagnose - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII LM Diagnose**
+# MII LM Diagnose - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Logisches Modell: MII LM Diagnose 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/LogicalModel/Diagnose | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_LM_Diagnose |
-
- 
-Logische Repräsentation des Basismoduls Diagnose 
 
 **Usages:**
 
@@ -24,27 +12,16 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
  [Beschreibung von Profilen, Differentials, Snapshots und deren Repräsentationen](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
-*  [Schlüsselelemente-Tabelle](#tabs-key) 
 *  [Differential-Tabelle](#tabs-diff) 
 *  [Snapshot-Tabelle](#tabs-snap) 
 *  [Statistiken/Referenzen](#tabs-summ) 
 *  [Alle](#tabs-all) 
 
-#### Constraints
-
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
 
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 0 element(6 nested mandatory elements)
-
- **Schlüsselelemente-Ansicht** 
-
-#### Constraints
 
  **Differential-Ansicht** 
 
@@ -55,10 +32,6 @@ Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.htm
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Element](http://hl7.org/fhir/R4/datatypes.html#Element) 
-
-** Summary **
-
-Mandatory: 0 element(6 nested mandatory elements)
 
  
 
@@ -117,8 +90,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-diagn
 | Diagnose.ICD10GMDiagnoseKodiert.Diagnosesicherheit | Condition.code.coding.where(system='http://fhir.de/CodeSystem/bfarm/icd-10-gm').extension('http://fhir.de/StructureDefinition/icd-10-gm-diagnosesicherheit').valueCoding.code |
 | Diagnose.ICD10GMDiagnoseKodiert.Mehrfachkodierungskennzeichen | Condition.code.coding.where(system='http://fhir.de/CodeSystem/bfarm/icd-10-gm').extension('http://fhir.de/StructureDefinition/icd-10-gm-mehrfachcodierungs-kennzeichen').valueCoding.code |
 | Diagnose.ICD10GMDiagnoseKodiert.Seitenlokalisation | Condition.code.coding.where(system='http://fhir.de/CodeSystem/bfarm/icd-10-gm').extension('http://fhir.de/StructureDefinition/seitenlokalisation').valueCoding.code |
-| Diagnose.KlinischRelevanterZeitraum.Lebensphase.bis | Condition.abatementAge.extension('http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept |
-| Diagnose.KlinischRelevanterZeitraum.Lebensphase.von | Condition.onsetAge.extension('http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept |
+| Diagnose.KlinischRelevanterZeitraum.Lebensphase.bis | Condition.abatementRange.extension('http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept |
+| Diagnose.KlinischRelevanterZeitraum.Lebensphase.von | Condition.onsetRange.extension('http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept |
 | Diagnose.KlinischRelevanterZeitraum.Zeitraum.bis | Condition.abatementDateTime |
 | Diagnose.KlinischRelevanterZeitraum.Zeitraum.von | Condition.onsetDateTime |
 | Diagnose.KlinischerStatus | Condition.clinicalStatus |
@@ -152,7 +125,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-diagn
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -269,7 +242,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-diagn
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/LogicalModel/Diagnose",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_LM_Diagnose",
   "title" : "MII LM Diagnose",
   "status" : "active",
@@ -656,7 +629,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-diagn
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Condition.onsetAge.extension('http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
+        "map" : "Condition.onsetRange.extension('http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
       }]
     },
     {
@@ -671,7 +644,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-lm-diagn
       }],
       "mapping" : [{
         "identity" : "FHIR",
-        "map" : "Condition.abatementAge.extension('http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
+        "map" : "Condition.abatementRange.extension('http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
       }]
     },
     {

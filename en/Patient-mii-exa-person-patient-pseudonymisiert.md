@@ -1,8 +1,4 @@
-# MII EXA Person Patient Pseudonymisiert - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Person Patient Pseudonymisiert**
+# MII EXA Person Patient Pseudonymisiert - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Example Patient: MII EXA Person Patient Pseudonymisiert
 
@@ -12,11 +8,11 @@
 
 -------
 
-Profile: [MII PR Person Patient (Pseudonymisiert)](StructureDefinition-mii-pr-person-patient-pseudonymisiert.md) version: 2027.0.0-ballot
+Profile: [MII PR Person Patient (Pseudonymisiert)](StructureDefinition-mii-pr-person-patient-pseudonymisiert.md) version: 2027.0.0
 
-Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.2.0/CodeSystem-v3-ActReason.html)
+Security Label: [test health data (Details: ActReason code HTEST = 'test health data')](http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html)
 
-Anonymous Patient Female, DoB: 1998 ( Krankenversichertennummer (use: official, ))
+Anonymous Patient Female, DoB: 1998 ( Krankenversichertennummer: NamingSystemKVID#Absent because: masked (use: official))
 
 -------
 
@@ -41,7 +37,7 @@ Anonymous Patient Female, DoB: 1998 ( Krankenversichertennummer (use: official
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -49,7 +45,7 @@ Anonymous Patient Female, DoB: 1998 ( Krankenversichertennummer (use: official
       }],
       "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
     }],
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert|2027.0.0-ballot"],
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert|2027.0.0"],
     "security" : [{
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActReason",
       "code" : "HTEST",
@@ -94,7 +90,17 @@ Anonymous Patient Female, DoB: 1998 ( Krankenversichertennummer (use: official
   "address" : [{
     "type" : "both",
     "postalCode" : "10",
-    "country" : "DE"
+    "country" : "DE",
+    "_country" : {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/iso21090-codedString",
+        "valueCoding" : {
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }
+      }]
+    }
   }]
 }
 

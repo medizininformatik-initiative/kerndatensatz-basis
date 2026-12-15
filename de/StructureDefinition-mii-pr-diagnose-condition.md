@@ -1,18 +1,6 @@
-# MII PR Diagnose Condition - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Diagnose Condition**
+# MII PR Diagnose Condition - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Ressourcenprofil: MII PR Diagnose Condition 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_PR_Diagnose_Condition |
-
- 
-Eine klinische Diagnose der Patientin oder des Patienten. 
 
 **Beispielhafte Anwendungsszenarien:**
 
@@ -62,8 +50,9 @@ Dieser Abschnitt enthält detaillierte Implementierungshinweise für das MII-Dia
 **Verknüpfung von Sekundär- zu Primärdiagnose:**
 
 * Die Primärdiagnose-Condition (Ätiologie mit †-Kennzeichen) ist die Hauptinstanz
-* Sekundärdiagnose-Conditions (Manifestation mit *-Kennzeichen, Zusatzinformation mit !-Kennzeichen) nutzen die [Extension Condition Related](http://hl7.org/fhir/R4/extension-condition-related.html), um auf die Primärdiagnose zu referenzieren
+* Sekundärdiagnose-Conditions (Manifestation mit *-Kennzeichen, Zusatzinformation mit !-Kennzeichen) nutzen den Slice `extension:ReferenzPrimaerdiagnose` ([Extension Condition Related](http://hl7.org/fhir/R4/extension-condition-related.html)), um auf die Primärdiagnose zu referenzieren
 * Dies erstellt eine explizite Beziehungskette: Manifestation → Ätiologie
+* Nur die Sekundärdiagnose-Conditions befüllen `extension:ReferenzPrimaerdiagnose`; die Primärdiagnose-Condition referenziert ihre Sekundärdiagnosen nicht
 
 **Alpha-ID und Orphanet-Codes:**
 
@@ -75,7 +64,19 @@ Dieser Abschnitt enthält detaillierte Implementierungshinweise für das MII-Dia
 * Bei abweichenden Diagnosesicherheiten zwischen Primär- und Sekundärdiagnose MUSS sichergestellt werden, dass die Diagnosesicherheit der Primärcondition auf die assoziierte Alpha-ID zutrifft
 * Dies verhindert Inkonsistenzen, wenn bspw. Seltene-Erkrankungen-Codes (Alpha-ID/Orphanet) mit unsicheren ätiologischen Diagnosen verknüpft sind
 
-**Beispiel:** Siehe Beispielressourcen für Alpha-ID `I97525` mit ICD-10-GM `A54.4†` (Ätiologie) und `M73.09*` (Manifestation).
+**Beispiel:** Siehe Beispielressourcen für Alpha-ID `I97525` mit ICD-10-GM `A54.4†` (Ätiologie) und `M73.04*` (Manifestation).
+
+#### Ursachen außerhalb des Kreuz-Stern-Systems
+
+Der Slice `extension:Ursache` ([Extension Condition Due To](http://hl7.org/fhir/R4/extension-condition-dueto.html)) gibt eine bekannte Ursache der Diagnose an. Er **KANN** verwendet werden, wenn die Ursache nicht über das ICD-10-GM-Kreuz-Stern-System ausgedrückt wird, z. B.:
+
+* die Diagnose ist nur mit SNOMED CT oder Orphanet codiert, sodass kein Kreuz-Stern-Kennzeichen die Kausalität trägt;
+* die Ursache ist eine Prozedur oder Medikation (Komplikation der Behandlung); `condition-dueTo` kann auf Condition, Procedure, MedicationStatement, MedicationAdministration oder Immunization verweisen;
+* eine klinisch dokumentierte Kausalität zwischen zwei ICD-10-GM-Diagnosen, die nicht als Kreuz-Stern-Paar codiert sind.
+
+Bei Kreuz-Stern-Paaren **SOLL** `extension:Ursache` **NICHT** verwendet werden: Die Kennzeichen † und * legen bereits fest, welche Diagnose die Ätiologie und welche die Manifestation ist, und `extension:ReferenzPrimaerdiagnose` verknüpft sie, wie in ISiK. Eine zweite Referenz auf dieselbe Condition wäre redundant.
+
+Beispiel: [Postoperative Wundinfektion mit Appendektomie als Ursache](Condition-mii-exa-diagnose-wundinfektion-ursache.md).
 
 #### Dokumentation der Körperstelle
 
@@ -104,37 +105,58 @@ Die Modellierung codierter und detaillierter anatomischer Lokalisationen wurde m
 * **Ebene Abteilungskontakt:** Die Zuordnung **SOLL** auf einen Encounter der Ebene "Abteilungskontakt" erfolgen
 * Bei der Auswahl des Encounters ist zu beachten, dass unter einer (Abrechnungs-)"Fallnummer" (hier: `Encounter.account`) unter Umständen mehrere Encounter gruppiert sein können (z.B. stationärer Besuch mit mehreren vor- und nachstationären Aufenthalten)
 
+**Ausblick:** Auf welcher Kontaktebene Diagnosen verknüpft werden, wird derzeit für ISiK Stufe 7 diskutiert. Die MII wird dem Ergebnis dieser Diskussion folgen, damit beide Spezifikationen aufeinander abgestimmt bleiben. Bis dahin gilt die Empfehlung, auf den Abteilungskontakt zu referenzieren.
+
 #### Zeitliche Informationen
 
 ##### Best Practice - Erkrankungsbeginn und Erkrankungsende
 
-Die Modellierung von Erkrankungsbeginn und Erkrankungsende wurde mit [gematik ISiK](https://gemspec.gematik.de/ig/fhir/isik/basis/6.0.0/StructureDefinition-ISiKDiagnose.html) harmonisiert. Implementierende **SOLLTEN** `onsetDateTime`/`abatementDateTime` für Datumsangaben und `onsetAge`/`abatementAge` mit der Lebensphasen-Extension verwenden, wenn nur eine Lebensphase bekannt ist. `onsetPeriod` und `abatementPeriod` bleiben ausschließlich aus Gründen der Rückwärtskompatibilität zulässig und **SOLLTEN NICHT** in neuen Implementierungen verwendet werden.
+Die Modellierung von Erkrankungsbeginn und Erkrankungsende wurde mit [gematik ISiK](https://gemspec.gematik.de/ig/fhir/isik/basis/6.0.0/StructureDefinition-ISiKDiagnose.html) harmonisiert. Implementierende **SOLLTEN** `onsetDateTime`/`abatementDateTime` für Datumsangaben und `onsetRange`/`abatementRange` mit der Lebensphasen-Extension verwenden, wenn nur eine Lebensphase bekannt ist. `onsetPeriod` und `abatementPeriod` bleiben ausschließlich aus Gründen der Rückwärtskompatibilität zulässig und **SOLLTEN NICHT** in neuen Implementierungen verwendet werden.
 
 **EHDS-Ausblick:** Das veröffentlichte Trial-Use-Profil [HL7 Europe Condition (EU core) 2.0.0](https://hl7.eu/fhir/base/2.0.0/StructureDefinition-condition-eu-core.html), das in kommende EHDS-Spezifikationen einfließt, profiliert für Erkrankungsbeginn und Erkrankungsende ausdrücklich die `dateTime`-Varianten. Um die zukünftige EHDS-Konformität zu erleichtern, **SOLLTEN** neue Implementierungen daher `onsetDateTime` und `abatementDateTime` verwenden, sofern ein Datum verfügbar ist.
 
 **`Condition.onset[x]`:**
 
-* **SOLLTE** als `dateTime` oder `Age` erfasst werden
-* Bei Verwendung von `Age` **KANN** die Lebensphasen-Extension eine Lebensphase als Code angeben, wenn das genaue Datum unbekannt ist
+* **SOLLTE** als `dateTime`, `Age` oder `Range` erfasst werden
+* Bei Verwendung von `Range` **KANN** die Lebensphasen-Extension eine Lebensphase als Code angeben, wenn das genaue Datum unbekannt ist
 * `Period` bleibt aus Gründen der Rückwärtskompatibilität zulässig, aber **SOLLTE NICHT** verwendet werden
 * Repräsentiert, wann die Erkrankung begann oder erstmals bemerkt wurde
 
 **`Condition.abatement[x]`:**
 
-* **SOLLTE** als `dateTime` oder `Age` erfasst werden
-* Bei Verwendung von `Age` **KANN** die Lebensphasen-Extension eine Lebensphase als Code angeben, wenn das genaue Datum unbekannt ist
+* **SOLLTE** als `dateTime`, `Age` oder `Range` erfasst werden
+* Bei Verwendung von `Range` **KANN** die Lebensphasen-Extension eine Lebensphase als Code angeben, wenn das genaue Datum unbekannt ist
 * `Period` bleibt aus Gründen der Rückwärtskompatibilität zulässig, aber **SOLLTE NICHT** verwendet werden
 * Repräsentiert, wann die Erkrankung endete, abklang oder in Remission überging
+
+##### Hinweis - Lebensphase an Range statt an Age
+
+Die Lebensphasen-Extension `http://fhir.de/StructureDefinition/lebensphase` ([de.basisprofil.r4](https://simplifier.net/packages/de.basisprofil.r4/1.6.0) 1.6.0) ist nur an `dateTime`, `Period.start`, `Period.end` und `Range` zulässig. Sie ist daher an `onsetRange` und `abatementRange` profiliert, nicht mehr an `onsetAge` und `abatementAge` ([HDB-1075](https://hl7germany.atlassian.net/browse/HDB-1075)). `Age` bleibt ohne die Extension zulässig. Dies weicht von [ISiK Basis 6.0.0](https://gemspec.gematik.de/ig/fhir/isik/basis/6.0.0/StructureDefinition-ISiKDiagnose.html) ab, das die Extension an `Age` profiliert.
+
+Die [HL7-Europe-Extension `periods-of-life`](https://hl7.eu/fhir/extensions/StructureDefinition-periods-of-life.html) lässt auch `Age` als Kontext zu. Ändert sich der Kontext der deutschen Extension in einer künftigen Version der deutschen Basisprofile oder wird die EU-Extension übernommen, wird die Platzierung überprüft.
+
+**`Condition.extension:Feststellungsdatum`** (`http://hl7.org/fhir/StructureDefinition/condition-assertedDate`):
+
+* Repräsentiert, wann die Diagnose klinisch festgestellt wurde, z. B. durch eine Ärztin oder einen Arzt auf Grundlage von Befunden
+* Ist unabhängig davon, wann die Erkrankung begann und wann sie dokumentiert wurde
 
 **`Condition.recordedDate`:**
 
 * Repräsentiert, wann die Diagnose im System erfasst wurde
 * Dient der zeitlichen Einordnung der Diagnose
 
+##### Best Practice - Onset, Feststellungsdatum und recordedDate
+
+Die drei Elemente beschreiben unterschiedliche Zeitpunkte und **SOLLEN NICHT** gegeneinander ausgetauscht werden:
+
+* `onset[x]`: wann die Erkrankung oder ihre Symptome begonnen haben (Krankheitsverlauf)
+* `extension:Feststellungsdatum`: wann die Diagnose gestellt wurde (diagnostischer Prozess)
+* `recordedDate`: wann die Diagnose erstmals im Quellsystem dokumentiert wurde (Dokumentationsprozess)
+
 **Usages:**
 
-* Examples for this Profile: [Condition/mii-exa-diagnose-appendicitis](Condition-mii-exa-diagnose-appendicitis.md), [Condition/mii-exa-diagnose-condition-elbow-contusion](Condition-mii-exa-diagnose-condition-elbow-contusion.md), [Condition/mii-exa-diagnose-condition-multiple-codings](Condition-mii-exa-diagnose-condition-multiple-codings.md), [Condition/mii-exa-diagnose-mehrfachcodierung-primaercode](Condition-mii-exa-diagnose-mehrfachcodierung-primaercode.md) and [Condition/mii-exa-diagnose-mehrfachcodierung-sekundaercode](Condition-mii-exa-diagnose-mehrfachcodierung-sekundaercode.md)
-* CapabilityStatements using this Profile: [MII CPS Diagnose CapabilityStatement](CapabilityStatement-mii-cps-diagnose-capabilitystatement.md)
+* Examples for this Profil: [Condition/mii-exa-diagnose-appendicitis](Condition-mii-exa-diagnose-appendicitis.md), [Condition/mii-exa-diagnose-condition-elbow-contusion](Condition-mii-exa-diagnose-condition-elbow-contusion.md), [Condition/mii-exa-diagnose-condition-multiple-codings](Condition-mii-exa-diagnose-condition-multiple-codings.md), [Condition/mii-exa-diagnose-mehrfachcodierung-primaercode](Condition-mii-exa-diagnose-mehrfachcodierung-primaercode.md)... Show 2 more, [Condition/mii-exa-diagnose-mehrfachcodierung-sekundaercode](Condition-mii-exa-diagnose-mehrfachcodierung-sekundaercode.md) and [Condition/mii-exa-diagnose-wundinfektion-ursache](Condition-mii-exa-diagnose-wundinfektion-ursache.md)
+* CapabilityStatements using this Profil: [MII CPS Diagnose CapabilityStatement](CapabilityStatement-mii-cps-diagnose-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.base|current/StructureDefinition/StructureDefinition-mii-pr-diagnose-condition.json)
 
@@ -162,36 +184,6 @@ Diese Struktur ist abgeleitet von [Condition](http://hl7.org/fhir/R4/condition.h
 
 Diese Struktur ist abgeleitet von [Condition](http://hl7.org/fhir/R4/condition.html) 
 
-** Summary **
-
-Mandatory: 3 elements(6 nested mandatory elements)
- Must-Support: 78 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Coding-Profil für ICD-10-GM (http://fhir.de/StructureDefinition/CodingICD10GM)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/CodingICD10GM)
-* [Coding-Profil für Alpha-ID (http://fhir.de/StructureDefinition/CodingAlphaID)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/CodingAlphaID)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/condition-related](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-condition-related.html)
-* [http://hl7.org/fhir/StructureDefinition/condition-assertedDate](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-condition-assertedDate.html)
-* [http://hl7.org/fhir/StructureDefinition/bodySite](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-bodySite.html)
-* [http://fhir.de/StructureDefinition/lebensphase](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/lebensphase)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Condition.code.coding
-* The element 1 is sliced based on the value of Condition.bodySite.coding
-* The element 1 is sliced based on the value of Condition.onset[x]
-* The element 1 is sliced based on the value of Condition.abatement[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -211,36 +203,6 @@ Diese Struktur ist abgeleitet von [Condition](http://hl7.org/fhir/R4/condition.h
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Condition](http://hl7.org/fhir/R4/condition.html) 
-
-** Summary **
-
-Mandatory: 3 elements(6 nested mandatory elements)
- Must-Support: 78 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Coding-Profil für ICD-10-GM (http://fhir.de/StructureDefinition/CodingICD10GM)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/CodingICD10GM)
-* [Coding-Profil für Alpha-ID (http://fhir.de/StructureDefinition/CodingAlphaID)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/CodingAlphaID)
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/condition-related](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-condition-related.html)
-* [http://hl7.org/fhir/StructureDefinition/condition-assertedDate](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-condition-assertedDate.html)
-* [http://hl7.org/fhir/StructureDefinition/bodySite](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-bodySite.html)
-* [http://fhir.de/StructureDefinition/lebensphase](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/lebensphase)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Condition.code.coding
-* The element 1 is sliced based on the value of Condition.bodySite.coding
-* The element 1 is sliced based on the value of Condition.onset[x]
-* The element 1 is sliced based on the value of Condition.abatement[x]
 
  
 
@@ -266,7 +228,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-diagn
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -383,7 +345,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-diagn
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Diagnose_Condition",
   "title" : "MII PR Diagnose Condition",
   "_title" : {
@@ -530,6 +492,56 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-diagn
       "id" : "Condition.extension:ReferenzPrimaerdiagnose",
       "path" : "Condition.extension",
       "sliceName" : "ReferenzPrimaerdiagnose",
+      "short" : "Referenz auf Primärdiagnose",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Referenz auf Primärdiagnose"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Reference to primary diagnosis"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Referenz einer Sekundärdiagnose, z. B. eines Stern- oder Ausrufezeichen-Codes im ICD-10-GM-Kreuz-Stern-System, auf die zugehörige Primärdiagnose mit Kreuz-Code.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Referenz einer Sekundärdiagnose, z. B. eines Stern- oder Ausrufezeichen-Codes im ICD-10-GM-Kreuz-Stern-System, auf die zugehörige Primärdiagnose mit Kreuz-Code."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Reference from a secondary diagnosis, e.g. an asterisk or exclamation mark code in the ICD-10-GM dagger-asterisk system, to the associated primary diagnosis with the dagger code."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "min" : 0,
       "max" : "1",
       "type" : [{
@@ -623,6 +635,67 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-diagn
       "id" : "Condition.extension:Feststellungsdatum.value[x]",
       "path" : "Condition.extension.value[x]",
       "mustSupport" : true
+    },
+    {
+      "id" : "Condition.extension:Ursache",
+      "path" : "Condition.extension",
+      "sliceName" : "Ursache",
+      "short" : "Ursache der Diagnose",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Ursache der Diagnose"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Cause of the condition"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Bekannte Ursache der Diagnose, z. B. eine Condition, Procedure oder Medikation, die nicht über das ICD-10-GM-Kreuz-Stern-System ausgedrückt wird. Für Kreuz-Stern-Paare wird nur ReferenzPrimaerdiagnose verwendet.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Bekannte Ursache der Diagnose, z. B. eine Condition, Procedure oder Medikation, die nicht über das ICD-10-GM-Kreuz-Stern-System ausgedrückt wird. Für Kreuz-Stern-Paare wird nur ReferenzPrimaerdiagnose verwendet."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Known cause of the condition, e.g. a Condition, Procedure or medication, that is not expressed by the ICD-10-GM dagger-asterisk system. Dagger-asterisk pairs use ReferenzPrimaerdiagnose only."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "min" : 0,
+      "max" : "*",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["http://hl7.org/fhir/StructureDefinition/condition-dueTo"]
+      }]
     },
     {
       "id" : "Condition.clinicalStatus",
@@ -1595,6 +1668,9 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-diagn
       },
       {
         "code" : "Period"
+      },
+      {
+        "code" : "Range"
       }],
       "mustSupport" : true,
       "mapping" : [{
@@ -1632,7 +1708,19 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-diagn
       "mustSupport" : true
     },
     {
-      "id" : "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn",
+      "id" : "Condition.onset[x]:onsetRange",
+      "path" : "Condition.onset[x]",
+      "sliceName" : "onsetRange",
+      "short" : "Erkrankungsbeginn als Altersbereich",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Range"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn",
       "path" : "Condition.onset[x].extension",
       "sliceName" : "Lebensphase-Beginn",
       "short" : "Lebensphase des Erkrankungsbeginns",
@@ -1645,12 +1733,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-diagn
       }]
     },
     {
-      "id" : "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn.url",
+      "id" : "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn.url",
       "path" : "Condition.onset[x].extension.url",
       "mustSupport" : true
     },
     {
-      "id" : "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn.value[x]",
+      "id" : "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x]",
       "path" : "Condition.onset[x].extension.value[x]",
       "mustSupport" : true,
       "mapping" : [{
@@ -1659,17 +1747,17 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-diagn
       }]
     },
     {
-      "id" : "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn.value[x].coding",
+      "id" : "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x].coding",
       "path" : "Condition.onset[x].extension.value[x].coding",
       "mustSupport" : true
     },
     {
-      "id" : "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn.value[x].coding.system",
+      "id" : "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x].coding.system",
       "path" : "Condition.onset[x].extension.value[x].coding.system",
       "mustSupport" : true
     },
     {
-      "id" : "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn.value[x].coding.code",
+      "id" : "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x].coding.code",
       "path" : "Condition.onset[x].extension.value[x].coding.code",
       "mustSupport" : true
     },
@@ -1694,6 +1782,9 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-diagn
       },
       {
         "code" : "Period"
+      },
+      {
+        "code" : "Range"
       }],
       "mustSupport" : true,
       "mapping" : [{
@@ -1731,7 +1822,19 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-diagn
       "mustSupport" : true
     },
     {
-      "id" : "Condition.abatement[x]:abatementAge.extension:Lebensphase-Ende",
+      "id" : "Condition.abatement[x]:abatementRange",
+      "path" : "Condition.abatement[x]",
+      "sliceName" : "abatementRange",
+      "short" : "Erkrankungsende als Altersbereich",
+      "min" : 0,
+      "max" : "1",
+      "type" : [{
+        "code" : "Range"
+      }],
+      "mustSupport" : true
+    },
+    {
+      "id" : "Condition.abatement[x]:abatementRange.extension:Lebensphase-Ende",
       "path" : "Condition.abatement[x].extension",
       "sliceName" : "Lebensphase-Ende",
       "short" : "Lebensphase des Erkrankungsendes",
@@ -1744,12 +1847,12 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-diagn
       }]
     },
     {
-      "id" : "Condition.abatement[x]:abatementAge.extension:Lebensphase-Ende.url",
+      "id" : "Condition.abatement[x]:abatementRange.extension:Lebensphase-Ende.url",
       "path" : "Condition.abatement[x].extension.url",
       "mustSupport" : true
     },
     {
-      "id" : "Condition.abatement[x]:abatementAge.extension:Lebensphase-Ende.value[x]",
+      "id" : "Condition.abatement[x]:abatementRange.extension:Lebensphase-Ende.value[x]",
       "path" : "Condition.abatement[x].extension.value[x]",
       "mustSupport" : true,
       "mapping" : [{
@@ -1758,17 +1861,17 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-diagn
       }]
     },
     {
-      "id" : "Condition.abatement[x]:abatementAge.extension:Lebensphase-Ende.value[x].coding",
+      "id" : "Condition.abatement[x]:abatementRange.extension:Lebensphase-Ende.value[x].coding",
       "path" : "Condition.abatement[x].extension.value[x].coding",
       "mustSupport" : true
     },
     {
-      "id" : "Condition.abatement[x]:abatementAge.extension:Lebensphase-Ende.value[x].coding.system",
+      "id" : "Condition.abatement[x]:abatementRange.extension:Lebensphase-Ende.value[x].coding.system",
       "path" : "Condition.abatement[x].extension.value[x].coding.system",
       "mustSupport" : true
     },
     {
-      "id" : "Condition.abatement[x]:abatementAge.extension:Lebensphase-Ende.value[x].coding.code",
+      "id" : "Condition.abatement[x]:abatementRange.extension:Lebensphase-Ende.value[x].coding.code",
       "path" : "Condition.abatement[x].extension.value[x].coding.code",
       "mustSupport" : true
     },

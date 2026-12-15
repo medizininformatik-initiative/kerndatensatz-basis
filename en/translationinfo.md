@@ -1,7 +1,4 @@
-# Translation Information - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* **Translation Information**
+# Translation Information - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Translation Information
 

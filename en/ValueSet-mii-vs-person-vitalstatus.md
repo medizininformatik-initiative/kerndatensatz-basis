@@ -1,18 +1,6 @@
-# MII VS Person Vitalstatus - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Person Vitalstatus**
+# MII VS Person Vitalstatus - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## ValueSet: MII VS Person Vitalstatus 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/Vitalstatus | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_VS_Person_Vitalstatus |
-
- 
-Enthält alle Werte, die den Vitalstatus einer Person beschreiben. 
 
  **References** 
 
@@ -48,7 +36,7 @@ Enthält alle Werte, die den Vitalstatus einer Person beschreiben.
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -89,12 +77,6 @@ Enthält alle Werte, die den Vitalstatus einer Person beschreiben.
         "code" : "package",
         "display" : "Package"
       }]
-    }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
     }
   },
   {
@@ -153,10 +135,6 @@ Enthält alle Werte, die den Vitalstatus einer Person beschreiben.
     }
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2024-03-07"
-  },
-  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
     "valueCodeableConcept" : {
       "coding" : [{
@@ -173,9 +151,19 @@ Enthält alle Werte, die den Vitalstatus einer Person beschreiben.
         "code" : "C25717"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2024-03-07"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/Vitalstatus",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Person_Vitalstatus",
   "title" : "MII VS Person Vitalstatus",
   "status" : "active",

@@ -1,18 +1,6 @@
-# MII PR Fall Kontakt mit einer Gesundheitseinrichtung - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Fall Kontakt mit einer Gesundheitseinrichtung**
+# MII PR Fall Kontakt mit einer Gesundheitseinrichtung - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## Resource Profile: MII PR Fall Kontakt mit einer Gesundheitseinrichtung 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_PR_Fall_KontaktGesundheitseinrichtung |
-
- 
-Kontakt zu einer Einrichtung, Abteilung oder Versorgungsstelle 
 
 **Example Usage Scenarios:**
 
@@ -36,6 +24,10 @@ The MII Fall module distinguishes three levels of encounters using `Encounter.ty
 * **Versorgungsstellenkontakt (Care Unit Contact)**: Encounter at a specific care unit or ward
 
 These levels are linked using `Encounter.partOf` to create a hierarchical structure.
+
+**Form of the `partOf` reference:** A Versorgungsstellenkontakt **SHOULD** reference its Abteilungskontakt with a literal reference (`partOf.reference`), because the department contact is normally available in the same data set. An Abteilungskontakt **SHOULD** reference its Einrichtungskontakt with `partOf.reference` as well; if the facility contact is not available as a resource, it **MAY** reference it only by a logical reference (`partOf.identifier`, the Aufnahmenummer). Data consumers **SHOULD** resolve both forms ([#43](https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/43)).
+
+ **`partOf` across patients:** Within the contact hierarchy, `Encounter.partOf` references an Encounter of the same patient. As the only exception, a newborn's Einrichtungskontakt **MAY** reference the mother's delivery Einrichtungskontakt (see [Mother and Newborn](StructureDefinition-mii-pr-person-patient.md#mother-and-newborn)). Such a reference to an Encounter with a different `Encounter.subject` only expresses the maternity association: hierarchy traversal **SHALL** stop at an Encounter whose `partOf` target has a different `subject`.
 
 **Example Encounter Hierarchy:**
 
@@ -103,6 +95,8 @@ graph BT
 
 **Account linkage:** The `account` references shown for selected Encounters illustrate how Encounters at each level of the hierarchy can be linked to the same Account, thereby assigning multiple Encounters to a shared billing context. To keep the diagram readable, Account references are shown only for selected Encounters; the other Encounters in the hierarchy can reference the same Account in the same way. For implementation guidance, including the recommended use of the logical reference `Encounter.account.identifier`, see [Best Practice - Aufnahmenummer vs. Fallnummer](#best-practice-aufnahmenummer-vs-fallnummer).
 
+**Several facility encounters per Account:** An Account can also be referenced by several facility encounters (Einrichtungskontakte), for example when separate pre-inpatient, inpatient and post-inpatient facility encounters are billed as one case, or when readmissions are merged into one DRG case (Fallzusammenführung). The relationship is n:1 from Encounter to Account: each Encounter references the Account in `Encounter.account`; the Account does not reference its Encounters.
+
 In this example:
 
 * **E0** represents the overall facility contact (Einrichtungskontakt) for the hospital stay
@@ -136,6 +130,13 @@ In this example:
 
 **External source: The mapping of primary encounter types to HL7 V2 and FHIR in this table was adopted from the [German FHIR Base Profiles 1.6.0 – Ambulatory/inpatient case/contact](https://ig.fhir.de/basisprofile-de/1.6.0/ig-markdown-Ressourcen-AmbulanterStationaererFall.html).**
 
+**Partial inpatient encounters: `IMP` or `SS`.** Partial inpatient (teilstationär) treatment covers different settings, so both classes are allowed:
+
+* `IMP` (inpatient encounter) when the patient is allocated a bed for the treatment, e.g. in a night clinic where the patient stays overnight;
+* `SS` (short stay) when the patient is treated without a bed allocation and does not stay overnight, typically in a day clinic.
+
+Whether an encounter is partial inpatient is expressed by `Encounter.type` (`teilstationaer`, `tagesklinik` or `nachtklinik`) and the admission reason `03`, not by `Encounter.class`. Data consumers SHOULD therefore evaluate these elements instead of relying on `Encounter.class` alone.
+
 ##### Secondary Encounters During Inpatient Stay
 
 | | | |
@@ -151,6 +152,8 @@ In this example:
 Outpatient encounters **SHOULD** also use all three encounter hierarchy levels—facility contact (Einrichtungskontakt), department contact (Abteilungskontakt), and care unit contact (Versorgungsstellenkontakt)—represented by separate Encounter resources and linked using `Encounter.partOf`.
 
 If the organizational units involved are known, they **SHOULD** be represented by the corresponding Encounter resources. If this information is unavailable, the Encounter resources for the hierarchy levels **SHOULD** still be created. An outpatient department (Ambulanz) **MAY** be represented at the facility, department, and care unit levels simultaneously and can therefore occur at all three encounter hierarchy levels.
+
+A finished outpatient encounter (`Encounter.class` = `AMB`) **SHOULD** give `Encounter.period.start` (warning invariant `mii-enc-8`, taken from `ISiK-enc-1`).
 
 If actual patient tracking data are unavailable, timestamps **SHOULD NOT** be fabricated, and `Encounter.period.start` and `Encounter.period.end` **SHOULD NOT** be set to the same value merely to provide an end timestamp. If the end timestamp is unavailable, the Data Absent Reason extension on `Encounter.period.end` **SHOULD** be set with `valueCode = unsupported`. At the same time, `Encounter.status` **SHOULD** be set to `finished`.
 
@@ -174,9 +177,11 @@ Since `Encounter.diagnosis.use` has cardinality 1..1, a diagnosis with multiple 
 
 **Note on CC/CM Classification:** If you want to classify a diagnosis as CC (Complication or Comorbidity) or CM (Comorbidity), this is typically billing-related information and **SHOULD** be placed in the Account resource rather than in `Encounter.diagnosis`. The Account resource is the appropriate location for billing case context and DRG-relevant classifications.
 
+**Note on DRG Diagnoses:** The same applies to the DRG main and secondary diagnosis (`principle-DRG`, `secondary-DRG`) and to `hospital-main-diagnosis` from `http://fhir.de/CodeSystem/KontaktDiagnoseProzedur`. Because the binding of `Encounter.diagnosis.use` is extensible, such a coding is technically allowed, but these roles describe the billing case rather than a single encounter. They **SHOULD** therefore be given on the Account using the extension `http://fhir.de/StructureDefinition/ExtensionAbrechnungsDiagnoseProzedur` (ValueSet `http://fhir.de/ValueSet/AbrechnungsDiagnoseProzedur`), as in the ISiK Abrechnungsfall profile (see [Best Practice - Aufnahmenummer vs. Fallnummer](#best-practice-aufnahmenummer-vs-fallnummer)). For the same reason, the code `billing` from `http://terminology.hl7.org/CodeSystem/diagnosis-role` **SHOULD NOT** be used in `Encounter.diagnosis.use`, although `mii-vs-fall-diagnosis-use` contains it; ISiK 6.0.0 forbids it (`ISiK-enc-8`).
+
 #### Encounter Location
 
-* Location details (room, bed, ward) can be specified using `Encounter.location`.
+* Location details (room, bed space, ward) can be specified using `Encounter.location`.
 * The physical type **SHOULD** use the MII-specific ValueSet for location physical types.
 * Location details are primarily relevant for Versorgungsstellenkontakt (care unit contacts).
 
@@ -187,12 +192,23 @@ Since `Encounter.diagnosis.use` has cardinality 1..1, a diagnosis with multiple 
 | | | | |
 | :--- | :--- | :--- | :--- |
 | `Zimmer`(Room) | `ro` | `active` | 0..1 |
-| `Bett`(Bed) | `bd` | `active` | 0..1 |
+| `Bettenstellplatz`(Bed space) | `bd` | `active` | 0..1 |
 | `Station`(Ward) | `wa` | `active` | 0..1 |
 
-Each slice constrains `status = active` with cardinality 0..1. A conformant implementation SHALL NOT populate more than one active room, one active bed, or one active ward simultaneously within a single encounter.
+The slice `Bettenstellplatz` (bed space) describes the location where the patient's bed stands, as a Location with physical type `bd`. It does not describe the bed as a device. Up to version 2027.0.0-ballot the slice was named `Bett`.
+
+Each slice constrains `status = active` with cardinality 0..1. A conformant implementation SHALL NOT populate more than one active room, one active bed space, or one active ward simultaneously within a single encounter.
 
 Because the slicing is **open**, implementations MAY include additional `Encounter.location` entries beyond these three named slices. To record movement history during an encounter (e.g., previous wards, rooms, or beds the patient passed through), implementations SHOULD use `status = completed` for those entries. This keeps the historical record separate from the active-location slices without conflicting with them.
+
+**Ward as Location or Organization**
+
+A ward (Station) has a physical and an organizational aspect, which FHIR and [ISiK Kontakt Gesundheitseinrichtung 6.0.0](https://gemspec.gematik.de/ig/fhir/isik/basis/6.0.0/StructureDefinition-ISiKKontaktGesundheitseinrichtung.html) represent separately:
+
+* **As a Location:** `Encounter.location:Station` (`physicalType = wa`, `status = active`) references the ward as the physical place where the patient currently stays. ISiK uses the same slice and additionally requires `location.identifier` and `location.display`; implementers SHOULD populate both to stay compatible with ISiK.
+* **As an Organization:** `Encounter.serviceProvider` references the Organization responsible for the encounter. For care unit contacts (Versorgungsstellenkontakte) this can be the ward as an organizational unit, identified by its organizational unit ID as in the ISiK Organisation profile, whose identifier `OrganisationseinheitenID` explicitly covers departments and wards.
+
+Both representations MAY be used together. Data consumers SHOULD NOT assume that ward information is always given in only one of these elements.
 
 #### Planned Encounters
 
@@ -203,9 +219,20 @@ Planned encounters are represented with `Encounter.status = planned` and **SHOUL
 
 #### Admission and Discharge
 
-* **Admission source** (Aufnahmeanlass) is mandatory when hospitalization data is provided and uses codes from § 301 SGB V.
+* **Admission source** (Aufnahmeanlass) is optional (0..1, Must Support) and uses codes from § 301 SGB V. It is often not available in the HL7 v2 feed, so `hospitalization`, e.g. with `dischargeDisposition`, can be provided without it ([#53](https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/53)).
 * **Admission reason** (Aufnahmegrund) with four-part structure (erste und zweite Stelle, dritte Stelle, vierte Stelle) according to § 301 SGB V.
 * **Discharge disposition** with Entlassungsgrund extension provides detailed discharge/transfer reasons.
+
+#### Differences to ISiK 6.0.0
+
+The following cardinalities and constraints deliberately differ from [ISiK Kontakt Gesundheitseinrichtung 6.0.0](https://gemspec.gematik.de/ig/fhir/isik/basis/6.0.0/StructureDefinition-ISiKKontaktGesundheitseinrichtung.html), for backwards compatibility with earlier MII versions ([HDB-1016](https://hl7germany.atlassian.net/browse/HDB-1016)):
+
+| | | | |
+| :--- | :--- | :--- | :--- |
+| `Encounter.type:Kontaktebene` | 0..1 | 1..1, fixed to`abteilungskontakt` | MII represents all three contact levels; ISiK only the department contact |
+| `Encounter.diagnosis.use.coding:Diagnosetyp` | 0..1 | 1..1 | not tightened for backwards compatibility |
+| Start time of finished outpatient encounters (`AMB`) | `mii-enc-8`, warning | `ISiK-enc-1`, error | added in 2027.0.0; a warning, so that existing instances stay valid |
+| `Encounter.diagnosis.use`=`billing` | allowed by the ValueSet,**SHOULD NOT**be used | forbidden (`ISiK-enc-8`, error) | ValueSet unchanged for backwards compatibility; billing roles belong to the Account |
 
 #### Encounter Identification
 
@@ -266,7 +293,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -292,7 +319,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-fall-konta
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -409,7 +436,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-fall-konta
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Fall_KontaktGesundheitseinrichtung",
   "title" : "MII PR Fall Kontakt mit einer Gesundheitseinrichtung",
   "_title" : {
@@ -528,6 +555,13 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-fall-konta
         "severity" : "warning",
         "human" : "Kontakte mit unbekannten Status SOLLTEN einen Start-Zeitpunkt angeben",
         "expression" : "status = 'unknown' implies period.start.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung"
+      },
+      {
+        "key" : "mii-enc-8",
+        "severity" : "warning",
+        "human" : "Abgeschlossene, ambulante Kontakte SOLLTEN einen Start-Zeitpunkt angeben",
+        "expression" : "status = 'finished' and class.code = 'AMB' implies period.start.exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung"
       }]
     },
@@ -947,7 +981,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-fall-konta
           },
           {
             "url" : "content",
-            "valueString" : "Aufnahmenummer/Fallnummer, die Patient:in bei einer Aufnahme bekommt."
+            "valueString" : "Aufnahmenummer, die Patient:in bei einer Aufnahme bekommt; nicht die Fallnummer des Abrechnungsfalls."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
@@ -958,7 +992,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-fall-konta
           },
           {
             "url" : "content",
-            "valueString" : "Admission number, the patient receives during an admission."
+            "valueString" : "Admission number, the patient receives during an admission; not the case number of the billing case."
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -1981,8 +2015,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-fall-konta
       "id" : "Encounter.hospitalization.admitSource",
       "path" : "Encounter.hospitalization.admitSource",
       "short" : "Aufnahmeanlass",
-      "definition" : "VERPFLICHTEND, Aufnahmeanlass. Preferred Binding auf http://fhir.de/ValueSet/dgkev/Aufnahmeanlass",
-      "min" : 1,
+      "definition" : "OPTIONAL, Aufnahmeanlass. Preferred Binding auf http://fhir.de/ValueSet/dgkev/Aufnahmeanlass",
       "mustSupport" : true,
       "binding" : {
         "strength" : "preferred",
@@ -2101,7 +2134,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-fall-konta
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
       },
-      "definition" : "OPTIONAL, Details zum Kontaktort wie Zimmer, Bett, Station",
+      "definition" : "OPTIONAL, Details zum Kontaktort wie Zimmer, Bettenstellplatz, Station",
       "_definition" : {
         "extension" : [{
           "extension" : [{
@@ -2110,7 +2143,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-fall-konta
           },
           {
             "url" : "content",
-            "valueString" : "Details zum Kontaktort wie Zimmer, Bett, Station"
+            "valueString" : "Details zum Kontaktort wie Zimmer, Bettenstellplatz, Station"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         },
@@ -2121,7 +2154,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-fall-konta
           },
           {
             "url" : "content",
-            "valueString" : "Details about location such as room, bed, ward"
+            "valueString" : "Details about location such as room, bed space, ward"
           }],
           "url" : "http://hl7.org/fhir/StructureDefinition/translation"
         }]
@@ -2183,24 +2216,72 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-fall-konta
       "mustSupport" : true
     },
     {
-      "id" : "Encounter.location:Bett",
+      "id" : "Encounter.location:Bettenstellplatz",
       "path" : "Encounter.location",
-      "sliceName" : "Bett",
-      "short" : "Bett",
-      "definition" : "Von Patient oder Patientin während des Kontaktes belegter Bettenstellplatz.",
+      "sliceName" : "Bettenstellplatz",
+      "short" : "Bettenstellplatz",
+      "_short" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Bettenstellplatz"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Bed space"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
+      "definition" : "Von Patient oder Patientin während des Kontaktes belegter Bettenstellplatz, also der Ort, an dem das Bett steht, nicht das Bett als Gerät.",
+      "_definition" : {
+        "extension" : [{
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "de-DE"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Von Patient oder Patientin während des Kontaktes belegter Bettenstellplatz, also der Ort, an dem das Bett steht, nicht das Bett als Gerät."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        },
+        {
+          "extension" : [{
+            "url" : "lang",
+            "valueCode" : "en-US"
+          },
+          {
+            "url" : "content",
+            "valueString" : "Bed space occupied by the patient during the encounter, i.e. the location where the bed stands, not the bed as a device."
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+        }]
+      },
       "min" : 0,
       "max" : "1",
       "mustSupport" : true
     },
     {
-      "id" : "Encounter.location:Bett.status",
+      "id" : "Encounter.location:Bettenstellplatz.status",
       "path" : "Encounter.location.status",
       "min" : 1,
       "patternCode" : "active",
       "mustSupport" : true
     },
     {
-      "id" : "Encounter.location:Bett.physicalType",
+      "id" : "Encounter.location:Bettenstellplatz.physicalType",
       "path" : "Encounter.location.physicalType",
       "min" : 1,
       "patternCodeableConcept" : {
@@ -2212,17 +2293,17 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-fall-konta
       "mustSupport" : true
     },
     {
-      "id" : "Encounter.location:Bett.physicalType.coding",
+      "id" : "Encounter.location:Bettenstellplatz.physicalType.coding",
       "path" : "Encounter.location.physicalType.coding",
       "mustSupport" : true
     },
     {
-      "id" : "Encounter.location:Bett.physicalType.coding.system",
+      "id" : "Encounter.location:Bettenstellplatz.physicalType.coding.system",
       "path" : "Encounter.location.physicalType.coding.system",
       "mustSupport" : true
     },
     {
-      "id" : "Encounter.location:Bett.physicalType.coding.code",
+      "id" : "Encounter.location:Bettenstellplatz.physicalType.coding.code",
       "path" : "Encounter.location.physicalType.coding.code",
       "mustSupport" : true
     },

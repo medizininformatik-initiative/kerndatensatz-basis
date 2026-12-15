@@ -1,19 +1,6 @@
-# MII VS Person Recorded Sex or Gender SNOMED - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Person Recorded Sex or Gender SNOMED**
+# MII VS Person Recorded Sex or Gender SNOMED - MII Implementation Guide Core Dataset Base v2027.0.0
 
 ## ValueSet: MII VS Person Recorded Sex or Gender SNOMED 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-person/ValueSet/mii-vs-person-recordedsexorgender-snomed | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-02 | *Maschinenlesbarer Name*:MII_VS_Person_recordedSexOrGender_SNOMED |
-| **Copyright/Rechtliches**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
-
- 
-Enthaelt SNOMED CT Codes für das dokumentierte Geschlecht 
 
  **References** 
 
@@ -49,7 +36,7 @@ Enthaelt SNOMED CT Codes für das dokumentierte Geschlecht
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -90,12 +77,6 @@ Enthaelt SNOMED CT Codes für das dokumentierte Geschlecht
         "code" : "package",
         "display" : "Package"
       }]
-    }
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
     }
   },
   {
@@ -179,9 +160,15 @@ Enthaelt SNOMED CT Codes für das dokumentierte Geschlecht
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
     }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
+    }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-person/ValueSet/mii-vs-person-recordedsexorgender-snomed",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Person_recordedSexOrGender_SNOMED",
   "title" : "MII VS Person Recorded Sex or Gender SNOMED",
   "status" : "active",
@@ -208,7 +195,7 @@ Enthaelt SNOMED CT Codes für das dokumentierte Geschlecht
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "descendent-of",
@@ -217,7 +204,7 @@ Enthaelt SNOMED CT Codes für das dokumentierte Geschlecht
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "261665006"
       }]
