@@ -11,9 +11,6 @@
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-person/StructureDefinition/AllergieUnvertraeglichkeit | *Version*:2027.0.0-ballot |
 | Active as of 2026-09-04 | *Computable Name*:MII_PR_Person_AllergieUnvertraeglichkeit |
 
- 
-This profile describes an allergy or intolerance in the Medical Informatics Initiative. 
-
 The MII `AllergyIntolerance` profile is a new addition to the Person module and aims to align the representation of patient-related allergies and intolerances with
 
 * [IPS 2.0.1](https://hl7.org/fhir/uv/ips/2.0.1/en/StructureDefinition-AllergyIntolerance-uv-ips.html),
@@ -37,7 +34,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 

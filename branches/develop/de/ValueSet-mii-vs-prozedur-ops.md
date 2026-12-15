@@ -12,9 +12,6 @@
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_VS_Prozedur_OPS |
 | **Copyright/Rechtliches**: WHO, BfArM - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM). | |
 
- 
-Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der OPS (ab 2010). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt. 
-
  **References** 
 
 * [MII PR Prozedur Procedure](StructureDefinition-mii-pr-prozedur-procedure.md)

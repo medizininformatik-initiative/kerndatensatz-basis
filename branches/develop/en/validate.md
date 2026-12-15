@@ -72,6 +72,8 @@ FHIR instance (JSON or XML)
 Profile of this guide (optional)
 
 - none: the validator uses the instance's meta.profile -
+Specimen Bioprobe Core (Specimen)
+Substance Additive (Substance)
 Diagnosis (Condition)
 Treatment case - Encounter with Health Care Facility (Encounter)
 MII PR Person Allergy Intolerance (AllergyIntolerance)

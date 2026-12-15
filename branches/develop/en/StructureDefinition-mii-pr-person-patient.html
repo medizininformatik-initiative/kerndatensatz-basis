@@ -68,8 +68,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"16.12"}
-    h3,h4,h5,h6{--heading-prefix:"16.12"}</style>
+    <style type="text/css">h2{--heading-prefix:"16.14"}
+    h3,h4,h5,h6{--heading-prefix:"16.14"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -433,15 +433,15 @@ MII PR Person Patient
 
   </table>
 
-<p>
+<div data-fhir="generated">
 <p>Demographics and other administrative information about a patient.</p>
 
-</p>
+</div>
 
-<p>
+<div data-fhir="generated">
 
 
-</p>
+</div>
 
 
 <!-- insert intro if present -->
@@ -699,13 +699,15 @@ flowchart TD
   <a name="profile"> </a>
   <h3 id="profile">Formal Views of Profile Content</h3>
   <p>
-    <a href="http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions">Description of Profiles, Differentials, Snapshots, and their representations</a>.
+    <a href="http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions">Description Differentials, Snapshots, and other representations</a>.
   </p>
   <div id="tabs">
     <ul>
+
       <li>
         <a href="#tabs-key">Key Elements Table</a>
       </li>
+
       <li>
         <a href="#tabs-diff">Differential Table</a>
       </li>
@@ -733,6 +735,7 @@ flowchart TD
         <a href="#tabs-all">All</a>
       </li>
     </ul>
+
     <a name="tabs-key"> </a>
     <div id="tabs-key">
       <div id="tbl-key">
@@ -2945,10 +2948,13 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
         </div>
       </div>
     </div>
+
     <a name="tabs-diff"> </a>
     <div id="tabs-diff">
       <div id="tbl-diff">
-        <p></p>
+        <p>This structure is derived from 
+  <a href="http://hl7.org/fhir/R4/patient.html">Patient</a>
+</p>
         <div id="tbl-diff-inner">
           <table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" data-fhir-ht-filters="binding constraint obligation" id="mii-pr-person-patientD" class="xhtTableBorder0" data-fhir="generated-heirarchy" data-fhir-ht-table="mii-pr-person-patientD"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="The logical name of the element" data-no-external="true">Name</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Information about the use of the element" data-no-external="true">Flags</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Minimum and Maximum # of times the element can appear in the instance" data-no-external="true">Card.</a></th><th scope="col" style="; width: 100px" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Reference to the type of the element" data-no-external="true">Type</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Additional information about the element" data-no-external="true">Description &amp; Constraints</a>&nbsp;&nbsp;&nbsp;&nbsp;<span style="font-weight: normal">Filter: <input data-fhir-table="mii-pr-person-patientD" size="10" data-fhir-action="ht-filter" name="filter" style="border: 1px #F0F0F0 solid; background-color: rgb(254, 254, 231);" type="text" aria-label="Filter"/> <button data-fhir-table="mii-pr-person-patientD" data-fhir-action="ht-filter-panel" aria-controls="ppmii-pr-person-patientD" style="background: none; border: 0; padding: 0; margin: 0; cursor: pointer" type="button" title="Filters" aria-label="Filters"><img src="tree-filter.png" alt=""/></button><div style="display: none; position: fixed; opacity : 1.0; background-color: rgb(254, 254, 231); border: 1px solid #ccc; padding: 10px; boxShadow: 0 2px 5px rgba(0,0,0,0.2); zIndex: 1000; borderRadius: 4px" id="ppmii-pr-person-patientD"><label>Bindings <input data-fhir-table="mii-pr-person-patientD" size="1" data-fhir-action="ht-filter-desc" name="binding" checked="true" id="cbmii-pr-person-patientD-binding" data-fhir-value="binding" type="checkbox" aria-label="binding"/></label><br/><label>Constraints <input data-fhir-table="mii-pr-person-patientD" size="1" data-fhir-action="ht-filter-desc" name="constraint" checked="true" id="cbmii-pr-person-patientD-constraint" data-fhir-value="constraint" type="checkbox" aria-label="constraint"/></label><br/><label>Obligations <input data-fhir-table="mii-pr-person-patientD" size="1" data-fhir-action="ht-filter-desc" name="obligation" checked="true" id="cbmii-pr-person-patientD-obligation" data-fhir-value="obligation" type="checkbox" aria-label="obligation"/></label><br/></div></span><span style="float: right"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format" data-no-external="true"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
 <tr fhir="generated-heirarchy" id="a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resource" class="hierarchy"/> <a no-external="true" href="StructureDefinition-mii-pr-person-patient-definitions.html#Patient" data-no-external="true">Patient</a><a name="Patient"> </a></td>
@@ -8202,7 +8208,9 @@ Bei Verwendung der Extensions, um Straße, Hausnnummer und Postfach strukturiert
     <a name="tabs-summ"> </a>
     <div id="tabs-summ">
       <div id="tbl-summ">
-        <p></p>
+        <p>This structure is derived from 
+  <a href="http://hl7.org/fhir/R4/patient.html">Patient</a>
+</p>
         <div id="tbl-summ-inner">
           <a name="summary"> </a>
           <div data-fhir="generated"><a name="s-summary"> </a>
@@ -8251,6 +8259,7 @@ Summary
     </div>
     <a name="tabs-all"> </a>
     <div id="tabs-all">
+
       <div id="all-tbl-key">
         <p>
           <b>Key Elements View</b>
@@ -10462,11 +10471,14 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
           
         </div>
       </div>
+
       <div id="all-tbl-diff">
         <p>
           <b>Differential View</b>
         </p>
-        <p></p>
+        <p>This structure is derived from 
+  <a href="http://hl7.org/fhir/R4/patient.html">Patient</a>
+</p>
         <div id="all-tbl-diff-inner">
           <table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" data-fhir-ht-filters="binding constraint obligation" id="mii-pr-person-patientDA" class="xhtTableBorder0" data-fhir="generated-heirarchy" data-fhir-ht-table="mii-pr-person-patientDA"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="The logical name of the element" data-no-external="true">Name</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Information about the use of the element" data-no-external="true">Flags</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Minimum and Maximum # of times the element can appear in the instance" data-no-external="true">Card.</a></th><th scope="col" style="; width: 100px" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Reference to the type of the element" data-no-external="true">Type</a></th><th scope="col" style="" class="hierarchy xhtCellBorder0"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Additional information about the element" data-no-external="true">Description &amp; Constraints</a>&nbsp;&nbsp;&nbsp;&nbsp;<span style="font-weight: normal">Filter: <input data-fhir-table="mii-pr-person-patientDA" size="10" data-fhir-action="ht-filter" name="filter" style="border: 1px #F0F0F0 solid; background-color: rgb(254, 254, 231);" type="text" aria-label="Filter"/> <button data-fhir-table="mii-pr-person-patientDA" data-fhir-action="ht-filter-panel" aria-controls="ppmii-pr-person-patientDA" style="background: none; border: 0; padding: 0; margin: 0; cursor: pointer" type="button" title="Filters" aria-label="Filters"><img src="tree-filter.png" alt=""/></button><div style="display: none; position: fixed; opacity : 1.0; background-color: rgb(254, 254, 231); border: 1px solid #ccc; padding: 10px; boxShadow: 0 2px 5px rgba(0,0,0,0.2); zIndex: 1000; borderRadius: 4px" id="ppmii-pr-person-patientDA"><label>Bindings <input data-fhir-table="mii-pr-person-patientDA" size="1" data-fhir-action="ht-filter-desc" name="binding" checked="true" id="cbmii-pr-person-patientDA-binding" data-fhir-value="binding" type="checkbox" aria-label="binding"/></label><br/><label>Constraints <input data-fhir-table="mii-pr-person-patientDA" size="1" data-fhir-action="ht-filter-desc" name="constraint" checked="true" id="cbmii-pr-person-patientDA-constraint" data-fhir-value="constraint" type="checkbox" aria-label="constraint"/></label><br/><label>Obligations <input data-fhir-table="mii-pr-person-patientDA" size="1" data-fhir-action="ht-filter-desc" name="obligation" checked="true" id="cbmii-pr-person-patientDA-obligation" data-fhir-value="obligation" type="checkbox" aria-label="obligation"/></label><br/></div></span><span style="float: right"><a no-external="true" href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format" data-no-external="true"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
 <tr fhir="generated-heirarchy" id="a-a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Resource" class="hierarchy"/> <a no-external="true" href="StructureDefinition-mii-pr-person-patient-definitions.html#Patient" data-no-external="true">Patient</a><a name="a-Patient"> </a></td>
@@ -15712,8 +15724,9 @@ Bei Verwendung der Extensions, um Straße, Hausnnummer und Postfach strukturiert
 
 
       <div id="all-summ">
-        <p></p>
-        </p>
+        <p>This structure is derived from 
+  <a href="http://hl7.org/fhir/R4/patient.html">Patient</a>
+</p>
         <div id="all-summ-inner">
           <div data-fhir="generated"><a name="a-summary"> </a>
 <p><b>
@@ -15797,7 +15810,7 @@ Summary
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/en">Medical Informatics Initiative (MII)</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Fri, Dec 11, 2026 10:26+0000">2026-12-11</span>
+          Generated <span title="Tue, Dec 15, 2026 10:13+0000">2026-12-15</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

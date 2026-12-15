@@ -11,9 +11,6 @@
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/mii-vs-fall-diagnosis-use | *Version*:2027.0.0-ballot |
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_VS_Fall_Diagnosis_Use |
 
- 
-Diagnosetyp 
-
  **References** 
 
 * [MII PR Fall Kontakt mit einer Gesundheitseinrichtung](StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.md)

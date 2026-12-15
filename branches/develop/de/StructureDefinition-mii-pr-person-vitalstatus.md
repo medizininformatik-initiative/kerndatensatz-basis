@@ -11,9 +11,6 @@
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus | *Version*:2027.0.0-ballot |
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_PR_Person_Vitalstatus |
 
- 
-Vitalstatus einer Patientin oder eines Patienten. 
-
 **Beispielhafte Anwendungsszenarien:**
 
 * Dokumentation des Vitalstatus (lebend/verstorben) einer PatientIn zu bestimmten Zeitpunkten

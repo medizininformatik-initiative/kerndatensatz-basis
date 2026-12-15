@@ -189,8 +189,8 @@
     "oids" : ["2.16.840.1.113883.4.642.4.2"],
     "uses" : {
     },
-    "http://hl7.org/fhir/R4/valueset-administrative-gender.html" : "AdministrativeGender",
-    "ConceptMap-mii-cm-person-recordedsexorgender-snomed-administrative-gender.html" : "MII CM Person Recorded Sex or Gender SNOMED to Administrative Gender"
+    "ConceptMap-mii-cm-person-recordedsexorgender-snomed-administrative-gender.html" : "MII CM Person Recorded Sex or Gender SNOMED to Administrative Gender",
+    "http://hl7.org/fhir/R4/valueset-administrative-gender.html" : "AdministrativeGender"
   },
   {
     "url" : "http://hl7.org/fhir/allergy-intolerance-category",
@@ -314,6 +314,18 @@
     "http://hl7.org/fhir/R4/valueset-observation-status.html" : "ObservationStatus"
   },
   {
+    "url" : "http://hl7.org/fhir/quantity-comparator",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "QuantityComparator",
+    "title" : "QuantityComparator",
+    "description" : "How the Quantity should be understood and represented.",
+    "oids" : ["2.16.840.1.113883.4.642.4.60"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R4/valueset-quantity-comparator.html" : "QuantityComparator"
+  },
+  {
     "url" : "http://hl7.org/fhir/reaction-event-severity",
     "version" : "4.0.1",
     "status" : "draft",
@@ -349,6 +361,30 @@
     "ValueSet-mii-vs-person-icd10who.html" : "MII VS Person ICD-10-WHO"
   },
   {
+    "url" : "http://hl7.org/fhir/specimen-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SpecimenStatus",
+    "title" : "SpecimenStatus",
+    "description" : "Codes providing the status/availability of a specimen.",
+    "oids" : ["2.16.840.1.113883.4.642.4.472"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R4/valueset-specimen-status.html" : "SpecimenStatus"
+  },
+  {
+    "url" : "http://hl7.org/fhir/substance-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "FHIRSubstanceStatus",
+    "title" : "FHIRSubstanceStatus",
+    "description" : "A code to indicate if the substance is actively used.",
+    "oids" : ["2.16.840.1.113883.4.642.4.475"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R4/valueset-substance-status.html" : "FHIRSubstanceStatus"
+  },
+  {
     "url" : "http://loinc.org",
     "version" : "3.1.0",
     "status" : "active",
@@ -371,41 +407,48 @@
     "oids" : ["2.16.840.1.113883.6.96"],
     "uses" : {
     },
-    "ConceptMap-mii-cm-person-recordedsexorgender-snomed-administrative-gender.html" : "MII CM Person Recorded Sex or Gender SNOMED to Administrative Gender",
-    "http://hl7.org/fhir/R4/valueset-manifestation-or-symptom.html" : "Manifestation and Symptom Codes",
-    "ValueSet-mii-vs-prozedur-durchfuehrungsabsicht-snomedct.html" : "MII VS Prozedur Durchführungsabsicht [SNOMED CT]",
-    "http://hl7.org/fhir/R4/valueset-device-action.html" : "Procedure Device Action Codes",
-    "ValueSet-mii-vs-person-recordedsexorgender-snomed.html" : "MII VS Person Recorded Sex or Gender SNOMED",
-    "https://simplifier.net/resolve?scope=kbv.all.terminology.allergyintolerance@1.0.0&canonical=https://fhir.kbv.de/ValueSet/KBV_VS_AllergyIntolerance_Manifestation_SNOMED_CT" : "Allergien Überempfindlichkeitsreaktionen Manifestation",
-    "http://hl7.org/fhir/R4/valueset-procedure-followup.html" : "Procedure Follow up Codes (SNOMED CT)",
-    "http://hl7.org/fhir/R4/valueset-procedure-outcome.html" : "Procedure Outcome Codes (SNOMED CT)",
-    "http://hl7.org/fhir/R4/valueset-performer-role.html" : "Procedure Performer Role Codes",
-    "http://hl7.org/fhir/R4/valueset-encounter-reason.html" : "Encounter Reason Codes",
-    "http://hl7.org/fhir/R4/valueset-condition-code.html" : "Condition/Problem/Diagnosis Codes",
-    "file:///web/publishing/work/task-89/draft/output/ValueSet-allergies-intolerances-uv-ips.html" : "Allergies & Intolerances - IPS",
-    "ValueSet-mii-vs-prozedur-opskategorien-snomedct.html" : "MII VS Prozedur OPS Kategorien [SNOMED CT]",
-    "http://hl7.org/fhir/R4/valueset-clinical-findings.html" : "SNOMED CT Clinical Findings",
-    "https://simplifier.net/resolve?scope=kbv.all.terminology.allergyintolerance@1.0.0&canonical=https://fhir.kbv.de/ValueSet/KBV_VS_AllergyIntolerance_Substance_SNOMED_CT" : "Allergien Überempfindlichkeitsreaktionen Auslösende Substanz",
-    "http://hl7.org/fhir/R4/valueset-condition-severity.html" : "Condition/Diagnosis Severity",
-    "http://hl7.org/fhir/R4/valueset-substance-code.html" : "Substance Code",
-    "http://hl7.org/fhir/R4/valueset-procedure-category.html" : "Procedure Category Codes (SNOMED CT)",
     "http://hl7.org/fhir/R4/valueset-condition-stage-type.html" : "Condition Stage Type",
-    "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
-    "https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/ValueSet/lebensphase-de" : "LebensphaseDe ValueSet",
-    "http://hl7.org/fhir/R4/valueset-procedure-not-performed-reason.html" : "Procedure Not Performed Reason (SNOMED-CT)",
-    "ValueSet-mii-vs-prozedur-prozeduren-snomedct.html" : "MII VS Prozedur Prozeduren [SNOMED CT]",
-    "http://hl7.org/fhir/R4/valueset-allergyintolerance-code.html" : "AllergyIntolerance Substance/Product, Condition and Negation Codes",
-    "ValueSet-mii-vs-diagnose-diagnosecodes-snomed.html" : "MII VS Diagnose Diagnose-Codes SNOMED",
-    "file:///web/publishing/work/task-89/draft/output/ValueSet-allergy-reaction-uv-ips.html" : "Allergy Reaction - IPS",
-    "http://hl7.org/fhir/R4/valueset-observation-methods.html" : "Observation Methods",
-    "http://hl7.org/fhir/R4/valueset-route-codes.html" : "SNOMED CT Route Codes",
-    "http://hl7.org/fhir/R4/valueset-referencerange-appliesto.html" : "Observation Reference Range Applies To Codes",
-    "http://hl7.org/fhir/R4/valueset-procedure-reason.html" : "Procedure Reason Codes",
     "http://hl7.org/fhir/R4/valueset-device-kind.html" : "FHIR Device Types",
+    "ValueSet-mii-vs-biobank-biosafety-level-snomedct.html" : "MII VS Biobank Biosafety-Level Einstufung [SNOMED CT]",
+    "file:///web/publishing/work/task-89/draft/output/ValueSet-allergies-intolerances-uv-ips.html" : "Allergies & Intolerances - IPS",
+    "file:///web/publishing/work/task-89/draft/output/ValueSet-allergy-reaction-uv-ips.html" : "Allergy Reaction - IPS",
+    "https://simplifier.net/resolve?scope=kbv.all.terminology.allergyintolerance@1.0.0&canonical=https://fhir.kbv.de/ValueSet/KBV_VS_AllergyIntolerance_Manifestation_SNOMED_CT" : "Allergien Überempfindlichkeitsreaktionen Manifestation",
+    "http://hl7.org/fhir/R4/valueset-procedure-reason.html" : "Procedure Reason Codes",
+    "http://hl7.org/fhir/R4/valueset-condition-stage.html" : "Condition Stage",
+    "http://hl7.org/fhir/R4/valueset-device-action.html" : "Procedure Device Action Codes",
+    "http://hl7.org/fhir/R4/valueset-clinical-findings.html" : "SNOMED CT Clinical Findings",
+    "ConceptMap-mii-cm-person-recordedsexorgender-snomed-administrative-gender.html" : "MII CM Person Recorded Sex or Gender SNOMED to Administrative Gender",
+    "http://hl7.org/fhir/R4/valueset-condition-code.html" : "Condition/Problem/Diagnosis Codes",
+    "https://simplifier.net/resolve?scope=kbv.all.terminology.allergyintolerance@1.0.0&canonical=https://fhir.kbv.de/ValueSet/KBV_VS_AllergyIntolerance_Substance_SNOMED_CT" : "Allergien Überempfindlichkeitsreaktionen Auslösende Substanz",
+    "http://hl7.org/fhir/R4/valueset-performer-role.html" : "Procedure Performer Role Codes",
+    "ValueSet-mii-vs-prozedur-prozeduren-snomedct.html" : "MII VS Prozedur Prozeduren [SNOMED CT]",
+    "http://hl7.org/fhir/ValueSet/therapy" : "Therapy",
+    "http://hl7.org/fhir/R4/valueset-condition-severity.html" : "Condition/Diagnosis Severity",
+    "ValueSet-mii-vs-prozedur-opskategorien-snomedct.html" : "MII VS Prozedur OPS Kategorien [SNOMED CT]",
+    "http://hl7.org/fhir/R4/valueset-procedure-not-performed-reason.html" : "Procedure Not Performed Reason (SNOMED-CT)",
+    "http://hl7.org/fhir/R4/valueset-specimen-collection-method.html" : "FHIR Specimen Collection Method",
+    "https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/ValueSet/lebensphase-de" : "LebensphaseDe ValueSet",
+    "ValueSet-mii-vs-biobank-laboratory-procedure-sct.html" : "MII VS Biobank Laboratory Procedure SCT",
     "http://hl7.org/fhir/R4/valueset-procedure-code.html" : "Procedure Codes (SNOMED CT)",
     "ValueSet-mii-vs-diagnose-bodystructure-snomed.html" : "MII VS Diagnose BodyStructure SNOMED",
-    "http://hl7.org/fhir/ValueSet/therapy" : "Therapy",
-    "http://hl7.org/fhir/R4/valueset-condition-stage.html" : "Condition Stage"
+    "http://hl7.org/fhir/R4/valueset-procedure-category.html" : "Procedure Category Codes (SNOMED CT)",
+    "http://hl7.org/fhir/R4/valueset-route-codes.html" : "SNOMED CT Route Codes",
+    "http://hl7.org/fhir/R4/valueset-procedure-followup.html" : "Procedure Follow up Codes (SNOMED CT)",
+    "http://hl7.org/fhir/R4/valueset-referencerange-appliesto.html" : "Observation Reference Range Applies To Codes",
+    "http://hl7.org/fhir/R4/valueset-encounter-reason.html" : "Encounter Reason Codes",
+    "http://hl7.org/fhir/R4/valueset-allergyintolerance-code.html" : "AllergyIntolerance Substance/Product, Condition and Negation Codes",
+    "ValueSet-mii-vs-diagnose-diagnosecodes-snomed.html" : "MII VS Diagnose Diagnose-Codes SNOMED",
+    "ValueSet-mii-vs-biobank-probenart-sct.html" : "MII VS Biobank Probenart SCT",
+    "ValueSet-mii-vs-biobank-containertyp-sct.html" : "MII VS Biobank Containertyp SCT",
+    "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
+    "http://hl7.org/fhir/R4/valueset-observation-methods.html" : "Observation Methods",
+    "ValueSet-mii-vs-biobank-substance-additive-sct.html" : "MII VS Biobank Substance Additive",
+    "ValueSet-mii-vs-prozedur-durchfuehrungsabsicht-snomedct.html" : "MII VS Prozedur Durchführungsabsicht [SNOMED CT]",
+    "http://hl7.org/fhir/R4/valueset-procedure-outcome.html" : "Procedure Outcome Codes (SNOMED CT)",
+    "ValueSet-mii-vs-person-recordedsexorgender-snomed.html" : "MII VS Person Recorded Sex or Gender SNOMED",
+    "http://hl7.org/fhir/R4/valueset-substance-code.html" : "Substance Code",
+    "http://hl7.org/fhir/R4/valueset-manifestation-or-symptom.html" : "Manifestation and Symptom Codes",
+    "ValueSet-mii-vs-biobank-body-structures-sct.html" : "MII VS Biobank BodyStructures SCT"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
@@ -489,8 +532,8 @@
     "oids" : ["2.16.840.1.113883.4.642.4.1048"],
     "uses" : {
     },
-    "http://hl7.org/fhir/R4/valueset-data-absent-reason.html" : "DataAbsentReason",
-    "http://terminology.hl7.org/7.5.0/ValueSet-sex-parameter-for-clinical-use.html" : "Sex Parameter for Clinical Use"
+    "http://terminology.hl7.org/7.5.0/ValueSet-sex-parameter-for-clinical-use.html" : "Sex Parameter for Clinical Use",
+    "http://hl7.org/fhir/R4/valueset-data-absent-reason.html" : "DataAbsentReason"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/diagnosis-role",
@@ -553,6 +596,18 @@
     "http://hl7.org/fhir/R4/valueset-encounter-type.html" : "Encounter type"
   },
   {
+    "url" : "http://terminology.hl7.org/CodeSystem/icd-o-3",
+    "version" : "3.2",
+    "status" : "active",
+    "name" : "ICDO",
+    "title" : "International Classification of Diseases for Oncology (ICD-O) - 3rd Edition, 2nd Revision 2019",
+    "description" : "The International Classification of Diseases for Oncology (ICD-O) - 3rd Edition, 2nd Revision, 2019, is used principally in tumour or cancer registries for coding the site (topography) and the histology (morphology) of neoplasms, usually obtained from a pathology report. ICD-O is a multi-axial classification of the site, morphology, behaviour, and grading of neoplasms.",
+    "oids" : ["2.16.840.1.113883.6.43.1"],
+    "uses" : {
+    },
+    "https://simplifier.net/resolve?scope=bfarm.terminologien.icdo3@2019.0.0&canonical=https://terminologien.bfarm.de/fhir/ValueSet/icdo-topography" : "ICD-O-3 Topographische Schlüsselnummern"
+  },
+  {
     "url" : "http://terminology.hl7.org/CodeSystem/location-physical-type",
     "version" : "2.0.1",
     "status" : "active",
@@ -562,8 +617,8 @@
     "oids" : ["2.16.840.1.113883.4.642.1.1108"],
     "uses" : {
     },
-    "http://hl7.org/fhir/R4/valueset-location-physical-type.html" : "Location type",
-    "ValueSet-mii-vs-fall-location-physical-type.html" : "MII VS Fall Location Physical Type"
+    "ValueSet-mii-vs-fall-location-physical-type.html" : "MII VS Fall Location Physical Type",
+    "http://hl7.org/fhir/R4/valueset-location-physical-type.html" : "Location type"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/observation-category",
@@ -626,6 +681,18 @@
     "http://terminology.hl7.org/7.5.0/ValueSet-sex-parameter-for-clinical-use.html" : "Sex Parameter for Clinical Use"
   },
   {
+    "url" : "http://terminology.hl7.org/CodeSystem/substance-category",
+    "version" : "1.0.1",
+    "status" : "active",
+    "name" : "SubstanceCategoryCodes",
+    "title" : "Substance Category Codes",
+    "description" : "Substance category codes",
+    "oids" : ["2.16.840.1.113883.4.642.1.1138"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R4/valueset-substance-category.html" : "Substance Category Codes"
+  },
+  {
     "url" : "http://terminology.hl7.org/CodeSystem/v2-0092",
     "version" : "3.0.0",
     "status" : "active",
@@ -662,6 +729,66 @@
     "http://hl7.org/fhir/R4/valueset-identifier-type.html" : "IdentifierType",
     "https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/ValueSet/identifier-type-de-basis" : "Identifier Type DeBasis ValueSet",
     "ValueSet-mii-vs-fall-identifier-type-codes.html" : "MII VS Fall Identifier Type Codes"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/v2-0371",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "AdditivePreservative",
+    "title" : "additivePreservative",
+    "description" : "HL7-defined code system of concepts specifying any additive introduced to the specimen before or at the time of collection.  These additives may be introduced in order to preserve, maintain or enhance the particular nature or component of the specimen.  Used in HL7 Version 2.x messaging in the SPM and SAC segments.",
+    "oids" : ["2.16.840.1.113883.18.229"],
+    "uses" : {
+    },
+    "http://terminology.hl7.org/7.5.0/ValueSet-v2-0371.html" : "hl7VS-additivePreservative"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/v2-0373",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "Treatment",
+    "title" : "treatment",
+    "description" : "Code system of concepts that identify the specimen treatment performed during lab processing.  Used in the Interaction Specimen Container Detail (SAC) segment in HL7 Version 2.x messaging.",
+    "oids" : ["2.16.840.1.113883.18.231"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R4/valueset-specimen-processing-procedure.html" : "Specimen processing procedure"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/v2-0487",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "SpecimenType",
+    "title" : "specimenType",
+    "description" : "HL7-defined code system of concepts that describe the precise nature of an entity that may be used as the source material for an observation.  This is one of two code systems that are used instead of table 0070 (code system 2.16.840.1.113883.18.28) which conflated specimen types and specimen collection methods.   Used in HL7 Version 2.x messaging in the SPM segment.",
+    "oids" : ["2.16.840.1.113883.18.311"],
+    "uses" : {
+    },
+    "http://terminology.hl7.org/7.5.0/ValueSet-v2-0487.html" : "hl7VS-specimenType"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/v2-0493",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "SpecimenCondition",
+    "title" : "specimenCondition",
+    "description" : "Code system of concepts specifying a mode or state of being that describes the nature of the specimen.  Used in HL7 Version 2.x messaging in the SPM segment.",
+    "oids" : ["2.16.840.1.113883.18.317"],
+    "uses" : {
+    },
+    "http://terminology.hl7.org/7.5.0/ValueSet-v2-0493.html" : "hl7VS-specimenCondition"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/v2-0916",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "RelevantClincialInformation",
+    "title" : "relevantClincialInformation",
+    "description" : "Code system of concepts specifying additional clinical information about the patient or specimen to report the supporting and/or suspected diagnosis and clinical findings on requests for interpreted diagnostic studies. Used in HL7 Version 2.x messaging in the OBR segment.",
+    "oids" : ["2.16.840.1.113883.18.422"],
+    "uses" : {
+    },
+    "http://terminology.hl7.org/7.5.0/ValueSet-v2-0916.html" : "hl7VS-relevantClincialInformation"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
@@ -761,6 +888,17 @@
     "ValueSet-mii-vs-person-vitalstatus.html" : "MII VS Person Vitalstatus"
   },
   {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene",
+    "version" : "2027.0.0-ballot",
+    "status" : "active",
+    "name" : "MII_CS_Biobank_Probenebene",
+    "title" : "MII CS Biobank Probenebene",
+    "description" : "Codes um die Probenebene anzugeben",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-biobank-probenebene.html" : "MII VS Biobank Probenebene"
+  },
+  {
     "url" : "urn:ietf:bcp:47",
     "version" : "2.0.1",
     "status" : "active",
@@ -781,8 +919,8 @@
     "oids" : ["1.0.3166.1"],
     "uses" : {
     },
-    "http://hl7.org/fhir/R4/valueset-iso3166-1-2.html" : "Iso 3166 Part 1: 2 Letter Codes",
     "http://hl7.org/fhir/ValueSet/country" : "Country ValueSet",
+    "http://hl7.org/fhir/R4/valueset-iso3166-1-2.html" : "Iso 3166 Part 1: 2 Letter Codes",
     "http://terminology.hl7.org/7.5.0/ValueSet-jurisdiction.html" : "Jurisdiction ValueSet"
   },
   {

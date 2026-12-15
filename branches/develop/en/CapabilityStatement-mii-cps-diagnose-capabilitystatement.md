@@ -11,9 +11,6 @@
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/CapabilityStatement/metadata | *Version*:2027.0.0-ballot |
 | Active as of 2026-09-01 | *Computable Name*:MII_CPS_Diagnose_CapabilityStatement |
 
- 
-Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Diagnose der Medizininformatik Initiative zu implementieren. 
-
  [Raw OpenAPI-Swagger Definition file](../mii-cps-diagnose-capabilitystatement.openapi.json) | [Download](../mii-cps-diagnose-capabilitystatement.openapi.json) 
 
 

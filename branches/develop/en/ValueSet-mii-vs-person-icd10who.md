@@ -12,9 +12,6 @@
 | Active as of 2026-09-01 | *Computable Name*:MII_VS_Person_ICD10WHO |
 | **Copyright/Legal**: BfArM - Bundesinstitut für Arzneimittel und Medizinprodukte | |
 
- 
-MII VS Person ICD-10-WHO 
-
  **References** 
 
 * [MII PR Person Todesursache](StructureDefinition-mii-pr-person-todesursache.md)

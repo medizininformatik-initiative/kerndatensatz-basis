@@ -154,8 +154,8 @@
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
-    "StructureDefinition-mii-ex-prozedur-durchfuehrungsabsicht.html" : "MII EX Prozedur Durchführungsabsicht"
+    "StructureDefinition-mii-ex-prozedur-durchfuehrungsabsicht.html" : "MII EX Prozedur Durchführungsabsicht",
+    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-sct",
@@ -168,6 +168,90 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-biosafety-level-snomedct",
+    "version" : "2027.0.0-ballot",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Biosafety_Level_SNOMEDCT",
+    "title" : "MII VS Biobank Biosafety-Level Einstufung [SNOMED CT]",
+    "description" : "ValueSet zur Auswahl der Biosafety-Level-Einstufung einer Probe (SNOMED CT), inklusive eines Codes für 'keine Infektionsgefahr bekannt'.",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-ex-biobank-biosafety-level.html" : "MII EX Biobank Biosafety-Level"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-body-structures-sct",
+    "version" : "2027.0.0-ballot",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_BodyStructures_SCT",
+    "title" : "MII VS Biobank BodyStructures SCT",
+    "description" : "Value Set for Specimen Collection Body Structures (SNOMED CT)",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-containertyp-sct",
+    "version" : "2027.0.0-ballot",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Containertyp_SCT",
+    "title" : "MII VS Biobank Containertyp SCT",
+    "description" : "Value Set for Container Types (SNOMED CT)",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-laboratory-procedure-sct",
+    "version" : "2027.0.0-ballot",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Laboratory_Procedure_SCT",
+    "title" : "MII VS Biobank Laboratory Procedure SCT",
+    "description" : "Value Set for Specimen Processing Laboratory Procedures (SNOMED CT)",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenart-sct",
+    "version" : "2027.0.0-ballot",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Probenart_SCT",
+    "title" : "MII VS Biobank Probenart SCT",
+    "description" : "Value Set for Sample Types (SNOMED CT)",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenebene",
+    "version" : "2027.0.0-ballot",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Probenebene",
+    "title" : "MII VS Biobank Probenebene",
+    "description" : "Value Set for specimen hierarchy levels in Biobanking",
+    "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-ex-biobank-ebene.html" : "MII EX Biobank Ebene"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-substance-additive-sct",
+    "version" : "2027.0.0-ballot",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Substance_Additive_SCT",
+    "title" : "MII VS Biobank Substance Additive",
+    "description" : "Value Set for Substance Additives (SNOMED CT)",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-substance-additiv.html" : "MII PR Biobank Substance Additiv"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-person/ValueSet/mii-vs-person-recordedsexorgender-snomed",

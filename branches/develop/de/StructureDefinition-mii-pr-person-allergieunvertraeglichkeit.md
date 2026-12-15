@@ -11,9 +11,6 @@
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-person/StructureDefinition/AllergieUnvertraeglichkeit | *Version*:2027.0.0-ballot |
 | Active Stand: 2026-09-04 | *Maschinenlesbarer Name*:MII_PR_Person_AllergieUnvertraeglichkeit |
 
- 
-Eine dokumentierte Allergie oder Unverträglichkeit der Patientin oder des Patienten. 
-
 Das MII-Profil Allergie / Unverträglichkeit ist eine neue Ergänzung des Moduls Person und strebt eine abgestimmte Abbildung patientenbezogener Allergien und Unverträglichkeiten an mit:
 
 * [IPS 2.0.1](https://hl7.org/fhir/uv/ips/2.0.1/en/StructureDefinition-AllergyIntolerance-uv-ips.html),

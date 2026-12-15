@@ -11,9 +11,6 @@
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/Vitalstatus | *Version*:2027.0.0-ballot |
 | Active as of 2026-09-01 | *Computable Name*:MII_VS_Person_Vitalstatus |
 
- 
-Enthält alle Werte, die den Vitalstatus einer Person beschreiben. 
-
  **References** 
 
 * [MII PR Person Vitalstatus](StructureDefinition-mii-pr-person-vitalstatus.md)

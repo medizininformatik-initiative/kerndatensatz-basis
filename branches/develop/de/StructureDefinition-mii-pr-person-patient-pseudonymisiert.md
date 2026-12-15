@@ -11,9 +11,6 @@
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert | *Version*:2027.0.0-ballot |
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_PR_Person_PatientPseudonymisiert |
 
- 
-Demografische und andere administrative Informationen über eine Patientin oder einen Patienten. 
-
 **Beispielhafte Anwendungsszenarien:**
 
 * Bereitstellung pseudonymisierter Patientendaten für die Sekundärnutzung in Forschungskontexten unter Wahrung der Patientenidentität

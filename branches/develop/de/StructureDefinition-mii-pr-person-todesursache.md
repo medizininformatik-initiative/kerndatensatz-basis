@@ -11,9 +11,6 @@
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Todesursache | *Version*:2027.0.0-ballot |
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_PR_Person_Todesursache |
 
- 
-Todesursache der verstorbenen Patientin oder des verstorbenen Patienten. 
-
 **Beispielhafte Anwendungsszenarien:**
 
 * Dokumentation der Todesursache für verstorbene PatientInnen für klinische Dokumentation und Mortalitätsstatistiken

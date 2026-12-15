@@ -11,9 +11,6 @@
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus | *Version*:2027.0.0-ballot |
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_CS_Person_Vitalstatus |
 
- 
-Vitalstatus des Patienten 
-
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
 * [MII VS Person Vitalstatus](ValueSet-mii-vs-person-vitalstatus.md)

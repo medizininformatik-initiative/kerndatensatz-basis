@@ -28,6 +28,11 @@ The following profiles have been defined for this implementation guide. They are
 
 * [MII PR Prozedur Procedure](StructureDefinition-mii-pr-prozedur-procedure.md) - Procedure/intervention
 
+#### Biobank Module Profiles
+
+* [MII PR Biobank Specimen Bioprobe Core](StructureDefinition-mii-pr-biobank-specimen-core.md) - Base profile for specimens, from which modules derive their own profiles
+* [MII PR Biobank Substance Additiv](StructureDefinition-mii-pr-biobank-substance-additiv.md) - Additive added to a specimen
+
 -------
 
 ### Extensions
@@ -42,6 +47,14 @@ The following [extensions](http://hl7.org/fhir/R4/extensibility.html) have been 
 #### Procedure Module Extensions
 
 * [MII EX Prozedur Durchfuehrungsabsicht](StructureDefinition-mii-ex-prozedur-durchfuehrungsabsicht.md) - Procedure intent
+
+#### Biobank Module Extensions
+
+* [MII EX Biobank Ebene](StructureDefinition-mii-ex-biobank-ebene.md) - Level in the specimen hierarchy
+* [MII EX Biobank Biosafety-Level](StructureDefinition-mii-ex-biobank-biosafety-level.md) - Biosafety level required to process the specimen
+* [MII EX Biobank Einstellung Blutversorgung](StructureDefinition-mii-ex-biobank-einstellung-blutversorgung.md) - Time of blood supply cessation during collection
+* [MII EX Biobank Temperaturbedingungen](StructureDefinition-mii-ex-biobank-temperaturbedingungen.md) - Temperature conditions during processing or storage
+* [R5: Specimen.feature](https://hl7.org/fhir/uv/xver-r5.r4/0.1.0/StructureDefinition-ext-R5-Specimen.feature.html) - Physical feature or landmark on the specimen
 
 -------
 

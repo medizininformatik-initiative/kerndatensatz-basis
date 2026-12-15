@@ -11,9 +11,6 @@
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-fall/CodeSystem/SupplementPatientClass | *Version*:2027.0.0-ballot |
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_CS_Fall_SupplementPatientClass |
 
- 
-CodeSystem Supplement für v2-0004 
-
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
 * This CodeSystem Supplement is not used here; it may be used elsewhere (e.g. specifications and/or implementations that use this content)

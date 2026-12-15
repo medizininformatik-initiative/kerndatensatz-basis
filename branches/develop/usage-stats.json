@@ -17,6 +17,38 @@
         "string",
         "boolean"
       ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/EinstellungBlutversorgung",
+      "title": "MII EX Biobank Einstellung Blutversorgung",
+      "types": [
+        "dateTime"
+      ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen",
+      "title": "MII EX Biobank Temperaturbedingungen",
+      "types": [
+        "Range",
+        "string",
+        "Extension",
+        "Quantity",
+        "Quantity"
+      ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-biosafety-level",
+      "title": "MII EX Biobank Biosafety-Level",
+      "types": [
+        "CodeableConcept"
+      ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene",
+      "title": "MII EX Biobank Ebene",
+      "types": [
+        "Coding"
+      ]
     }
   ],
   "profiles": {
@@ -52,6 +84,18 @@
       {
         "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure",
         "title": "MII PR Prozedur Procedure"
+      }
+    ],
+    "Specimen": [
+      {
+        "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore",
+        "title": "MII PR Biobank Specimen Bioprobe Core"
+      }
+    ],
+    "Substance": [
+      {
+        "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance",
+        "title": "MII PR Biobank Substance Additiv"
       }
     ],
     "AllergyIntolerance": [
@@ -103,11 +147,17 @@
       "Condition.code.coding",
       "Procedure.code.coding"
     ],
+    "http://hl7.eu/fhir/laboratory/StructureDefinition/specimen-focus": [
+      "Specimen"
+    ],
     "http://hl7.org/fhir/5.0/StructureDefinition/extension-Encounter.plannedEndDate": [
       "Encounter"
     ],
     "http://hl7.org/fhir/5.0/StructureDefinition/extension-Encounter.plannedStartDate": [
       "Encounter"
+    ],
+    "http://hl7.org/fhir/5.0/StructureDefinition/extension-Specimen.feature": [
+      "Specimen"
     ],
     "http://hl7.org/fhir/StructureDefinition/allergyintolerance-abatement": [
       "AllergyIntolerance"
@@ -253,6 +303,9 @@
       "Bundle.entry.resource.name.prefix",
       "Patient.name.prefix"
     ],
+    "http://hl7.org/fhir/StructureDefinition/iso21090-PQ-translation": [
+      "Specimen.collection.quantity"
+    ],
     "http://hl7.org/fhir/StructureDefinition/iso21090-codedString": [
       "Bundle.entry.resource.address.country",
       "Patient.address.country",
@@ -269,7 +322,9 @@
       "Observation.meta",
       "Patient.meta",
       "Procedure.meta",
+      "Specimen.meta",
       "StructureDefinition.meta",
+      "Substance.meta",
       "ValueSet.meta"
     ],
     "http://hl7.org/fhir/StructureDefinition/patient-birthPlace": [
@@ -283,6 +338,9 @@
     ],
     "http://hl7.org/fhir/StructureDefinition/patient-sexParameterForClinicalUse": [
       "Patient"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/quantity-precision": [
+      "Specimen.collection.quantity"
     ],
     "http://hl7.org/fhir/StructureDefinition/regex": [
       "StructureDefinition.snapshot.element.type"
@@ -311,6 +369,9 @@
       "StructureDefinition.snapshot.element.type"
     ],
     "http://hl7.org/fhir/StructureDefinition/translation": [
+      "CodeSystem.description",
+      "CodeSystem.name",
+      "CodeSystem.title",
       "ImplementationGuide.definition.page.page.page.title",
       "ImplementationGuide.definition.page.page.title",
       "ImplementationGuide.definition.page.title",
@@ -319,10 +380,14 @@
       "StructureDefinition.differential.element.comment",
       "StructureDefinition.differential.element.definition",
       "StructureDefinition.differential.element.short",
+      "StructureDefinition.name",
       "StructureDefinition.snapshot.element.comment",
       "StructureDefinition.snapshot.element.definition",
       "StructureDefinition.snapshot.element.short",
-      "StructureDefinition.title"
+      "StructureDefinition.title",
+      "ValueSet.description",
+      "ValueSet.name",
+      "ValueSet.title"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/binding-definition": [
       "StructureDefinition.snapshot.element.binding"
@@ -358,6 +423,18 @@
     "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht": [
       "Bundle.entry.resource",
       "Procedure"
+    ],
+    "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/EinstellungBlutversorgung": [
+      "Specimen.collection"
+    ],
+    "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen": [
+      "Specimen.processing"
+    ],
+    "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-biosafety-level": [
+      "Specimen"
+    ],
+    "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene": [
+      "Specimen"
     ]
   }
 }

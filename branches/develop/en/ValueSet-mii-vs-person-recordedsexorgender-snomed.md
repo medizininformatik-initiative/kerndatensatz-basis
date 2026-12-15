@@ -12,9 +12,6 @@
 | Active as of 2026-09-02 | *Computable Name*:MII_VS_Person_recordedSexOrGender_SNOMED |
 | **Copyright/Legal**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
 
- 
-Enthaelt SNOMED CT Codes für das dokumentierte Geschlecht 
-
  **References** 
 
 * [MII PR Person Patient](StructureDefinition-mii-pr-person-patient.md)

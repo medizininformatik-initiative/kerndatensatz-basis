@@ -72,6 +72,8 @@ FHIR-Instanz (JSON oder XML)
 Profil dieses Leitfadens (optional)
 
 - keines: der Validator nutzt meta.profile der Instanz -
+Specimen Bioprobe Core (Specimen)
+Substance Additiv (Substance)
 Diagnose (Condition)
 Fall - Kontakt mit einer Gesundheitseinrichtung (Encounter)
 Allergie / Unverträglichkeit (AllergyIntolerance)

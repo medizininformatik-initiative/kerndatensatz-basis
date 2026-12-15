@@ -181,8 +181,8 @@
     "http://terminology.hl7.org/CodeSystem/v2-0203"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)"
   },
   {
     "url" : "http://fhir.de/ValueSet/identifier-type-kvid-de-basis",
@@ -194,8 +194,8 @@
     "systems" : ["http://fhir.de/CodeSystem/identifier-type-de-basis"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)"
   },
   {
     "url" : "http://fhir.de/ValueSet/iso/bundeslaender",
@@ -207,8 +207,8 @@
     "systems" : ["urn:iso:std:iso:3166-2:de"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)"
   },
   {
     "url" : "http://fhir.de/ValueSet/kontaktart-de",
@@ -244,8 +244,8 @@
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition",
-    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance"
+    "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance",
+    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/address-type",
@@ -259,8 +259,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.69"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/address-use",
@@ -274,8 +274,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.67"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/administrative-gender",
@@ -289,10 +289,10 @@
     "sources" : ["2.16.840.1.113883.4.642.3.1"],
     "uses" : {
     },
-    "StructureDefinition-mii-lm-person.html" : "MII LM Person",
     "ConceptMap-mii-cm-person-recordedsexorgender-snomed-administrative-gender.html" : "MII CM Person Recorded Sex or Gender SNOMED to Administrative Gender",
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-lm-person.html" : "MII LM Person",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/allergy-intolerance-category",
@@ -395,10 +395,11 @@
     "sources" : ["2.16.840.1.113883.4.642.3.141"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition",
-    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
     "StructureDefinition-mii-pr-person-vitalstatus.html" : "MII PR Person Vitalstatus",
-    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache"
+    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache",
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
+    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
+    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/clinical-findings",
@@ -426,14 +427,16 @@
     "sources" : ["2.16.840.1.113883.4.642.3.79"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition",
-    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
+    "StructureDefinition-mii-pr-person-vitalstatus.html" : "MII PR Person Vitalstatus",
+    "StructureDefinition-mii-pr-biobank-substance-additiv.html" : "MII PR Biobank Substance Additiv",
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
     "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance",
     "StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html" : "MII PR Fall Kontakt mit einer Gesundheitseinrichtung",
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
-    "StructureDefinition-mii-pr-person-vitalstatus.html" : "MII PR Person Vitalstatus",
-    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache"
+    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
+    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-category",
@@ -447,8 +450,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.162"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition",
-    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache"
+    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache",
+    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-clinical",
@@ -462,8 +465,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.164"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition",
-    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache"
+    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache",
+    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-code",
@@ -477,9 +480,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.161"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition",
+    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache",
     "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
-    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache"
+    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-severity",
@@ -493,8 +496,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.168"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition",
-    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache"
+    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache",
+    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-stage",
@@ -508,8 +511,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.170"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition",
-    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache"
+    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache",
+    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-stage-type",
@@ -523,8 +526,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.171"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition",
-    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache"
+    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache",
+    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-ver-status",
@@ -538,8 +541,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.166"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition",
-    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache"
+    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache",
+    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/country",
@@ -567,8 +570,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.5"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-vitalstatus.html" : "MII PR Person Vitalstatus"
+    "StructureDefinition-mii-pr-person-vitalstatus.html" : "MII PR Person Vitalstatus",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/device-action",
@@ -766,9 +769,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.45"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html" : "MII PR Fall Kontakt mit einer Gesundheitseinrichtung",
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
     "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html" : "MII PR Fall Kontakt mit einer Gesundheitseinrichtung"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/identifier-use",
@@ -782,9 +785,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.57"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html" : "MII PR Fall Kontakt mit einer Gesundheitseinrichtung",
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
     "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html" : "MII PR Fall Kontakt mit einer Gesundheitseinrichtung"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/iso3166-1-2",
@@ -796,8 +799,8 @@
     "systems" : ["urn:iso:std:iso:3166"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/languages",
@@ -811,14 +814,16 @@
     "sources" : ["2.16.840.1.113883.4.642.3.20"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition",
-    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
+    "StructureDefinition-mii-pr-person-vitalstatus.html" : "MII PR Person Vitalstatus",
+    "StructureDefinition-mii-pr-biobank-substance-additiv.html" : "MII PR Biobank Substance Additiv",
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
     "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance",
     "StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html" : "MII PR Fall Kontakt mit einer Gesundheitseinrichtung",
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
-    "StructureDefinition-mii-pr-person-vitalstatus.html" : "MII PR Person Vitalstatus",
-    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache"
+    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
+    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/link-type",
@@ -832,8 +837,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.423"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/location-physical-type",
@@ -861,8 +866,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.169"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition",
-    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache"
+    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache",
+    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/marital-status",
@@ -877,8 +882,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.29"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/name-use",
@@ -976,8 +981,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.1130"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/performer-role",
@@ -1078,6 +1083,20 @@
     "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure"
   },
   {
+    "url" : "http://hl7.org/fhir/ValueSet/quantity-comparator",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "QuantityComparator",
+    "title" : "QuantityComparator",
+    "description" : "How the Quantity should be understood and represented.",
+    "systems" : ["http://hl7.org/fhir/quantity-comparator"],
+    "oids" : ["2.16.840.1.113883.4.642.3.59"],
+    "sources" : ["2.16.840.1.113883.4.642.3.59"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
     "url" : "http://hl7.org/fhir/ValueSet/reaction-event-severity",
     "version" : "4.0.1",
     "status" : "draft",
@@ -1133,14 +1152,14 @@
     "sources" : ["2.16.840.1.113883.4.642.3.27"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition",
-    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
+    "StructureDefinition-mii-pr-person-vitalstatus.html" : "MII PR Person Vitalstatus",
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
     "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance",
     "StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html" : "MII PR Fall Kontakt mit einer Gesundheitseinrichtung",
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
-    "StructureDefinition-mii-pr-person-vitalstatus.html" : "MII PR Person Vitalstatus",
-    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache"
+    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
+    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/route-codes",
@@ -1173,14 +1192,16 @@
     "sources" : ["2.16.840.1.113883.4.642.3.47"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition",
-    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
+    "StructureDefinition-mii-pr-person-vitalstatus.html" : "MII PR Person Vitalstatus",
+    "StructureDefinition-mii-pr-biobank-substance-additiv.html" : "MII PR Biobank Substance Additiv",
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache",
+    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core",
     "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance",
     "StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html" : "MII PR Fall Kontakt mit einer Gesundheitseinrichtung",
-    "StructureDefinition-mii-pr-person-patient-pseudonymisiert.html" : "MII PR Person Patient (Pseudonymisiert)",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
-    "StructureDefinition-mii-pr-person-vitalstatus.html" : "MII PR Person Vitalstatus",
-    "StructureDefinition-mii-pr-person-todesursache.html" : "MII PR Person Todesursache"
+    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
+    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/service-type",
@@ -1197,6 +1218,62 @@
     "StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html" : "MII PR Fall Kontakt mit einer Gesundheitseinrichtung"
   },
   {
+    "url" : "http://hl7.org/fhir/ValueSet/specimen-collection-method",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "FHIRSpecimenCollectionMethod",
+    "title" : "FHIR Specimen Collection Method",
+    "description" : " This example value set defines a set of codes that can be used to indicate the method by which a specimen was collected.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.468"],
+    "sources" : ["2.16.840.1.113883.4.642.3.468"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/specimen-processing-procedure",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SpecimenProcessingProcedure",
+    "title" : "Specimen processing procedure",
+    "description" : "The technique that is used to perform the process or preserve the specimen.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0373"],
+    "oids" : ["2.16.840.1.113883.4.642.3.469"],
+    "sources" : ["2.16.840.1.113883.4.642.3.469"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/specimen-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SpecimenStatus",
+    "title" : "SpecimenStatus",
+    "description" : "Codes providing the status/availability of a specimen.",
+    "systems" : ["http://hl7.org/fhir/specimen-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.471"],
+    "sources" : ["2.16.840.1.113883.4.642.3.471"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/substance-category",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SubstanceCategoryCodes",
+    "title" : "Substance Category Codes",
+    "description" : "Substance category codes",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/substance-category"],
+    "oids" : ["2.16.840.1.113883.4.642.3.476"],
+    "sources" : ["2.16.840.1.113883.4.642.3.476"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-substance-additiv.html" : "MII PR Biobank Substance Additiv"
+  },
+  {
     "url" : "http://hl7.org/fhir/ValueSet/substance-code",
     "version" : "4.0.1",
     "status" : "draft",
@@ -1208,7 +1285,22 @@
     "sources" : ["2.16.840.1.113883.4.642.3.473"],
     "uses" : {
     },
+    "StructureDefinition-mii-pr-biobank-substance-additiv.html" : "MII PR Biobank Substance Additiv",
     "StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html" : "MII PR Person Allergy Intolerance"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/substance-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "FHIRSubstanceStatus",
+    "title" : "FHIRSubstanceStatus",
+    "description" : "A code to indicate if the substance is actively used.",
+    "systems" : ["http://hl7.org/fhir/substance-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.474"],
+    "sources" : ["2.16.840.1.113883.4.642.3.474"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-substance-additiv.html" : "MII PR Biobank Substance Additiv"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/therapy",
@@ -1262,8 +1354,8 @@
     "sources" : ["2.16.840.1.113883.11.21029"],
     "uses" : {
     },
-    "StructureDefinition-mii-lm-person.html" : "MII LM Person",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-lm-person.html" : "MII LM Person"
   },
   {
     "url" : "http://terminology.hl7.org/ValueSet/recorded-sex-or-gender-type",
@@ -1277,8 +1369,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.3289"],
     "uses" : {
     },
-    "StructureDefinition-mii-lm-person.html" : "MII LM Person",
-    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient"
+    "StructureDefinition-mii-pr-person-patient.html" : "MII PR Person Patient",
+    "StructureDefinition-mii-lm-person.html" : "MII LM Person"
   },
   {
     "url" : "http://terminology.hl7.org/ValueSet/sex-parameter-for-clinical-use",
@@ -1308,6 +1400,62 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html" : "MII PR Fall Kontakt mit einer Gesundheitseinrichtung"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0371",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "Hl7VSAdditivePreservative",
+    "title" : "hl7VS-additivePreservative",
+    "description" : "Concepts specifying any additive introduced to the specimen before or at the time of collection.  These additives may be introduced in order to preserve, maintain or enhance the particular nature or component of the specimen.  Used in Version 2 messaging in the SPM segment.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0371"],
+    "oids" : ["2.16.840.1.113883.21.245"],
+    "sources" : ["2.16.840.1.113883.21.245"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0487",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "Hl7VSSpecimenType",
+    "title" : "hl7VS-specimenType",
+    "description" : "Concepts that describe the precise nature of an entity that may be used as the source material for an observation.  This is one of two code systems that are used instead of table 0070 (code system xxxx) which conflated specimen types and specimen collection methods.   Used in Version 2 messaging in the SPM segment.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0487"],
+    "oids" : ["2.16.840.1.113883.21.327"],
+    "sources" : ["2.16.840.1.113883.21.327"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0493",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "Hl7VSSpecimenCondition",
+    "title" : "hl7VS-specimenCondition",
+    "description" : "Concepts of modes or states of being that describe the nature of a specimen.  Used in Version 2 messaging in the SPM segment.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0493"],
+    "oids" : ["2.16.840.1.113883.21.333"],
+    "sources" : ["2.16.840.1.113883.21.333"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0916",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "Hl7VSRelevantClincialInformation",
+    "title" : "hl7VS-relevantClincialInformation",
+    "description" : "Value Set of codes that specify additional clinical information about the patient or specimen to report the supporting and/or suspected diagnosis and clinical findings on requests for interpreted diagnostic studies.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0916"],
+    "oids" : ["2.16.840.1.113883.21.440"],
+    "sources" : ["2.16.840.1.113883.21.440"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
   },
   {
     "url" : "http://terminology.hl7.org/ValueSet/v3-ActEncounterCode",
@@ -1383,8 +1531,20 @@
     "systems" : ["https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_ICD_SEITENLOKALISATION"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition",
-    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure"
+    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
+    "StructureDefinition-mii-pr-diagnose-condition.html" : "MII PR Diagnose Condition"
+  },
+  {
+    "url" : "https://terminologien.bfarm.de/fhir/ValueSet/icdo-topography",
+    "version" : "3.2",
+    "status" : "active",
+    "name" : "ICDO_Topography",
+    "title" : "ICD-O-3 Topographische Schlüsselnummern",
+    "description" : "Die Internationale Klassifikation der Krankheiten für die Onkologie, Dritte Ausgabe (ICD-O-3) Zweite Revision 2019 ist die amtliche Klassifikation zur Verschlüsselung von Tumorerkrankungen, die vorrangig in Krebsregistern in Deutschland verwendet wird. Die ICD-O-3 ist eine duale Klassifikation. Sie enthält einen Schlüssel für die Lokalisation und einen Schlüssel für die Histologie einer Neubildung. Der Lokalisationskode beschreibt den Sitz der Neubildung und verwendet in der Regel dieselben drei- und vierstelligen Schlüsselnummern, die in der ICD-10 für die bösartigen Neubildungen benutzt werden. Dies führt zu einer größeren Genauigkeit bei der Kodierung der Lokalisation benigner Tumoren, als sie in der ICD-10 erreicht wird. Der morphologische Kode beschreibt den Zelltyp der Neubildung und ihr biologisches Verhalten. Er charakterisiert sozusagen die Neubildung selbst. ValueSet mit allen topographischen Schlüsselnummern der ICD-O-3",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/icd-o-3"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct",
@@ -1541,8 +1701,8 @@
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure",
-    "StructureDefinition-mii-ex-prozedur-durchfuehrungsabsicht.html" : "MII EX Prozedur Durchführungsabsicht"
+    "StructureDefinition-mii-ex-prozedur-durchfuehrungsabsicht.html" : "MII EX Prozedur Durchführungsabsicht",
+    "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-sct",
@@ -1555,6 +1715,90 @@
     "uses" : {
     },
     "StructureDefinition-mii-pr-prozedur-procedure.html" : "MII PR Prozedur Procedure"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-biosafety-level-snomedct",
+    "version" : "2027.0.0-ballot",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Biosafety_Level_SNOMEDCT",
+    "title" : "MII VS Biobank Biosafety-Level Einstufung [SNOMED CT]",
+    "description" : "ValueSet zur Auswahl der Biosafety-Level-Einstufung einer Probe (SNOMED CT), inklusive eines Codes für 'keine Infektionsgefahr bekannt'.",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-ex-biobank-biosafety-level.html" : "MII EX Biobank Biosafety-Level"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-body-structures-sct",
+    "version" : "2027.0.0-ballot",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_BodyStructures_SCT",
+    "title" : "MII VS Biobank BodyStructures SCT",
+    "description" : "Value Set for Specimen Collection Body Structures (SNOMED CT)",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-containertyp-sct",
+    "version" : "2027.0.0-ballot",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Containertyp_SCT",
+    "title" : "MII VS Biobank Containertyp SCT",
+    "description" : "Value Set for Container Types (SNOMED CT)",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-laboratory-procedure-sct",
+    "version" : "2027.0.0-ballot",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Laboratory_Procedure_SCT",
+    "title" : "MII VS Biobank Laboratory Procedure SCT",
+    "description" : "Value Set for Specimen Processing Laboratory Procedures (SNOMED CT)",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenart-sct",
+    "version" : "2027.0.0-ballot",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Probenart_SCT",
+    "title" : "MII VS Biobank Probenart SCT",
+    "description" : "Value Set for Sample Types (SNOMED CT)",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-specimen-core.html" : "MII PR Biobank Specimen Bioprobe Core"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenebene",
+    "version" : "2027.0.0-ballot",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Probenebene",
+    "title" : "MII VS Biobank Probenebene",
+    "description" : "Value Set for specimen hierarchy levels in Biobanking",
+    "systems" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-ex-biobank-ebene.html" : "MII EX Biobank Ebene"
+  },
+  {
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-substance-additive-sct",
+    "version" : "2027.0.0-ballot",
+    "status" : "active",
+    "name" : "MII_VS_Biobank_Substance_Additive_SCT",
+    "title" : "MII VS Biobank Substance Additive",
+    "description" : "Value Set for Substance Additives (SNOMED CT)",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-mii-pr-biobank-substance-additiv.html" : "MII PR Biobank Substance Additiv"
   },
   {
     "url" : "https://www.medizininformatik-initiative.de/fhir/modul-person/ValueSet/mii-vs-person-recordedsexorgender-snomed",

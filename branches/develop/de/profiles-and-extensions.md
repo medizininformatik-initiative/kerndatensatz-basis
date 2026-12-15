@@ -28,6 +28,11 @@ Die folgenden Profile wurden für diesen Implementierungsleitfaden definiert. Si
 
 * [MII PR Prozedur Procedure](StructureDefinition-mii-pr-prozedur-procedure.md) - Prozedur/Intervention
 
+#### Modul Biobank Profile
+
+* [MII PR Biobank Specimen Bioprobe Core](StructureDefinition-mii-pr-biobank-specimen-core.md) - Basisprofil für Bioproben, von dem Module eigene Profile ableiten
+* [MII PR Biobank Substance Additiv](StructureDefinition-mii-pr-biobank-substance-additiv.md) - Additiv, das einer Probe hinzugefügt wird
+
 -------
 
 ### Extensions
@@ -42,6 +47,14 @@ Die folgenden [Extensions](http://hl7.org/fhir/R4/extensibility.html) wurden als
 #### Modul Prozedur Extensions
 
 * [MII EX Prozedur Durchfuehrungsabsicht](StructureDefinition-mii-ex-prozedur-durchfuehrungsabsicht.md) - Durchführungsabsicht der Prozedur
+
+#### Modul Biobank Extensions
+
+* [MII EX Biobank Ebene](StructureDefinition-mii-ex-biobank-ebene.md) - Ebene in der Probenhierarchie
+* [MII EX Biobank Biosafety-Level](StructureDefinition-mii-ex-biobank-biosafety-level.md) - Für die Verarbeitung der Probe erforderliches Biosafety-Level
+* [MII EX Biobank Einstellung Blutversorgung](StructureDefinition-mii-ex-biobank-einstellung-blutversorgung.md) - Zeitpunkt der Einstellung der Blutversorgung während der Entnahme
+* [MII EX Biobank Temperaturbedingungen](StructureDefinition-mii-ex-biobank-temperaturbedingungen.md) - Temperaturbedingungen bei Verarbeitung oder Lagerung
+* [R5: Specimen.feature](https://hl7.org/fhir/uv/xver-r5.r4/0.1.0/StructureDefinition-ext-R5-Specimen.feature.html) - Physisches Merkmal der Probe
 
 -------
 

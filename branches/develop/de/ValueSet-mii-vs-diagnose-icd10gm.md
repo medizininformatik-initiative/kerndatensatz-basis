@@ -12,9 +12,6 @@
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_VS_Diagnose_ICD10GM |
 | **Copyright/Rechtliches**: WHO, BfArM - Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM). | |
 
- 
-Enthält die Codes aller im ValueSet aufgeführten Jahresversionen der ICD-10-GM (ab 2009). Neue Jahresversionen werden mit dem jeweils nächsten Release ergänzt. 
-
  **References** 
 
 * [MII PR Diagnose Condition](StructureDefinition-mii-pr-diagnose-condition.md)

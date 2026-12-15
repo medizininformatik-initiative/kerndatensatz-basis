@@ -11,9 +11,6 @@
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/CapabilityStatement/metadata | *Version*:2027.0.0-ballot |
 | Active as of 2026-09-04 | *Computable Name*:MII_CPS_Person_CapabilityStatement |
 
- 
-Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss um das Modul Person der Medizininformatik Initiative zu implementieren. 
-
  [Raw OpenAPI-Swagger Definition file](../mii-cps-person-capabilitystatement.openapi.json) | [Download](../mii-cps-person-capabilitystatement.openapi.json) 
 
 

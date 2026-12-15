@@ -12,9 +12,6 @@
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_VS_Diagnose_Orphanet |
 | **Copyright/Rechtliches**: INSERM US14 (Institut national de la santé et de la recherche médicale) | |
 
- 
-Enthaelt alle Orpha-Kennnummern (ORPHAcodes) 
-
  **References** 
 
 * [MII PR Diagnose Condition](StructureDefinition-mii-pr-diagnose-condition.md)
