@@ -1,4 +1,4 @@
-# MII EX Biobank Einstellung Blutversorgung - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# MII EX Biobank Einstellung Blutversorgung - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/EinstellungBlutversorgung | *Version*:2027.0.0-ballot |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/EinstellungBlutversorgung | *Version*:2027.0.0 |
 | Active as of 2026-12-14 | *Computable Name*:MII_EX_Biobank_Einstellung_Blutversorgung |
 
 **Context of Use**
@@ -49,7 +49,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-biobank-ei
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -166,7 +166,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-ex-biobank-ei
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/EinstellungBlutversorgung",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Biobank_Einstellung_Blutversorgung",
   "_name" : {
     "extension" : [{

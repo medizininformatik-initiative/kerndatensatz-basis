@@ -1,10 +1,10 @@
 MII_IG_Base : Validation Results
 =========================================
 
-err = 10, warn = 1635, info = 4052, broken links = 2
+err = 3, warn = 1635, info = 4052, broken links = 0
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.base#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/modul-base)
- Build Errors : 8 / 939 / 6
+ Build Errors : 0 / 939 / 6
  /workspace/fsh-generated/resources/AllergyIntolerance-mii-exa-person-allergyintolerance-1 : 0 / 2 / 3
  /workspace/fsh-generated/resources/Bundle-mii-exa-base-test-data-bundle-1 : 0 / 55 / 68
  /workspace/fsh-generated/resources/CapabilityStatement-mii-cps-diagnose-capabilitystatement : 0 / 2 / 48
@@ -58,7 +58,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /workspace/fsh-generated/resources/StructureDefinition-mii-lm-prozedur : 0 / 30 / 37
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-biobank-specimen-core : 0 / 14 / 283
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-biobank-substance-additiv : 0 / 2 / 67
- /workspace/fsh-generated/resources/StructureDefinition-mii-pr-diagnose-condition : 1 / 16 / 312
+ /workspace/fsh-generated/resources/StructureDefinition-mii-pr-diagnose-condition : 0 / 16 / 312
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung : 0 / 7 / 416
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-person-allergieunvertraeglichkeit : 0 / 4 / 230
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-person-patient : 2 / 35 / 675
@@ -392,8 +392,6 @@ WARNING: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudony
 WARNING: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert-examples.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert-mappings.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert-testing.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-ERROR: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert.html: The page skips a heading level: <h5> '⚠️ Wichtig: Einschränkungen bei der Pseudonymisierungs-Va...' follows <h2> 'Ressourcenprofil: MII PR Person Patient (Pseudonymisiert)' (id=root), so it should be <h3>. Heading levels must not skip a level going down (WCAG compliance test)
-ERROR: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert.html: The page skips a heading level: <h5> 'Hinweis zu FHIR-Core-Extensions' follows <h3> 'Profilspezifische Implementierungshinweise' (id=profilspezifische-implementierungshinweise), so it should be <h4>. Heading levels must not skip a level going down (WCAG compliance test)
 WARNING: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert.profile.history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert.profile.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
@@ -542,7 +540,6 @@ WARNING: /workspace/output/de/ValueSet-mii-vs-prozedur-prozeduren-snomedct.html#
 WARNING: /workspace/output/de/ValueSet-mii-vs-prozedur-prozeduren-snomedct.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/ValueSet-mii-vs-prozedur-prozeduren-snomedct.xml.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/artifacts.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-ERROR: /workspace/output/de/ballot-reconciliation.html: The page skips a heading level: <h4> 'Legende' (id=legende) follows <h2> 'Ballot-Kommentierung 2027.0.0-ballot', so it should be <h3>. Heading levels must not skip a level going down (WCAG compliance test)
 WARNING: /workspace/output/de/ballot-reconciliation.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/capability-statements.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/changes.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
@@ -550,7 +547,6 @@ WARNING: /workspace/output/de/conformance.html#/html/body: The event handler onl
 WARNING: /workspace/output/de/datasets-and-descriptions.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/downloads.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/examples.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-ERROR: de/examples.html#/html/body/div/div/div/div/div/p/a at Line 347, column 177: The link 'artifacts.html#beispiel-beispielinstanzen' for "Artefakte" cannot be resolved (valid targets: [project-nav, publish-box, segment-post-footer, language, family-logo, select_flg, top, stripe, segment-footer, segment-content, table, filterCellType, project-logo, segment-header, bottom, family-nav, artefakttabelle, ig-status, 1, 2, 3, artefaktübersicht, 4, 5, 6, flaglist, 7, 8, 9, segment-navbar, artifactsTable, segment-breadcrumb])
 WARNING: /workspace/output/de/general-requirements.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/guidance.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/implementer-guidance.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
@@ -865,8 +861,6 @@ WARNING: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudony
 WARNING: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert-examples.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert-mappings.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert-testing.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-ERROR: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert.html: The page skips a heading level: <h5> '⚠️ Important: Pseudonymization Validation Limitations' follows <h2> 'Resource Profile: MII PR Person Patient (Pseudonymisiert)' (id=root), so it should be <h3>. Heading levels must not skip a level going down (WCAG compliance test)
-ERROR: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert.html: The page skips a heading level: <h5> 'FHIR Core Extension Note' follows <h3> 'Profile Specific Implementation Guidance' (id=profile-specific-implementation-guidance), so it should be <h4>. Heading levels must not skip a level going down (WCAG compliance test)
 WARNING: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert.profile.history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert.profile.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
@@ -1015,7 +1009,6 @@ WARNING: /workspace/output/en/ValueSet-mii-vs-prozedur-prozeduren-snomedct.html#
 WARNING: /workspace/output/en/ValueSet-mii-vs-prozedur-prozeduren-snomedct.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/ValueSet-mii-vs-prozedur-prozeduren-snomedct.xml.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/artifacts.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-ERROR: /workspace/output/en/ballot-reconciliation.html: The page skips a heading level: <h4> 'Legend' (id=legend) follows <h2> 'Ballot Reconciliation 2027.0.0-ballot', so it should be <h3>. Heading levels must not skip a level going down (WCAG compliance test)
 WARNING: /workspace/output/en/ballot-reconciliation.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/capability-statements.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/changes.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
@@ -1023,7 +1016,6 @@ WARNING: /workspace/output/en/conformance.html#/html/body: The event handler onl
 WARNING: /workspace/output/en/datasets-and-descriptions.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/downloads.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/examples.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-ERROR: en/examples.html#/html/body/div/div/div/div/div/p/a at Line 341, column 84: The link 'artifacts.html#example-example-instances' for "Artifacts" cannot be resolved (valid targets: [project-nav, publish-box, segment-post-footer, language, family-logo, select_flg, top, stripe, segment-footer, segment-content, table, filterCellType, project-logo, segment-header, bottom, family-nav, ig-status, artifacts-summary, 1, 2, 3, 4, 5, 6, flaglist, 7, 8, 9, segment-navbar, artifactsTable, segment-breadcrumb, artifacts-table])
 WARNING: /workspace/output/en/general-requirements.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/guidance.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/implementer-guidance.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
@@ -1080,7 +1072,7 @@ WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[4].resource/*Encou
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[4].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-11*/.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[4].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-11*/.account[0].identifier.system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/fallnummer'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[4].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-11*/.serviceProvider.identifier.system: No definition could be found for URL value 'http://fhir.de/sid/dkgev/iknr'
-INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[4].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-11*/.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[4].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-11*/.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[4].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-11*/.status: Reference to draft CodeSystem http://hl7.org/fhir/encounter-status|4.0.1 from active ValueSet http://fhir.de/ValueSet/EncounterStatusDe|1.6.0
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[5].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-2*/.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[5].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-2*/.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
@@ -1093,25 +1085,25 @@ WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[6].resource/*Encou
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[6].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-4*/.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[6].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-4*/.account[0].identifier.system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/fallnummer'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[6].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-4*/.serviceProvider.identifier.system: No definition could be found for URL value 'http://fhir.de/sid/dkgev/iknr'
-INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[6].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-4*/.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[6].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-4*/.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[6].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-4*/.status: Reference to draft CodeSystem http://hl7.org/fhir/encounter-status|4.0.1 from active ValueSet http://fhir.de/ValueSet/EncounterStatusDe|1.6.0
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[7].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-5*/.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[7].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-5*/.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[7].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-5*/.account[0].identifier.system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/fallnummer'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[7].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-5*/.serviceProvider.identifier.system: No definition could be found for URL value 'http://fhir.de/sid/dkgev/iknr'
-INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[7].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-5*/.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[7].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-5*/.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[7].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-5*/.status: Reference to draft CodeSystem http://hl7.org/fhir/encounter-status|4.0.1 from active ValueSet http://fhir.de/ValueSet/EncounterStatusDe|1.6.0
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[8].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-6*/.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[8].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-6*/.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[8].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-6*/.account[0].identifier.system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/fallnummer'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[8].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-6*/.serviceProvider.identifier.system: No definition could be found for URL value 'http://fhir.de/sid/dkgev/iknr'
-INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[8].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-6*/.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[8].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-6*/.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[8].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-6*/.status: Reference to draft CodeSystem http://hl7.org/fhir/encounter-status|4.0.1 from active ValueSet http://fhir.de/ValueSet/EncounterStatusDe|1.6.0
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[9].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-10*/.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[9].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-10*/.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[9].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-10*/.account[0].identifier.system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/fallnummer'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[9].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-10*/.serviceProvider.identifier.system: No definition could be found for URL value 'http://fhir.de/sid/dkgev/iknr'
-INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[9].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-10*/.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[9].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-10*/.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[9].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-10*/.status: Reference to draft CodeSystem http://hl7.org/fhir/encounter-status|4.0.1 from active ValueSet http://fhir.de/ValueSet/EncounterStatusDe|1.6.0
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[10].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-7*/.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[10].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-7*/.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
@@ -1119,15 +1111,15 @@ INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[10].resource/*
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[10].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-7*/.account[0].identifier.system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/fallnummer'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[10].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-7*/.serviceProvider.identifier.system: No definition could be found for URL value 'http://fhir.de/sid/dkgev/iknr'
 INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[10].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-7*/.status: Reference to draft CodeSystem http://hl7.org/fhir/encounter-status|4.0.1 from active ValueSet http://fhir.de/ValueSet/EncounterStatusDe|1.6.0
-INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[10].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-7*/.diagnosis[0].use.coding[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[10].resource/*Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-7*/.diagnosis[0].use.coding[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[11].resource/*Condition/mii-exa-diagnose-mehrfachcodierung-primaercode*/.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[12].resource/*Condition/mii-exa-diagnose-mehrfachcodierung-sekundaercode*/.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[13].resource/*Condition/mii-exa-diagnose-appendicitis*/.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
-INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[13].resource/*Condition/mii-exa-diagnose-appendicitis*/.code.coding[1]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct|2027.0.0-ballot
+INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[13].resource/*Condition/mii-exa-diagnose-appendicitis*/.code.coding[1]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct|2027.0.0
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[14].resource/*Condition/mii-exa-diagnose-condition-elbow-contusion*/.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
-INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[14].resource/*Condition/mii-exa-diagnose-condition-elbow-contusion*/.code.coding[1]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct|2027.0.0-ballot
+INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[14].resource/*Condition/mii-exa-diagnose-condition-elbow-contusion*/.code.coding[1]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct|2027.0.0
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[15].resource/*Condition/mii-exa-diagnose-condition-multiple-codings*/.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
-INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[15].resource/*Condition/mii-exa-diagnose-condition-multiple-codings*/.code.coding[2]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet|2027.0.0-ballot
+INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[15].resource/*Condition/mii-exa-diagnose-condition-multiple-codings*/.code.coding[2]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet|2027.0.0
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[16].resource/*Procedure/mii-exa-prozedur-procedure*/.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 INFORMATION: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[17].resource/*Procedure/mii-exa-prozedur-procedure-2*/: 85562004 ('Hand structure') can be on either side, but no side is given - in the code, the body site, or a laterality
 WARNING: Bundle/mii-exa-base-test-data-bundle-1: Bundle.entry[17].resource/*Procedure/mii-exa-prozedur-procedure-2*/.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
@@ -1492,7 +1484,7 @@ WARNING: Resource: The resource CodeSystem/mii-cs-person-vitalstatus should have
 
 
 == fsh-generated/resources/ConceptMap-mii-cm-person-recordedsexorgender-snomed-administrative-gender.json ==
-INFORMATION: ConceptMap.sourceScope[x]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-person/ValueSet/mii-vs-person-recordedsexorgender-snomed to 2027.0.0-ballot
+INFORMATION: ConceptMap.sourceScope[x]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-person/ValueSet/mii-vs-person-recordedsexorgender-snomed to 2027.0.0
 INFORMATION: ConceptMap.targetScope[x]: Pinned the version of http://hl7.org/fhir/ValueSet/administrative-gender to 4.0.1
 INFORMATION: ConceptMap.group[0].target: Pinned the version of http://hl7.org/fhir/administrative-gender to 4.0.1
 WARNING: ConceptMap/mii-cm-person-recordedsexorgender-snomed-administrative-gender: ConceptMap.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
@@ -1501,17 +1493,17 @@ INFORMATION: Resource: The resource ConceptMap/mii-cm-person-recordedsexorgender
 
 == fsh-generated/resources/Condition-mii-exa-diagnose-appendicitis.json ==
 WARNING: Condition/mii-exa-diagnose-appendicitis: Condition.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
-INFORMATION: Condition/mii-exa-diagnose-appendicitis: Condition.code.coding[1]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct|2027.0.0-ballot
+INFORMATION: Condition/mii-exa-diagnose-appendicitis: Condition.code.coding[1]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct|2027.0.0
 
 
 == fsh-generated/resources/Condition-mii-exa-diagnose-condition-elbow-contusion.json ==
 WARNING: Condition/mii-exa-diagnose-condition-elbow-contusion: Condition.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
-INFORMATION: Condition/mii-exa-diagnose-condition-elbow-contusion: Condition.code.coding[1]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct|2027.0.0-ballot
+INFORMATION: Condition/mii-exa-diagnose-condition-elbow-contusion: Condition.code.coding[1]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct|2027.0.0
 
 
 == fsh-generated/resources/Condition-mii-exa-diagnose-condition-multiple-codings.json ==
 WARNING: Condition/mii-exa-diagnose-condition-multiple-codings: Condition.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
-INFORMATION: Condition/mii-exa-diagnose-condition-multiple-codings: Condition.code.coding[2]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet|2027.0.0-ballot
+INFORMATION: Condition/mii-exa-diagnose-condition-multiple-codings: Condition.code.coding[2]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet|2027.0.0
 
 
 == fsh-generated/resources/Condition-mii-exa-diagnose-mehrfachcodierung-primaercode.json ==
@@ -1524,14 +1516,14 @@ WARNING: Condition/mii-exa-diagnose-mehrfachcodierung-sekundaercode: Condition.m
 
 == fsh-generated/resources/Condition-mii-exa-diagnose-wundinfektion-ursache.json ==
 WARNING: Condition/mii-exa-diagnose-wundinfektion-ursache: Condition.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
-INFORMATION: Condition/mii-exa-diagnose-wundinfektion-ursache: Condition.code.coding[0]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct|2027.0.0-ballot
+INFORMATION: Condition/mii-exa-diagnose-wundinfektion-ursache: Condition.code.coding[0]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct|2027.0.0
 
 
 == fsh-generated/resources/Condition-mii-exa-person-condition-todesursache.json ==
 WARNING: Condition/mii-exa-person-condition-todesursache: Condition.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 INFORMATION: Condition/mii-exa-person-condition-todesursache: Condition.category[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/condition-category|4.0.1
 INFORMATION: Condition/mii-exa-person-condition-todesursache: Condition.category[0]: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/condition-category|4.0.1
-INFORMATION: Condition/mii-exa-person-condition-todesursache: Condition.code.coding[0]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/mii-vs-person-icd10who|2027.0.0-ballot
+INFORMATION: Condition/mii-exa-person-condition-todesursache: Condition.code.coding[0]: Reference to experimental ValueSet https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/mii-vs-person-icd10who|2027.0.0
 
 
 == fsh-generated/resources/Encounter-mii-exa-fall-kontakt-gesundheitseinrichtung-1.json ==
@@ -1543,7 +1535,7 @@ WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-1: Encounter.serv
 
 
 == fsh-generated/resources/Encounter-mii-exa-fall-kontakt-gesundheitseinrichtung-10.json ==
-INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-10: Encounter.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-10: Encounter.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-10: Encounter.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-10: Encounter.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
 INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-10: Encounter.status: Reference to draft CodeSystem http://hl7.org/fhir/encounter-status|4.0.1 from active ValueSet http://fhir.de/ValueSet/EncounterStatusDe|1.6.0
@@ -1552,7 +1544,7 @@ WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-10: Encounter.ser
 
 
 == fsh-generated/resources/Encounter-mii-exa-fall-kontakt-gesundheitseinrichtung-11.json ==
-INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-11: Encounter.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-11: Encounter.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-11: Encounter.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-11: Encounter.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
 INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-11: Encounter.status: Reference to draft CodeSystem http://hl7.org/fhir/encounter-status|4.0.1 from active ValueSet http://fhir.de/ValueSet/EncounterStatusDe|1.6.0
@@ -1576,7 +1568,7 @@ WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-3: Encounter.serv
 
 
 == fsh-generated/resources/Encounter-mii-exa-fall-kontakt-gesundheitseinrichtung-4.json ==
-INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-4: Encounter.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-4: Encounter.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-4: Encounter.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-4: Encounter.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
 INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-4: Encounter.status: Reference to draft CodeSystem http://hl7.org/fhir/encounter-status|4.0.1 from active ValueSet http://fhir.de/ValueSet/EncounterStatusDe|1.6.0
@@ -1585,7 +1577,7 @@ WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-4: Encounter.serv
 
 
 == fsh-generated/resources/Encounter-mii-exa-fall-kontakt-gesundheitseinrichtung-5.json ==
-INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-5: Encounter.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-5: Encounter.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-5: Encounter.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-5: Encounter.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
 INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-5: Encounter.status: Reference to draft CodeSystem http://hl7.org/fhir/encounter-status|4.0.1 from active ValueSet http://fhir.de/ValueSet/EncounterStatusDe|1.6.0
@@ -1594,7 +1586,7 @@ WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-5: Encounter.serv
 
 
 == fsh-generated/resources/Encounter-mii-exa-fall-kontakt-gesundheitseinrichtung-6.json ==
-INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-6: Encounter.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-6: Encounter.location[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-6: Encounter.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-6: Encounter.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
 INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-6: Encounter.status: Reference to draft CodeSystem http://hl7.org/fhir/encounter-status|4.0.1 from active ValueSet http://fhir.de/ValueSet/EncounterStatusDe|1.6.0
@@ -1606,7 +1598,7 @@ WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-6: Encounter.serv
 WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-7: Encounter.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-7: Encounter.identifier[0].system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/aufnahmenummer'
 INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-7: Encounter.status: Reference to draft CodeSystem http://hl7.org/fhir/encounter-status|4.0.1 from active ValueSet http://fhir.de/ValueSet/EncounterStatusDe|1.6.0
-INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-7: Encounter.diagnosis[0].use.coding[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-7: Encounter.diagnosis[0].use.coding[0]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-7: Encounter.account[0].identifier.system: No definition could be found for URL value 'https://www.charite.de/fhir/sid/fallnummer'
 WARNING: Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-7: Encounter.serviceProvider.identifier.system: No definition could be found for URL value 'http://fhir.de/sid/dkgev/iknr'
 
@@ -1645,37 +1637,37 @@ INFORMATION: Encounter/mii-exa-fall-kontakt-unknown-status: Encounter.status: Re
 INFORMATION: ImplementationGuide.meta.profile[0]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide to 3.0.0-ballot
 INFORMATION: ImplementationGuide.meta.profile[1]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableimplementationguide to 3.0.0-ballot
 INFORMATION: ImplementationGuide.meta.profile[2]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-implementationguide to 3.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[16].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[17].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[18].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[19].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[20].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[21].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[22].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[23].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[24].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[25].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[26].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[27].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[28].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[29].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[30].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[31].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[32].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[33].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[34].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[35].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[36].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[37].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[38].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Todesursache to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[39].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[40].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[41].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[42].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[43].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[44].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[45].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[82].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-person/StructureDefinition/AllergieUnvertraeglichkeit to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[16].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[17].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[18].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[19].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[20].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[21].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[22].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[23].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[24].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[25].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[26].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[27].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[28].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[29].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[30].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[31].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[32].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[33].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[34].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[35].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[36].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[37].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[38].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Todesursache to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[39].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[40].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[41].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[42].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[43].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[44].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[45].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0
+INFORMATION: ImplementationGuide.definition.resource[82].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-person/StructureDefinition/AllergieUnvertraeglichkeit to 2027.0.0
 INFORMATION: ImplementationGuide.description: Unused 'de' translation 'Implementation Guide for the Core Dataset Base Modules Person, Diagnosis, Procedure, and Treatment Case' -> 'Implementierungsleitfaden für die Kerndatensatz Basismodule Person, Diagnose, Prozedur, und Fall'
 INFORMATION: ImplementationGuide/mii-ig-base: ImplementationGuide.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: ImplementationGuide/mii-ig-base: ImplementationGuide.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
@@ -1782,7 +1774,7 @@ INFORMATION: Procedure/mii-exa-prozedur-procedure-2: Procedure: 85562004 ('Hand 
 
 
 == fsh-generated/resources/Specimen-mii-exa-biobank-specimen-core.json ==
-INFORMATION: Specimen/mii-exa-biobank-specimen-core: Specimen.processing[1]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore|2027.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
+INFORMATION: Specimen/mii-exa-biobank-specimen-core: Specimen.processing[1]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore|2027.0.0 (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Specimen/mii-exa-biobank-specimen-core: Specimen.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 WARNING: Specimen/mii-exa-biobank-specimen-core: Specimen.identifier[0].system: No definition could be found for URL value 'https://biobank.uk-musterstadt.de/fhir/sid/proben'
 INFORMATION: Specimen/mii-exa-biobank-specimen-core: Specimen.processing[0].extension[0].value.ofType(Range).low: Reference to experimental CodeSystem http://unitsofmeasure.org|
@@ -1802,8 +1794,8 @@ INFORMATION: StructureDefinition.snapshot.element[0].constraint[1].source: Pinne
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[4].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-biosafety-level-snomedct to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[3].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-biosafety-level-snomedct to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[4].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-biosafety-level-snomedct to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[3].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-biosafety-level-snomedct to 2027.0.0
 INFORMATION: StructureDefinition/mii-ex-biobank-biosafety-level: StructureDefinition.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-ex-biobank-biosafety-level: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-ex-biobank-biosafety-level: StructureDefinition.extension[6]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -1833,8 +1825,8 @@ INFORMATION: StructureDefinition.snapshot.element[0].constraint[1].source: Pinne
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[4].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenebene to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[3].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenebene to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[4].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenebene to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[3].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenebene to 2027.0.0
 INFORMATION: StructureDefinition/mii-ex-biobank-ebene: StructureDefinition.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-ex-biobank-ebene: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-ex-biobank-ebene: StructureDefinition.extension[6]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -1930,7 +1922,7 @@ INFORMATION: StructureDefinition.snapshot.element[0].constraint[1].source: Pinne
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[4].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-intend to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[4].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-intend to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[6].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[6].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[7].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -1938,7 +1930,7 @@ INFORMATION: StructureDefinition.snapshot.element[8].constraint[0].source: Pinne
 INFORMATION: StructureDefinition.snapshot.element[9].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[10].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[11].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.differential.element[3].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-intend to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[3].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-intend to 2027.0.0
 INFORMATION: StructureDefinition/mii-ex-prozedur-durchfuehrungsabsicht: StructureDefinition.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-ex-prozedur-durchfuehrungsabsicht: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-ex-prozedur-durchfuehrungsabsicht: StructureDefinition.extension[6]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -2619,10 +2611,10 @@ INFORMATION: StructureDefinition.snapshot.element[13].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[15].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[15].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[16].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-Specimen.feature to 0.1.0
-INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[17].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[17].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[17].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[18].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-biosafety-level to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[18].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-biosafety-level to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[18].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[18].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[19].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/laboratory/StructureDefinition/specimen-focus to 2.0.0
@@ -2646,7 +2638,7 @@ INFORMATION: StructureDefinition.snapshot.element[32].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[33].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[34].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[35].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[35].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenart-sct to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[35].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenart-sct to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[37].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[37].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[38].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -2663,7 +2655,7 @@ INFORMATION: StructureDefinition.snapshot.element[47].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[48].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[50].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[50].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[51].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/EinstellungBlutversorgung to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[51].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/EinstellungBlutversorgung to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[51].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[51].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[52].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -2688,7 +2680,7 @@ INFORMATION: StructureDefinition.snapshot.element[64].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[65].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[66].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[67].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[67].constraint[1].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[67].constraint[1].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[69].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[69].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[70].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -2700,7 +2692,7 @@ INFORMATION: StructureDefinition.snapshot.element[75].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[76].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[77].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[78].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[78].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-body-structures-sct to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[78].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-body-structures-sct to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[80].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[80].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[81].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -2738,7 +2730,7 @@ INFORMATION: StructureDefinition.snapshot.element[108].binding.valueSet: Pinned 
 INFORMATION: StructureDefinition.snapshot.element[109].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[111].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[111].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[112].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[112].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[112].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[112].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[113].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -2756,7 +2748,7 @@ INFORMATION: StructureDefinition.snapshot.element[123].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[124].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[125].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[126].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[126].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-laboratory-procedure-sct to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[126].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-laboratory-procedure-sct to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[128].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[128].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[129].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -2765,7 +2757,7 @@ INFORMATION: StructureDefinition.snapshot.element[131].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[132].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[133].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[134].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[135].type[0].targetProfile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[135].type[0].targetProfile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[135].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[136].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[137].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -2777,7 +2769,7 @@ INFORMATION: StructureDefinition.snapshot.element[142].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[143].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[145].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[145].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[146].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[146].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[146].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[146].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[147].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -2799,7 +2791,7 @@ INFORMATION: StructureDefinition.snapshot.element[160].constraint[1].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[161].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[162].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[163].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[163].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-containertyp-sct to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[163].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-containertyp-sct to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[165].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[165].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[166].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -2831,7 +2823,7 @@ INFORMATION: StructureDefinition.snapshot.element[189].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[190].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[191].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[191].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v2-0371 to 3.0.0
-INFORMATION: StructureDefinition.snapshot.element[192].type[0].targetProfile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[192].type[0].targetProfile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[192].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[193].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[193].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v2-0371 to 3.0.0
@@ -2839,24 +2831,24 @@ INFORMATION: StructureDefinition.snapshot.element[194].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[194].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v2-0493 to 3.0.0
 INFORMATION: StructureDefinition.snapshot.element[195].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.differential.element[6].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-Specimen.feature to 0.1.0
-INFORMATION: StructureDefinition.differential.element[7].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[8].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-biosafety-level to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[7].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[8].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-biosafety-level to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[9].type[0].profile[0]: Pinned the version of http://hl7.eu/fhir/laboratory/StructureDefinition/specimen-focus to 2.0.0
-INFORMATION: StructureDefinition.differential.element[16].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenart-sct to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[16].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenart-sct to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[18].type[0].targetProfile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/Patient to 4.0.1
-INFORMATION: StructureDefinition.differential.element[24].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/EinstellungBlutversorgung to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[24].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/EinstellungBlutversorgung to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[27].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/iso21090-PQ-translation to 5.4.1
 INFORMATION: StructureDefinition.differential.element[28].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/quantity-precision to 5.4.1
-INFORMATION: StructureDefinition.differential.element[33].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[37].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-body-structures-sct to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[33].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[37].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-body-structures-sct to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[39].binding.valueSet: Pinned the version of https://terminologien.bfarm.de/fhir/ValueSet/icdo-topography to 3.2
 INFORMATION: StructureDefinition.differential.element[42].binding.valueSet: Pinned the version of http://terminology.hl7.org/ValueSet/v2-0916 to 3.0.0
-INFORMATION: StructureDefinition.differential.element[47].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[52].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-laboratory-procedure-sct to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[54].type[0].targetProfile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[61].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[67].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-containertyp-sct to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[81].type[0].targetProfile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[47].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[52].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-laboratory-procedure-sct to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[54].type[0].targetProfile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[61].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[67].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-containertyp-sct to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[81].type[0].targetProfile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance to 2027.0.0
 INFORMATION: StructureDefinition/mii-pr-biobank-specimen-core: StructureDefinition.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-biobank-specimen-core: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-biobank-specimen-core: StructureDefinition.extension[6]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -2920,7 +2912,7 @@ INFORMATION: StructureDefinition.snapshot.element[17].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[18].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[19].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[20].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[20].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-substance-additive-sct to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[20].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-substance-additive-sct to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[21].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[22].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[24].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -2938,7 +2930,7 @@ INFORMATION: StructureDefinition.snapshot.element[32].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[32].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[33].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[34].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.differential.element[6].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-substance-additive-sct to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[6].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-substance-additive-sct to 2027.0.0
 INFORMATION: StructureDefinition/mii-pr-biobank-substance-additiv: StructureDefinition.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-biobank-substance-additiv: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-biobank-substance-additiv: StructureDefinition.extension[6]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -3043,7 +3035,7 @@ INFORMATION: StructureDefinition.snapshot.element[64].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[65].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[66].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/CodingICD10GM to 1.6.0
 INFORMATION: StructureDefinition.snapshot.element[66].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[66].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[66].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[68].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[68].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[69].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/icd-10-gm-mehrfachcodierungs-kennzeichen to 1.6.0
@@ -3098,7 +3090,7 @@ INFORMATION: StructureDefinition.snapshot.element[108].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[109].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[110].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/CodingAlphaID to 1.6.0
 INFORMATION: StructureDefinition.snapshot.element[110].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[110].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-alphaid to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[110].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-alphaid to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[112].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[112].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[113].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -3107,7 +3099,7 @@ INFORMATION: StructureDefinition.snapshot.element[115].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[116].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[117].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[118].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[118].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[118].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[120].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[120].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[121].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -3116,7 +3108,7 @@ INFORMATION: StructureDefinition.snapshot.element[123].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[124].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[125].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[126].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[126].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[126].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[128].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[128].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[129].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -3133,7 +3125,7 @@ INFORMATION: StructureDefinition.snapshot.element[138].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[138].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[139].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[140].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[140].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-bodystructure-snomed to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[140].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-bodystructure-snomed to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[142].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[142].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[143].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -3239,13 +3231,13 @@ INFORMATION: StructureDefinition.differential.element[6].type[0].profile[0]: Pin
 INFORMATION: StructureDefinition.differential.element[9].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/condition-assertedDate to 5.4.1
 INFORMATION: StructureDefinition.differential.element[12].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/condition-dueTo to 5.4.1
 INFORMATION: StructureDefinition.differential.element[24].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/CodingICD10GM to 1.6.0
-INFORMATION: StructureDefinition.differential.element[24].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[24].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[43].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/CodingAlphaID to 1.6.0
-INFORMATION: StructureDefinition.differential.element[43].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-alphaid to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[47].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[51].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[43].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-alphaid to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[47].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[51].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[56].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/bodySite to 5.4.1
-INFORMATION: StructureDefinition.differential.element[58].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-bodystructure-snomed to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[58].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-bodystructure-snomed to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[70].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/lebensphase to 1.6.0
 INFORMATION: StructureDefinition.differential.element[80].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/lebensphase to 1.6.0
 INFORMATION: StructureDefinition/mii-pr-diagnose-condition: StructureDefinition.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -3283,7 +3275,6 @@ INFORMATION: StructureDefinition/mii-pr-diagnose-condition: StructureDefinition.
 INFORMATION: StructureDefinition/mii-pr-diagnose-condition: StructureDefinition.extension[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-diagnose-condition: StructureDefinition.meta.extension[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-diagnose-condition could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: StructureDefinition: Profile test case failed - test for valid/diagnose-valid-ursache-procedure.json failed but it should have passed
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.json ==
@@ -3295,14 +3286,14 @@ INFORMATION: StructureDefinition.snapshot.element[0].constraint[1].source: Pinne
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[2].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[3].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[4].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[0].constraint[5].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: StructureDefinition.snapshot.element[0].constraint[6].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: StructureDefinition.snapshot.element[0].constraint[7].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: StructureDefinition.snapshot.element[0].constraint[8].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: StructureDefinition.snapshot.element[0].constraint[9].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: StructureDefinition.snapshot.element[0].constraint[10].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: StructureDefinition.snapshot.element[0].constraint[11].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: StructureDefinition.snapshot.element[0].constraint[12].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[0].constraint[5].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[0].constraint[6].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[0].constraint[7].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[0].constraint[8].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[0].constraint[9].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[0].constraint[10].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[0].constraint[11].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: StructureDefinition.snapshot.element[0].constraint[12].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
@@ -3352,7 +3343,7 @@ INFORMATION: StructureDefinition.snapshot.element[42].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[42].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[43].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[44].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[44].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/identifier-type-codes to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[44].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/identifier-type-codes to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[46].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[46].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[47].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -3480,7 +3471,7 @@ INFORMATION: StructureDefinition.snapshot.element[157].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[157].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[158].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[159].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[159].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/mii-vs-fall-diagnosis-use to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[159].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/mii-vs-fall-diagnosis-use to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[161].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[161].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[162].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -3576,7 +3567,7 @@ INFORMATION: StructureDefinition.snapshot.element[242].constraint[1].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[243].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[244].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[245].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[245].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/location-physical-type to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[245].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/location-physical-type to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[246].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[247].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[249].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -3646,30 +3637,30 @@ INFORMATION: StructureDefinition.snapshot.element[308].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[309].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[310].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[311].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.differential.element[0].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[0].constraint[1].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[0].constraint[2].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[0].constraint[3].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[0].constraint[4].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[0].constraint[5].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[0].constraint[6].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[0].constraint[7].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[0].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[0].constraint[1].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[0].constraint[2].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[0].constraint[3].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[0].constraint[4].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[0].constraint[5].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[0].constraint[6].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[0].constraint[7].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[6].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/Aufnahmegrund to 1.6.0
 INFORMATION: StructureDefinition.differential.element[16].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-Encounter.plannedStartDate to 0.1.0
 INFORMATION: StructureDefinition.differential.element[17].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/5.0/StructureDefinition/extension-Encounter.plannedEndDate to 0.1.0
-INFORMATION: StructureDefinition.differential.element[20].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/identifier-type-codes to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[20].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/identifier-type-codes to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[27].binding.valueSet: Pinned the version of http://fhir.de/ValueSet/EncounterStatusDe to 1.6.0
 INFORMATION: StructureDefinition.differential.element[28].binding.valueSet: Pinned the version of http://fhir.de/ValueSet/EncounterClassDE to 1.6.0
 INFORMATION: StructureDefinition.differential.element[32].binding.valueSet: Pinned the version of http://fhir.de/ValueSet/kontaktebene-de to 1.6.0
 INFORMATION: StructureDefinition.differential.element[35].binding.valueSet: Pinned the version of http://fhir.de/ValueSet/kontaktart-de to 1.6.0
 INFORMATION: StructureDefinition.differential.element[40].binding.valueSet: Pinned the version of http://fhir.de/ValueSet/dkgev/Fachabteilungsschluessel to 1.6.0
 INFORMATION: StructureDefinition.differential.element[43].binding.valueSet: Pinned the version of http://fhir.de/ValueSet/dkgev/Fachabteilungsschluessel-erweitert to 1.6.0
-INFORMATION: StructureDefinition.differential.element[53].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/mii-vs-fall-diagnosis-use to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[53].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/mii-vs-fall-diagnosis-use to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[55].binding.valueSet: Pinned the version of http://fhir.de/ValueSet/DiagnoseTyp to 1.6.0
 INFORMATION: StructureDefinition.differential.element[58].binding.valueSet: Pinned the version of http://fhir.de/ValueSet/Diagnosesubtyp to 1.6.0
 INFORMATION: StructureDefinition.differential.element[67].binding.valueSet: Pinned the version of http://fhir.de/ValueSet/dgkev/Aufnahmeanlass to 1.6.0
 INFORMATION: StructureDefinition.differential.element[72].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/Entlassungsgrund to 1.6.0
-INFORMATION: StructureDefinition.differential.element[81].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/location-physical-type to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[81].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/location-physical-type to 2027.0.0
 INFORMATION: StructureDefinition/mii-pr-fall-kontakt-gesundheitseinrichtung: StructureDefinition.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-fall-kontakt-gesundheitseinrichtung: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-fall-kontakt-gesundheitseinrichtung: StructureDefinition.extension[6]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -3948,7 +3939,7 @@ INFORMATION: StructureDefinition.snapshot.element[0].constraint[1].source: Pinne
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[2].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[3].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[4].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[0].constraint[5].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[0].constraint[5].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
@@ -4063,7 +4054,7 @@ INFORMATION: StructureDefinition.snapshot.element[103].constraint[1].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[105].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[105].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[107].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[107].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-person/ValueSet/mii-vs-person-recordedsexorgender-snomed to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[107].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-person/ValueSet/mii-vs-person-recordedsexorgender-snomed to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[109].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[109].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[110].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -4292,7 +4283,7 @@ INFORMATION: StructureDefinition.snapshot.element[302].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[303].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[304].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[305].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[305].constraint[1].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[305].constraint[1].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[306].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[307].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[308].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -4401,7 +4392,7 @@ INFORMATION: StructureDefinition.snapshot.element[378].constraint[4].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[378].constraint[5].source: Pinned the version of http://fhir.de/StructureDefinition/address-de-basis to 1.6.0
 INFORMATION: StructureDefinition.snapshot.element[378].constraint[6].source: Pinned the version of http://fhir.de/StructureDefinition/address-de-basis to 1.6.0
 INFORMATION: StructureDefinition.snapshot.element[378].constraint[7].source: Pinned the version of http://fhir.de/StructureDefinition/address-de-basis to 1.6.0
-INFORMATION: StructureDefinition.snapshot.element[378].constraint[8].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[378].constraint[8].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[380].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[380].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[381].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-precinct to 5.4.1
@@ -4466,7 +4457,7 @@ INFORMATION: StructureDefinition.snapshot.element[422].constraint[4].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[422].constraint[5].source: Pinned the version of http://fhir.de/StructureDefinition/address-de-basis to 1.6.0
 INFORMATION: StructureDefinition.snapshot.element[422].constraint[6].source: Pinned the version of http://fhir.de/StructureDefinition/address-de-basis to 1.6.0
 INFORMATION: StructureDefinition.snapshot.element[422].constraint[7].source: Pinned the version of http://fhir.de/StructureDefinition/address-de-basis to 1.6.0
-INFORMATION: StructureDefinition.snapshot.element[422].constraint[8].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[422].constraint[8].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[424].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[424].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[425].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-precinct to 5.4.1
@@ -4555,28 +4546,28 @@ INFORMATION: StructureDefinition.snapshot.element[491].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[491].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[492].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[493].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.differential.element[0].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[0].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[5].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/patient-birthPlace to 5.4.1
 INFORMATION: StructureDefinition.differential.element[10].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/iso21090-codedString to 5.4.1
 INFORMATION: StructureDefinition.differential.element[11].binding.valueSet: Pinned the version of http://hl7.org/fhir/ValueSet/iso3166-1-2 to 4.0.1
 INFORMATION: StructureDefinition.differential.element[14].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/patient-citizenship to 5.4.1
 INFORMATION: StructureDefinition.differential.element[25].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/patient-nationality to 5.4.1
 INFORMATION: StructureDefinition.differential.element[36].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender to 5.4.1
-INFORMATION: StructureDefinition.differential.element[39].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-person/ValueSet/mii-vs-person-recordedsexorgender-snomed to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[39].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-person/ValueSet/mii-vs-person-recordedsexorgender-snomed to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[53].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/patient-sexParameterForClinicalUse to 5.4.1
 INFORMATION: StructureDefinition.differential.element[65].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/identifier-kvid-10 to 1.6.0
 INFORMATION: StructureDefinition.differential.element[73].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/identifier-iknr to 1.6.0
 INFORMATION: StructureDefinition.differential.element[80].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/identifier-pid to 1.6.0
-INFORMATION: StructureDefinition.differential.element[93].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[93].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[95].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/humanname-de-basis to 1.6.0
 INFORMATION: StructureDefinition.differential.element[104].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/humanname-de-basis to 1.6.0
 INFORMATION: StructureDefinition.differential.element[115].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/gender-amtlich-de to 1.6.0
 INFORMATION: StructureDefinition.differential.element[122].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/data-absent-reason to 5.4.1
 INFORMATION: StructureDefinition.differential.element[127].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/address-de-basis to 1.6.0
-INFORMATION: StructureDefinition.differential.element[127].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[127].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[137].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/destatis/ags to 1.6.0
 INFORMATION: StructureDefinition.differential.element[144].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/address-de-basis to 1.6.0
-INFORMATION: StructureDefinition.differential.element[144].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[144].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[154].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/destatis/ags to 1.6.0
 INFORMATION: StructureDefinition/mii-pr-person-patient: StructureDefinition.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-person-patient: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -4659,7 +4650,7 @@ INFORMATION: StructureDefinition.snapshot.element[0].constraint[1].source: Pinne
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[2].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[3].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[4].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[0].constraint[5].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[0].constraint[5].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
@@ -4705,7 +4696,7 @@ INFORMATION: StructureDefinition.snapshot.element[35].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[36].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[37].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/identifier-kvid-10 to 1.6.0
 INFORMATION: StructureDefinition.snapshot.element[37].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[37].constraint[1].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[37].constraint[1].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[39].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[39].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[40].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -4770,7 +4761,7 @@ INFORMATION: StructureDefinition.snapshot.element[79].constraint[4].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[79].constraint[5].source: Pinned the version of http://fhir.de/StructureDefinition/address-de-basis to 1.6.0
 INFORMATION: StructureDefinition.snapshot.element[79].constraint[6].source: Pinned the version of http://fhir.de/StructureDefinition/address-de-basis to 1.6.0
 INFORMATION: StructureDefinition.snapshot.element[79].constraint[7].source: Pinned the version of http://fhir.de/StructureDefinition/address-de-basis to 1.6.0
-INFORMATION: StructureDefinition.snapshot.element[79].constraint[8].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[79].constraint[8].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[81].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[81].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[82].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-precinct to 5.4.1
@@ -4848,17 +4839,17 @@ INFORMATION: StructureDefinition.snapshot.element[137].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[137].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[138].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[139].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.differential.element[0].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[0].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[5].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/patient-birthPlace to 5.4.1
 INFORMATION: StructureDefinition.differential.element[6].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/patient-citizenship to 5.4.1
 INFORMATION: StructureDefinition.differential.element[7].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/patient-nationality to 5.4.1
 INFORMATION: StructureDefinition.differential.element[15].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/identifier-kvid-10 to 1.6.0
-INFORMATION: StructureDefinition.differential.element[15].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[15].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[20].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/data-absent-reason to 5.4.1
 INFORMATION: StructureDefinition.differential.element[23].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/identifier-iknr to 1.6.0
 INFORMATION: StructureDefinition.differential.element[30].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/gender-amtlich-de to 1.6.0
 INFORMATION: StructureDefinition.differential.element[33].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/address-de-basis to 1.6.0
-INFORMATION: StructureDefinition.differential.element[33].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[33].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[36].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/destatis/ags to 1.6.0
 INFORMATION: StructureDefinition/mii-pr-person-patient-pseudonymisiert: StructureDefinition.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-person-patient-pseudonymisiert: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -4989,7 +4980,7 @@ INFORMATION: StructureDefinition.snapshot.element[67].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[67].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[68].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[69].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[69].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/mii-vs-person-icd10who to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[69].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/mii-vs-person-icd10who to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[71].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[71].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[72].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -5036,7 +5027,7 @@ INFORMATION: StructureDefinition.snapshot.element[108].constraint[1].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[109].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[110].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[111].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.differential.element[23].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/mii-vs-person-icd10who to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[23].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/mii-vs-person-icd10who to 2027.0.0
 INFORMATION: StructureDefinition/mii-pr-person-todesursache: StructureDefinition.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-person-todesursache: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-person-todesursache: StructureDefinition.extension[6]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -5147,7 +5138,7 @@ INFORMATION: StructureDefinition.snapshot.element[67].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[67].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[68].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[69].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[69].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/Vitalstatus to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[69].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/Vitalstatus to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[71].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[71].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[72].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -5191,7 +5182,7 @@ INFORMATION: StructureDefinition.snapshot.element[104].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[105].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.differential.element[15].type[0].targetProfile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/Patient to 4.0.1
 INFORMATION: StructureDefinition.differential.element[15].type[0].targetProfile[1]: Pinned the version of http://hl7.org/fhir/StructureDefinition/Group to 4.0.1
-INFORMATION: StructureDefinition.differential.element[22].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/Vitalstatus to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[22].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/Vitalstatus to 2027.0.0
 INFORMATION: StructureDefinition/mii-pr-person-vitalstatus: StructureDefinition.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-person-vitalstatus: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-person-vitalstatus: StructureDefinition.extension[6]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -5226,7 +5217,7 @@ INFORMATION: StructureDefinition.snapshot.element[0].constraint[1].source: Pinne
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[2].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[3].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[0].constraint[4].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/DomainResource to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[0].constraint[5].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[0].constraint[5].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[2].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[4].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
@@ -5248,13 +5239,13 @@ INFORMATION: StructureDefinition.snapshot.element[16].constraint[1].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[18].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[18].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[20].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[21].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[21].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[21].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[21].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[23].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[23].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[25].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[25].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-intend to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[25].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-intend to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[27].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[27].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[28].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -5276,7 +5267,7 @@ INFORMATION: StructureDefinition.snapshot.element[43].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[43].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[44].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[45].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[45].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-category-sct to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[45].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-category-sct to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[47].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[47].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[48].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -5286,13 +5277,13 @@ INFORMATION: StructureDefinition.snapshot.element[51].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[52].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[53].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[54].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[54].constraint[1].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[54].constraint[1].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[56].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[56].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[57].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[58].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/CodingOPS to 1.6.0
 INFORMATION: StructureDefinition.snapshot.element[58].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[58].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/mii-vs-prozedur-ops to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[58].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/mii-vs-prozedur-ops to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[60].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[60].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[61].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/seitenlokalisation to 1.6.0
@@ -5315,7 +5306,7 @@ INFORMATION: StructureDefinition.snapshot.element[75].constraint[1].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[76].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[77].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[78].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.snapshot.element[78].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-sct to 2027.0.0-ballot
+INFORMATION: StructureDefinition.snapshot.element[78].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-sct to 2027.0.0
 INFORMATION: StructureDefinition.snapshot.element[80].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[80].constraint[1].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Extension to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[81].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
@@ -5385,14 +5376,14 @@ INFORMATION: StructureDefinition.snapshot.element[140].constraint[0].source: Pin
 INFORMATION: StructureDefinition.snapshot.element[141].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[142].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 INFORMATION: StructureDefinition.snapshot.element[143].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
-INFORMATION: StructureDefinition.differential.element[0].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[0].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[6].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/ProzedurDokumentationsdatum to 1.6.0
-INFORMATION: StructureDefinition.differential.element[9].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[17].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-category-sct to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[20].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[9].type[0].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[17].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-category-sct to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[20].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[22].type[0].profile[0]: Pinned the version of http://fhir.de/StructureDefinition/CodingOPS to 1.6.0
-INFORMATION: StructureDefinition.differential.element[22].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/mii-vs-prozedur-ops to 2027.0.0-ballot
-INFORMATION: StructureDefinition.differential.element[31].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-sct to 2027.0.0-ballot
+INFORMATION: StructureDefinition.differential.element[22].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/mii-vs-prozedur-ops to 2027.0.0
+INFORMATION: StructureDefinition.differential.element[31].binding.valueSet: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-sct to 2027.0.0
 INFORMATION: StructureDefinition.differential.element[42].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/bodySite to 5.4.1
 INFORMATION: StructureDefinition/mii-pr-prozedur-procedure: StructureDefinition.extension[4]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-prozedur-procedure: StructureDefinition.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -5534,7 +5525,7 @@ INFORMATION: ValueSet.where(id = 'mii-vs-biobank-probenart-sct'): The value set 
 
 
 == fsh-generated/resources/ValueSet-mii-vs-biobank-probenebene.json ==
-INFORMATION: ValueSet.compose.include[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene to 2027.0.0-ballot
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene to 2027.0.0
 INFORMATION: ValueSet.meta.profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/shareablevalueset to 4.0.2
 INFORMATION: ValueSet.meta.profile[1]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset to 3.0.0-ballot
 INFORMATION: ValueSet/mii-vs-biobank-probenebene: ValueSet.extension[5]: This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/shareablevalueset|4.0.2 (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -5913,7 +5904,7 @@ WARNING: Resource: The resource ValueSet/mii-vs-person-recordedsexorgender-snome
 
 
 == fsh-generated/resources/ValueSet-mii-vs-person-vitalstatus.json ==
-INFORMATION: ValueSet.compose.include[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus to 2027.0.0-ballot
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus to 2027.0.0
 INFORMATION: ValueSet.meta.profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/shareablevalueset to 4.0.2
 INFORMATION: ValueSet.meta.profile[1]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset to 3.0.0-ballot
 INFORMATION: ValueSet.meta.profile[2]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset to 3.0.0-ballot

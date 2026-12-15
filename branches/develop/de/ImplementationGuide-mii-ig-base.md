@@ -1,4 +1,4 @@
-# MII ImplementationGuide Ressource - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# MII ImplementationGuide Ressource - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * **MII ImplementationGuide Ressource**
@@ -151,7 +151,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`-`$expand`-Opera
     },
     {
       "url" : "version",
-      "valueString" : "2027.0.0-ballot"
+      "valueString" : "2027.0.0"
     },
     {
       "url" : "uri",
@@ -321,7 +321,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`-`$expand`-Opera
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_IG_Base",
   "title" : "MII Implementation Guide Core Dataset Base",
   "_title" : {
@@ -339,7 +339,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`-`$expand`-Opera
   },
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-10",
+  "date" : "2026-12-15",
   "publisher" : "Medical Informatics Initiative (MII)",
   "contact" : [{
     "name" : "Medical Informatics Initiative (MII)",
@@ -348,7 +348,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`-`$expand`-Opera
       "value" : "https://www.medizininformatik-initiative.de/en"
     }]
   }],
-  "description" : "Implementation Guide for the Core Dataset Base Modules Person, Diagnosis, Procedure, and Treatment Case. Release notes: https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/changes.html",
+  "description" : "Implementation Guide for the Core Dataset Base Modules Person, Diagnosis, Procedure, and Treatment Case. Release notes: https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/changes.html",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -448,7 +448,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`-`$expand`-Opera
       },
       {
         "url" : "value",
-        "valueString" : "ballot"
+        "valueString" : "Release"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },

@@ -1,4 +1,4 @@
-# MII EX Biobank Temperaturbedingungen - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# MII EX Biobank Temperaturbedingungen - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen | *Version*:2027.0.0-ballot |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen | *Version*:2027.0.0 |
 | Active Stand: 2026-12-14 | *Maschinenlesbarer Name*:MII_EX_Biobank_Temperaturbedingungen |
 
 **Context of Use**
@@ -71,7 +71,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bioba
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -188,7 +188,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bioba
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Biobank_Temperaturbedingungen",
   "_name" : {
     "extension" : [{

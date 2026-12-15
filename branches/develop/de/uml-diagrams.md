@@ -1,4 +1,4 @@
-# UML Diagramme - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# UML Diagramme - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Hinweise**](guidance.md)

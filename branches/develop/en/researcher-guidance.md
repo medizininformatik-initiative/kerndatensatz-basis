@@ -1,4 +1,4 @@
-# Guidance for Researchers - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# Guidance for Researchers - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Guidance**](guidance.md)

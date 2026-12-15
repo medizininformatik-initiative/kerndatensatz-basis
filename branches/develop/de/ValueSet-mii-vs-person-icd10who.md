@@ -1,4 +1,4 @@
-# MII VS Person ICD-10-WHO - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# MII VS Person ICD-10-WHO - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/mii-vs-person-icd10who | *Version*:2027.0.0-ballot |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/mii-vs-person-icd10who | *Version*:2027.0.0 |
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_VS_Person_ICD10WHO |
 | **Copyright/Rechtliches**: BfArM - Bundesinstitut für Arzneimittel und Medizinprodukte | |
 
@@ -46,7 +46,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -173,7 +173,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/mii-vs-person-icd10who",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Person_ICD10WHO",
   "title" : "MII VS Person ICD-10-WHO",
   "status" : "active",

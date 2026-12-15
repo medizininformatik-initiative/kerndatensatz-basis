@@ -1,4 +1,4 @@
-# Datensätze und Beschreibungen - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# Datensätze und Beschreibungen - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Hinweise**](guidance.md)

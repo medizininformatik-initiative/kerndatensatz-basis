@@ -1,4 +1,4 @@
-# MII PR Prozedur Procedure - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# MII PR Prozedur Procedure - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure | *Version*:2027.0.0-ballot |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure | *Version*:2027.0.0 |
 | Active as of 2026-09-01 | *Computable Name*:MII_PR_Prozedur_Procedure |
 
 **Example Usage Scenarios:**
@@ -173,7 +173,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-prozedur-p
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -290,7 +290,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-prozedur-p
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Prozedur_Procedure",
   "title" : "MII PR Prozedur Procedure",
   "_title" : {

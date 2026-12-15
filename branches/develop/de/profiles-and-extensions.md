@@ -1,4 +1,4 @@
-# Profile und Extensions - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# Profile und Extensions - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * **Profile und Extensions**

@@ -1,4 +1,4 @@
-# MII CPS Fall CapabilityStatement - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# MII CPS Fall CapabilityStatement - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-fall/CapabilityStatement/metadata | *Version*:2027.0.0-ballot |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-fall/CapabilityStatement/metadata | *Version*:2027.0.0 |
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_CPS_Fall_CapabilityStatement |
 
  [Rohdatei der OpenAPI-/Swagger-Definition](../mii-cps-fall-capabilitystatement.openapi.json) | [Download](../mii-cps-fall-capabilitystatement.openapi.json) 
@@ -33,7 +33,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -150,7 +150,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/CapabilityStatement/metadata",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CPS_Fall_CapabilityStatement",
   "title" : "MII CPS Fall CapabilityStatement",
   "status" : "active",
@@ -185,7 +185,7 @@
       }],
       "type" : "Encounter",
       "profile" : "http://hl7.org/fhir/StructureDefinition/Encounter",
-      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0-ballot"],
+      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung|2027.0.0"],
       "_supportedProfile" : [{
         "extension" : [{
           "url" : "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",

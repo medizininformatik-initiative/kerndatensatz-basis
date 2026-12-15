@@ -1,4 +1,4 @@
-# MII PR Person Patient (Pseudonymisiert) - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# MII PR Person Patient (Pseudonymisiert) - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert | *Version*:2027.0.0-ballot |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert | *Version*:2027.0.0 |
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_PR_Person_PatientPseudonymisiert |
 
 **Beispielhafte Anwendungsszenarien:**
@@ -18,7 +18,7 @@
 * Ermöglichung krankenkassenbasierter Analysen (z.B. NUM-CON-MON Use Case) mittels IK-Nummern ohne Offenlegung individueller Versicherten-IDs
 * Aufrechterhaltung grober demografischer Granularität für die Bildung von Forschungskohorten unter Vermeidung von Re-Identifikation
 
-##### ⚠️ Wichtig: Einschränkungen bei der Pseudonymisierungs-Validierung
+### ⚠️ Wichtig: Einschränkungen bei der Pseudonymisierungs-Validierung
 
 Dieses Profil **enthält keine Regeln zur Prüfung der korrekten Pseudonymisierung**. Ein erfolgreiches Validieren gegen dieses Profil bedeutet daher **nicht**, dass eine fachlich oder datenschutzrechtlich korrekte Pseudonymisierung erfolgt ist.
 
@@ -28,7 +28,7 @@ Anforderungen an die Pseudonymisierung können je nach Projektkontext variieren 
 
 Dieser Abschnitt enthält detaillierte Implementierungshinweise für das MII-Profil für pseudonymisierte Patientendaten.
 
-##### Hinweis zu FHIR-Core-Extensions
+#### Hinweis zu FHIR-Core-Extensions
 
 Das pseudonymisierte Patientenprofil enthält ebenfalls die FHIR-Core-Extensions `patient-birthPlace`, `patient-citizenship` und `patient-nationality`, um Geburtsort, Staatsangehörigkeit und Nationalität dort abzubilden, wo sie in der pseudonymisierten Darstellung verfügbar sind.
 
@@ -168,7 +168,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-perso
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -285,7 +285,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-perso
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Person_PatientPseudonymisiert",
   "title" : "MII PR Person Patient (Pseudonymisiert)",
   "_title" : {

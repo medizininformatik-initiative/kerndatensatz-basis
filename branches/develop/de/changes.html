@@ -6,7 +6,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Changelog - MII Implementation Guide Core Dataset Base v2027.0.0-ballot</title>
+    <title>Changelog - MII Implementation Guide Core Dataset Base v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -141,7 +141,7 @@
         <div id="ig-status">
           <p><span style="font-size:12pt;font-weight:bold">MII Implementierungsleitfaden Kerndatensatz Basis</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0 - 
 
 
 
@@ -318,7 +318,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII Implementation Guide Core Dataset Base - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://medizininformatik-initiative.github.io/kerndatensatz-basis/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII Implementation Guide Core Dataset Base - Local Development build (v2027.0.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://medizininformatik-initiative.github.io/kerndatensatz-basis/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Changelog</h2>
   
 
@@ -354,14 +354,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h3 id="version-202700">Version 2027.0.0</h3>
 
-<p><strong>Datum:</strong> noch nicht veröffentlicht</p>
+<p><strong>Datum:</strong> 2026-12-15</p>
 
 <p>Änderungen aus der Ballot-Kommentierung zu <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code>. Ab dieser Version beginnt jeder Eintrag mit einem Link auf das betroffene Artefakt.</p>
 
 <h4 id="dokumentation">Dokumentation</h4>
 
 <ul>
-  <li><strong>Changed:</strong> Abhängigkeiten aktualisiert, abgestimmt mit dem Modul Meta: <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.1.0 → 7.5.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.2.0 → 5.4.1. Module, die von Basis und Meta abhängen, verwenden damit eine einzige CRMI-Version.</li>
+  <li><strong>Changed:</strong> Abhängigkeiten aktualisiert, abgestimmt mit dem Modul Meta: <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.meta</code> 2027.0.0-ballot → 2027.0.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code> 2.0.0 → 3.0.0-ballot, <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> 7.1.0 → 7.5.0, <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.2.0 → 5.4.1. Neue Abhängigkeiten für das Specimen-Profil: <code class="language-plaintext highlighter-rouge">hl7.fhir.eu.laboratory</code> 2.0.0 und <code class="language-plaintext highlighter-rouge">bfarm.terminologien.icdo3</code> 2019.0.0, das nur auf dem <a href="https://terminologien.bfarm.de">BfArM ZTS</a> nach Annahme der Download-Bedingungen verfügbar ist. Module, die von Basis und Meta abhängen, verwenden damit eine einzige CRMI-Version.</li>
   <li><strong>Changed:</strong> <a href="CodeSystem-mii-cs-fall-supplement-act-encounter-code.html">MII CS Fall Supplement ActEncounterCode</a>, <a href="CodeSystem-mii-cs-fall-supplement-patient-class.html">MII CS Fall Supplement PatientClass</a>, <a href="CodeSystem-mii-cs-diagnose-lebensphase-supplement-snomed.html">MII CS Diagnose Lebensphase Supplement SNOMED</a> — beanspruchen jetzt auch das CRMI-Profil ShareableCodeSystem. CRMI 3.0.0-ballot fordert <code class="language-plaintext highlighter-rouge">CodeSystem.caseSensitive</code> nicht mehr, das ein Supplement nicht angeben soll.</li>
 </ul>
 
@@ -373,7 +373,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><strong>Added:</strong> <a href="ConceptMap-mii-cm-person-recordedsexorgender-snomed-administrative-gender.html">MII CM Person Recorded Sex or Gender SNOMED to Administrative Gender</a> — ConceptMap von den SNOMED-CT-Codes des <a href="ValueSet-mii-vs-person-recordedsexorgender-snomed.html">MII VS Person Recorded Sex or Gender SNOMED</a> nach <code class="language-plaintext highlighter-rouge">administrative-gender</code>. Alle Beziehungen sind qualifiziert (<em>inexact</em>, <em>wider</em>) statt äquivalent, da dokumentiertes und administratives Geschlecht unterschiedliche Konzepte sind. Siehe: <a href="https://hl7germany.atlassian.net/browse/HDB-1068">HDB-1068</a></li>
   <li><strong>Added:</strong> <a href="StructureDefinition-mii-pr-person-patient.html">MII PR Person Patient</a> — nur Dokumentation: <code class="language-plaintext highlighter-rouge">Patient.birthDate</code> bleibt bewusst 0..1, anders als in ISiK (1..1 mit <code class="language-plaintext highlighter-rouge">data-absent-reason</code>); ein Hinweis erläutert die Abweichung. Siehe: <a href="https://hl7germany.atlassian.net/browse/HDB-1071">HDB-1071</a></li>
   <li><strong>Changed:</strong> <a href="StructureDefinition-mii-pr-person-vitalstatus.html">MII PR Person Vitalstatus</a> — nur Dokumentation, Konformität gelockert: Für jede Angabe des Vitalstatus muss nicht mehr eine neue Observation-Instanz erzeugt werden. Datenintegrationszentren KÖNNEN je PatientIn nur die jüngste Vitalstatus-Observation vorhalten (aktualisieren oder ältere, automatisch erzeugte Instanzen löschen), da Überlebenszeitanalysen nur den letzten bekannten Lebendzeitpunkt benötigen; eine Historie KANN weiterhin geführt werden. Der Vitalstatus SOLL erstellt oder aktualisiert werden, sobald ein neuer gesicherter Lebendzeitpunkt bekannt wird, auch bei ambulanten Kontakten. Die Seite stellt klar, dass ein fehlendes <code class="language-plaintext highlighter-rouge">Patient.deceased[x]</code> nicht bedeutet, dass die PatientIn lebt. Nicht breaking. Siehe: <a href="https://hl7germany.atlassian.net/browse/HDB-1021">HDB-1021</a></li>
-  <li><strong>Added:</strong> <a href="StructureDefinition-mii-pr-person-patient.html">MII PR Person Patient</a> — optionale Extension <a href="https://hl7.org/fhir/extensions/StructureDefinition-patient-sexParameterForClinicalUse.html"><code class="language-plaintext highlighter-rouge">patient-sexParameterForClinicalUse</code></a> (<code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code> 5.2.0) mit Must Support auf <code class="language-plaintext highlighter-rouge">value</code> (Coding-System und Code) und <code class="language-plaintext highlighter-rouge">period</code>. Nicht im pseudonymisierten Patient-Profil und nicht im logischen Modell. Siehe: <a href="https://hl7germany.atlassian.net/browse/HDB-1067">HDB-1067</a></li>
+  <li><strong>Added:</strong> <a href="StructureDefinition-mii-pr-person-patient.html">MII PR Person Patient</a> — optionale Extension <a href="https://hl7.org/fhir/extensions/StructureDefinition-patient-sexParameterForClinicalUse.html"><code class="language-plaintext highlighter-rouge">patient-sexParameterForClinicalUse</code></a> (<code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code>) mit Must Support auf <code class="language-plaintext highlighter-rouge">value</code> (Coding-System und Code) und <code class="language-plaintext highlighter-rouge">period</code>. Nicht im pseudonymisierten Patient-Profil und nicht im logischen Modell. Siehe: <a href="https://hl7germany.atlassian.net/browse/HDB-1067">HDB-1067</a></li>
   <li><strong>Changed:</strong> <a href="StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html">MII PR Person AllergieUnvertraeglichkeit</a> — Zweistufige Bindungen an <code class="language-plaintext highlighter-rouge">AllergyIntolerance.code</code> und <code class="language-plaintext highlighter-rouge">AllergyIntolerance.reaction.manifestation</code> zur Abstimmung mit IPS, HL7 Europe Base (EHDS) und ISiK: Die Elemente behalten ihre <em>preferred</em>-Bindungen an die IPS-ValueSets (wie in IPS und HL7 Europe Base), und neue optionale Slices <code class="language-plaintext highlighter-rouge">coding:snomed-ct</code> (0..1, Must Support) sind <em>extensible</em> an die KBV-ValueSets <code class="language-plaintext highlighter-rouge">KBV_VS_AllergyIntolerance_Substance_SNOMED_CT</code> 1.0.0 und <code class="language-plaintext highlighter-rouge">KBV_VS_AllergyIntolerance_Manifestation_SNOMED_CT</code> 1.0.0 gebunden (wie in ISiK). Die Slices sind nicht verpflichtend, da Allergien auch nur mit anderen Codes, z.B. ATC, dokumentiert sein können. Neue Abhängigkeit <code class="language-plaintext highlighter-rouge">kbv.all.terminology.allergyintolerance</code> 1.0.0, die nur auf dem <a href="https://terminologien.bfarm.de">BfArM-ZTS</a> nach Akzeptanz der Downloadbedingungen verfügbar ist. Das Beispiel verwendet jetzt eine Manifestation aus dem KBV-ValueSet. Siehe: <a href="https://hl7germany.atlassian.net/browse/HDB-1073">HDB-1073</a>, <a href="https://hl7germany.atlassian.net/browse/HDB-1019">HDB-1019</a></li>
   <li><strong>Added:</strong> <a href="StructureDefinition-mii-pr-person-allergieunvertraeglichkeit.html">MII PR Person AllergieUnvertraeglichkeit</a> — Optionale Lebensphasen-Extension <code class="language-plaintext highlighter-rouge">http://fhir.de/StructureDefinition/lebensphase</code> an <code class="language-plaintext highlighter-rouge">AllergyIntolerance.onsetRange</code> und an <code class="language-plaintext highlighter-rouge">AllergyIntolerance.extension:abatement.valueRange</code> (<code class="language-plaintext highlighter-rouge">allergyintolerance-abatement</code>), mit Must Support auf dem Range und dem Coding der Extension, konsistent mit dem Condition-Profil. Nicht breaking, da das Profil in <code class="language-plaintext highlighter-rouge">2027.0.0-ballot</code> neu ist. Siehe: <a href="https://hl7germany.atlassian.net/browse/HDB-1072">HDB-1072</a></li>
   <li><strong>Added:</strong> <a href="StructureDefinition-mii-pr-person-patient.html">MII PR Person Patient</a>, <a href="StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.html">MII PR Fall Kontakt mit einer Gesundheitseinrichtung</a> — nur Dokumentation: neuer Abschnitt „Mutter und Neugeborenes“ zur Mutter-Kind-Beziehung (<code class="language-plaintext highlighter-rouge">RelatedPerson</code>, <code class="language-plaintext highlighter-rouge">MTH</code>), zum optionalen <code class="language-plaintext highlighter-rouge">Encounter.partOf</code> vom Kontakt des Neugeborenen auf den Entbindungskontakt der Mutter mit Traversierungsregel, zu bedingten Abrechnungsfällen des Neugeborenen, zu Mehrlingsschwangerschaft und Mehrlingsgeburt (<code class="language-plaintext highlighter-rouge">multipleBirth[x]</code>, Zwillingsbeispiel) sowie zum HL7-v2-Mapping. Siehe: <a href="https://hl7germany.atlassian.net/browse/HDB-1035">HDB-1035</a>, <a href="https://hl7germany.atlassian.net/browse/HDB-1036">HDB-1036</a></li>
@@ -807,8 +807,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/en">Medical Informatics Initiative (MII)</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Tue, Dec 15, 2026 12:25+0000">2026-12-15</span>
+          Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt <span title="Tue, Dec 15, 2026 13:00+0000">2026-12-15</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

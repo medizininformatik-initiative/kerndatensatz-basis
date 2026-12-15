@@ -435,7 +435,7 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
 
 
           IG &copy; 2019+ Medical Informatics Initiative (MII).  
-          Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot based on FHIR 4.0.1.
+          Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0 based on FHIR 4.0.1.
           Generated 2026-12-15
           
           
@@ -463,7 +463,7 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
 
 
           IG &copy; 2019+ Medical Informatics Initiative (MII).  
-          Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot basiert auf FHIR 4.0.1.
+          Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0 basiert auf FHIR 4.0.1.
           Erstellt 2026-12-15
           
           
@@ -522,7 +522,7 @@ HL7&reg;, FHIR&reg; and the FHIR flame design are registered trademarks of Healt
 )
       </li>
       <li>
-MII Implementation Guide Core Dataset Base - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7&reg; FHIR&reg; Standard) Build Tools. See the Directory of published versions (        <a href="version-history.html">src</a>
+MII Implementation Guide Core Dataset Base - Local Development build (v2027.0.0) built by the FHIR (HL7&reg; FHIR&reg; Standard) Build Tools. See the Directory of published versions (        <a href="version-history.html">src</a>
 )
       </li>
       <li>
@@ -1007,9 +1007,9 @@ Versehentliche(r) Schnitt, Punktion, Perforation oder Blutung: Bei sonstigen chi
 
           IG &copy; 2019+           <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/en">Medical Informatics Initiative (MII)</a>
 .  
-          Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot basiert auf           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
+          Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0 basiert auf           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
-          Erstellt           <span title="Tue, Dec 15, 2026 12:25+0000">2026-12-15</span>
+          Erstellt           <span title="Tue, Dec 15, 2026 13:00+0000">2026-12-15</span>
 
                     <br/>
 
@@ -66066,6 +66066,25 @@ Keine Ableitung von VitalSignDE: Vitalstatus erfasst, ob eine Person lebt, verst
           <a href="de/changes.html">web</a>
         </td>
         <td>
+          <a href="https://terminologien.bfarm.de">terminologien.bfarm.de</a>
+        </td>
+        <td>
+          <strong>Changed:</strong>
+ Abhängigkeiten aktualisiert, abgestimmt mit dem Modul Meta:           <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.meta</code>
+ 2027.0.0-ballot → 2027.0.0,           <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code>
+ 2.0.0 → 3.0.0-ballot,           <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code>
+ 7.1.0 → 7.5.0,           <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code>
+ 5.2.0 → 5.4.1. Neue Abhängigkeiten für das Specimen-Profil:           <code class="language-plaintext highlighter-rouge">hl7.fhir.eu.laboratory</code>
+ 2.0.0 und           <code class="language-plaintext highlighter-rouge">bfarm.terminologien.icdo3</code>
+ 2019.0.0, das nur auf dem           <a href="https://terminologien.bfarm.de">BfArM ZTS</a>
+ nach Annahme der Download-Bedingungen verfügbar ist. Module, die von Basis und Meta abhängen, verwenden damit eine einzige CRMI-Version.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
           <a href="https://hl7germany.atlassian.net/browse/HDB-1069">hl7germany.atlassian.net</a>
         </td>
         <td>
@@ -66182,7 +66201,7 @@ Keine Ableitung von VitalSignDE: Vitalstatus erfasst, ob eine Person lebt, verst
  — optionale Extension           <a href="https://hl7.org/fhir/extensions/StructureDefinition-patient-sexParameterForClinicalUse.html">
 <code class="language-plaintext highlighter-rouge">patient-sexParameterForClinicalUse</code>          </a>
  (          <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code>
- 5.2.0) mit Must Support auf           <code class="language-plaintext highlighter-rouge">value</code>
+) mit Must Support auf           <code class="language-plaintext highlighter-rouge">value</code>
  (Coding-System und Code) und           <code class="language-plaintext highlighter-rouge">period</code>
 . Nicht im pseudonymisierten Patient-Profil und nicht im logischen Modell. Siehe:           <a href="https://hl7germany.atlassian.net/browse/HDB-1067">HDB-1067</a>
         </td>
@@ -67328,7 +67347,7 @@ sowie seine
 .
 Welche Leitfäden er lädt, steht beim Start des Containers fest und wird über
           <code>IG_PARAMS</code>
- gesetzt - dort           <code>-ig de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot</code>
+ gesetzt - dort           <code>-ig de.medizininformatikinitiative.kerndatensatz.base#2027.0.0</code>
  ergänzen oder
 auf eine Paketdatei zeigen, wenn die Version nicht in der Registry liegt.
         </td>
@@ -67349,7 +67368,7 @@ sowie seine
 .
 Welche Leitfäden er lädt, steht beim Start des Containers fest und wird über
           <code>IG_PARAMS</code>
- gesetzt - dort           <code>-ig de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot</code>
+ gesetzt - dort           <code>-ig de.medizininformatikinitiative.kerndatensatz.base#2027.0.0</code>
  ergänzen oder
 auf eine Paketdatei zeigen, wenn die Version nicht in der Registry liegt.
         </td>
@@ -67414,9 +67433,9 @@ Wrappers. Er erscheint zudem bislang als Vorabversion
 
           IG &copy; 2019+           <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/en">Medical Informatics Initiative (MII)</a>
 .  
-          Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
+          Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
-          Generated           <span title="Tue, Dec 15, 2026 12:25+0000">2026-12-15</span>
+          Generated           <span title="Tue, Dec 15, 2026 13:00+0000">2026-12-15</span>
 
                     <br/>
 
@@ -68595,6 +68614,25 @@ No derivation from VitalSignDE: Vitalstatus records whether a patient is alive, 
           <a href="en/changes.html">web</a>
         </td>
         <td>
+          <a href="https://terminologien.bfarm.de">terminologien.bfarm.de</a>
+        </td>
+        <td>
+          <strong>Changed:</strong>
+ Dependency updates, aligned with the Meta module:           <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.meta</code>
+ 2027.0.0-ballot → 2027.0.0,           <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code>
+ 2.0.0 → 3.0.0-ballot,           <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code>
+ 7.1.0 → 7.5.0,           <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code>
+ 5.2.0 → 5.4.1. New dependencies for the Specimen profile:           <code class="language-plaintext highlighter-rouge">hl7.fhir.eu.laboratory</code>
+ 2.0.0 and           <code class="language-plaintext highlighter-rouge">bfarm.terminologien.icdo3</code>
+ 2019.0.0, which is only available on the           <a href="https://terminologien.bfarm.de">BfArM ZTS</a>
+ after accepting its download conditions. Modules that depend on Basis and Meta then carry a single CRMI version.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
           <a href="https://hl7germany.atlassian.net/browse/HDB-1069">hl7germany.atlassian.net</a>
         </td>
         <td>
@@ -68711,7 +68749,7 @@ No derivation from VitalSignDE: Vitalstatus records whether a patient is alive, 
  — optional extension           <a href="https://hl7.org/fhir/extensions/StructureDefinition-patient-sexParameterForClinicalUse.html">
 <code class="language-plaintext highlighter-rouge">patient-sexParameterForClinicalUse</code>          </a>
  (          <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code>
- 5.2.0) with Must Support on           <code class="language-plaintext highlighter-rouge">value</code>
+) with Must Support on           <code class="language-plaintext highlighter-rouge">value</code>
  (coding system and code) and           <code class="language-plaintext highlighter-rouge">period</code>
 . Not added to the pseudonymised Patient profile or the logical model. See:           <a href="https://hl7germany.atlassian.net/browse/HDB-1067">HDB-1067</a>
         </td>
@@ -69813,7 +69851,7 @@ and its
 .
 Which guides it loads is fixed when the container starts, through
           <code>IG_PARAMS</code>
- - add           <code>-ig de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot</code>
+ - add           <code>-ig de.medizininformatikinitiative.kerndatensatz.base#2027.0.0</code>
 , or point it at a
 package file for a version that is not on the registry.
         </td>
@@ -69834,7 +69872,7 @@ and its
 .
 Which guides it loads is fixed when the container starts, through
           <code>IG_PARAMS</code>
- - add           <code>-ig de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot</code>
+ - add           <code>-ig de.medizininformatikinitiative.kerndatensatz.base#2027.0.0</code>
 , or point it at a
 package file for a version that is not on the registry.
         </td>

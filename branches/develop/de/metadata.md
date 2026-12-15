@@ -1,4 +1,4 @@
-# Metadatenübersicht - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# Metadatenübersicht - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * **Metadatenübersicht**

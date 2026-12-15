@@ -1,4 +1,4 @@
-# MII CS Person Vitalstatus - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# MII CS Person Vitalstatus - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus | *Version*:2027.0.0-ballot |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus | *Version*:2027.0.0 |
 | Active as of 2026-09-01 | *Computable Name*:MII_CS_Person_Vitalstatus |
 
 This Code system is referenced in the definition of the following value sets:
@@ -39,7 +39,7 @@ This Code system is referenced in the definition of the following value sets:
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -162,7 +162,7 @@ This Code system is referenced in the definition of the following value sets:
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CS_Person_Vitalstatus",
   "title" : "MII CS Person Vitalstatus",
   "status" : "active",

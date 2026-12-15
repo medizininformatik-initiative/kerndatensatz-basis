@@ -1,4 +1,4 @@
-# Must Support - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# Must Support - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Konformität**](conformance.md)

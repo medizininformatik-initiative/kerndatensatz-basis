@@ -1,4 +1,4 @@
-# MII PR Person Patient (Pseudonymisiert) - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# MII PR Person Patient (Pseudonymisiert) - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert | *Version*:2027.0.0-ballot |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert | *Version*:2027.0.0 |
 | Active as of 2026-09-01 | *Computable Name*:MII_PR_Person_PatientPseudonymisiert |
 
 **Example Usage Scenarios:**
@@ -18,7 +18,7 @@
 * Enable health insurance-based analyses (e.g., NUM-CON-MON use case) using IK numbers without revealing individual insurance IDs
 * Maintain coarse demographic granularity for research cohort formation while preventing re-identification
 
-##### ⚠️ Important: Pseudonymization Validation Limitations
+### ⚠️ Important: Pseudonymization Validation Limitations
 
 This profile **does not contain rules to validate correct pseudonymization**. Successful validation against this profile does **not** guarantee that technically or legally compliant pseudonymization has been performed.
 
@@ -28,7 +28,7 @@ Pseudonymization requirements vary by project context and cannot be fully repres
 
 This section provides detailed implementation guidance for the MII Pseudonymized Patient Profile.
 
-##### FHIR Core Extension Note
+#### FHIR Core Extension Note
 
 The pseudonymized Patient profile also carries the FHIR core Patient extensions `patient-birthPlace`, `patient-citizenship`, and `patient-nationality` to represent the patient's place of birth, legal citizenship, and nationality where available under the pseudonymized representation.
 
@@ -128,7 +128,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-person-pat
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -245,7 +245,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-person-pat
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Person_PatientPseudonymisiert",
   "title" : "MII PR Person Patient (Pseudonymisiert)",
   "_title" : {

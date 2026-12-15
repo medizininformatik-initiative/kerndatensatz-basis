@@ -1,4 +1,4 @@
-# Versioning - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# Versioning - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Metadata Overview**](metadata.md)

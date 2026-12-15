@@ -1,4 +1,4 @@
-# Guidance for Implementers - MII Implementation Guide Core Dataset Base v2027.0.0-ballot
+# Guidance for Implementers - MII Implementation Guide Core Dataset Base v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Guidance**](guidance.md)
