@@ -16,7 +16,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.rc1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -152,7 +152,7 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient",
-  "version": "2027.0.0-ballot.rc1",
+  "version": "2027.0.0",
   "name": "MII_PR_Person_Patient",
   "title": "MII PR Person Patient",
   "_title": {
@@ -294,7 +294,132 @@
               "http://hl7.org/fhir/StructureDefinition/patient-birthPlace"
             ]
           }
-        ]
+        ],
+        "mustSupport": true,
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Geburtsort"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Birth Place"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "Patient.extension:birthPlace.url",
+        "path": "Patient.extension.url",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:birthPlace.value[x]",
+        "path": "Patient.extension.value[x]",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:birthPlace.value[x].country",
+        "path": "Patient.extension.value[x].country",
+        "mustSupport": true,
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Geburtsland"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Country of Birth"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "Patient.extension:birthPlace.value[x].country.extension",
+        "path": "Patient.extension.value[x].country.extension",
+        "slicing": {
+          "discriminator": [
+            {
+              "type": "value",
+              "path": "url"
+            }
+          ],
+          "ordered": false,
+          "rules": "open"
+        }
+      },
+      {
+        "id": "Patient.extension:birthPlace.value[x].country.extension:countryCode",
+        "path": "Patient.extension.value[x].country.extension",
+        "sliceName": "countryCode",
+        "min": 0,
+        "max": "1",
+        "type": [
+          {
+            "code": "Extension",
+            "profile": [
+              "http://hl7.org/fhir/StructureDefinition/iso21090-codedString"
+            ]
+          }
+        ],
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:birthPlace.value[x].country.extension:countryCode.value[x]",
+        "path": "Patient.extension.value[x].country.extension.value[x]",
+        "mustSupport": true,
+        "binding": {
+          "strength": "preferred",
+          "valueSet": "http://hl7.org/fhir/ValueSet/iso3166-1-2"
+        }
+      },
+      {
+        "id": "Patient.extension:birthPlace.value[x].country.extension:countryCode.value[x].system",
+        "path": "Patient.extension.value[x].country.extension.value[x].system",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:birthPlace.value[x].country.extension:countryCode.value[x].code",
+        "path": "Patient.extension.value[x].country.extension.value[x].code",
+        "mustSupport": true
       },
       {
         "id": "Patient.extension:patient-citizenship",
@@ -309,7 +434,90 @@
               "http://hl7.org/fhir/StructureDefinition/patient-citizenship"
             ]
           }
-        ]
+        ],
+        "mustSupport": true,
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Staatsbürgerschaft"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Citizenship"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "Patient.extension:patient-citizenship.extension:code",
+        "path": "Patient.extension.extension",
+        "sliceName": "code",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-citizenship.extension:code.url",
+        "path": "Patient.extension.extension.url",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-citizenship.extension:code.value[x]",
+        "path": "Patient.extension.extension.value[x]",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-citizenship.extension:code.value[x].coding",
+        "path": "Patient.extension.extension.value[x].coding",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-citizenship.extension:code.value[x].coding.system",
+        "path": "Patient.extension.extension.value[x].coding.system",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-citizenship.extension:code.value[x].coding.code",
+        "path": "Patient.extension.extension.value[x].coding.code",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-citizenship.extension:period",
+        "path": "Patient.extension.extension",
+        "sliceName": "period",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-citizenship.extension:period.url",
+        "path": "Patient.extension.extension.url",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-citizenship.extension:period.value[x]",
+        "path": "Patient.extension.extension.value[x]",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-citizenship.url",
+        "path": "Patient.extension.url",
+        "mustSupport": true
       },
       {
         "id": "Patient.extension:patient-nationality",
@@ -324,7 +532,321 @@
               "http://hl7.org/fhir/StructureDefinition/patient-nationality"
             ]
           }
-        ]
+        ],
+        "mustSupport": true,
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Nationalität"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Nationality"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "Patient.extension:patient-nationality.extension:code",
+        "path": "Patient.extension.extension",
+        "sliceName": "code",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-nationality.extension:code.url",
+        "path": "Patient.extension.extension.url",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-nationality.extension:code.value[x]",
+        "path": "Patient.extension.extension.value[x]",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-nationality.extension:code.value[x].coding",
+        "path": "Patient.extension.extension.value[x].coding",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-nationality.extension:code.value[x].coding.system",
+        "path": "Patient.extension.extension.value[x].coding.system",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-nationality.extension:code.value[x].coding.code",
+        "path": "Patient.extension.extension.value[x].coding.code",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-nationality.extension:period",
+        "path": "Patient.extension.extension",
+        "sliceName": "period",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-nationality.extension:period.url",
+        "path": "Patient.extension.extension.url",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-nationality.extension:period.value[x]",
+        "path": "Patient.extension.extension.value[x]",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:patient-nationality.url",
+        "path": "Patient.extension.url",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender",
+        "path": "Patient.extension",
+        "sliceName": "recordedSexOrGender",
+        "min": 0,
+        "max": "*",
+        "type": [
+          {
+            "code": "Extension",
+            "profile": [
+              "http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender"
+            ]
+          }
+        ],
+        "mustSupport": true,
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Dokumentiertes Geschlecht"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Recorded Sex or Gender"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.extension:value",
+        "path": "Patient.extension.extension",
+        "sliceName": "value",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.extension:value.url",
+        "path": "Patient.extension.extension.url",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.extension:value.value[x]",
+        "path": "Patient.extension.extension.value[x]",
+        "mustSupport": true,
+        "binding": {
+          "strength": "extensible",
+          "valueSet": "https://www.medizininformatik-initiative.de/fhir/modul-person/ValueSet/mii-vs-person-recordedsexorgender-snomed"
+        }
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.extension:value.value[x].coding",
+        "path": "Patient.extension.extension.value[x].coding",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.extension:value.value[x].coding.system",
+        "path": "Patient.extension.extension.value[x].coding.system",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.extension:value.value[x].coding.code",
+        "path": "Patient.extension.extension.value[x].coding.code",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.extension:type",
+        "path": "Patient.extension.extension",
+        "sliceName": "type",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.extension:type.url",
+        "path": "Patient.extension.extension.url",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.extension:type.value[x]",
+        "path": "Patient.extension.extension.value[x]",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.extension:type.value[x].coding",
+        "path": "Patient.extension.extension.value[x].coding",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.extension:type.value[x].coding.system",
+        "path": "Patient.extension.extension.value[x].coding.system",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.extension:type.value[x].coding.code",
+        "path": "Patient.extension.extension.value[x].coding.code",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.extension:acquisitionDate",
+        "path": "Patient.extension.extension",
+        "sliceName": "acquisitionDate",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.extension:acquisitionDate.url",
+        "path": "Patient.extension.extension.url",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.extension:acquisitionDate.value[x]",
+        "path": "Patient.extension.extension.value[x]",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:recordedSexOrGender.url",
+        "path": "Patient.extension.url",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:sexParameterForClinicalUse",
+        "path": "Patient.extension",
+        "sliceName": "sexParameterForClinicalUse",
+        "min": 0,
+        "max": "*",
+        "type": [
+          {
+            "code": "Extension",
+            "profile": [
+              "http://hl7.org/fhir/StructureDefinition/patient-sexParameterForClinicalUse"
+            ]
+          }
+        ],
+        "mustSupport": true,
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Geschlechtsparameter für die klinische Verwendung"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Sex Parameter for Clinical Use"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "Patient.extension:sexParameterForClinicalUse.extension:value",
+        "path": "Patient.extension.extension",
+        "sliceName": "value",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:sexParameterForClinicalUse.extension:value.url",
+        "path": "Patient.extension.extension.url",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:sexParameterForClinicalUse.extension:value.value[x]",
+        "path": "Patient.extension.extension.value[x]",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:sexParameterForClinicalUse.extension:value.value[x].coding",
+        "path": "Patient.extension.extension.value[x].coding",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:sexParameterForClinicalUse.extension:value.value[x].coding.system",
+        "path": "Patient.extension.extension.value[x].coding.system",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:sexParameterForClinicalUse.extension:value.value[x].coding.code",
+        "path": "Patient.extension.extension.value[x].coding.code",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:sexParameterForClinicalUse.extension:period",
+        "path": "Patient.extension.extension",
+        "sliceName": "period",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:sexParameterForClinicalUse.extension:period.url",
+        "path": "Patient.extension.extension.url",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:sexParameterForClinicalUse.extension:period.value[x]",
+        "path": "Patient.extension.extension.value[x]",
+        "mustSupport": true
+      },
+      {
+        "id": "Patient.extension:sexParameterForClinicalUse.url",
+        "path": "Patient.extension.url",
+        "mustSupport": true
       },
       {
         "id": "Patient.identifier",
@@ -1609,8 +2131,8 @@
           {
             "key": "pat-cnt-2or3-char",
             "severity": "warning",
-            "human": "The content of the country element (if present) SHALL be selected EITHER from ValueSet ISO Country Alpha-2 http://hl7.org/fhir/ValueSet/iso3166-1-2 OR MAY be selected from ISO Country Alpha-3 Value Set http://hl7.org/fhir/ValueSet/iso3166-1-3, IF the country is not specified in value Set ISO Country Alpha-2 http://hl7.org/fhir/ValueSet/iso3166-1-2.",
-            "expression": "country.empty() or (country.memberOf('http://hl7.org/fhir/ValueSet/iso3166-1-2') or country.memberOf('http://hl7.org/fhir/ValueSet/iso3166-1-3'))",
+            "human": "If the country element is present, the country SHOULD also be coded in the extension countryCode (http://hl7.org/fhir/StructureDefinition/iso21090-codedString) with a code from ValueSet ISO Country Alpha-2 http://hl7.org/fhir/ValueSet/iso3166-1-2. Address.country itself may carry other values (e.g. DEÜV country codes).",
+            "expression": "country.empty() or country.extension('http://hl7.org/fhir/StructureDefinition/iso21090-codedString').where(value.memberOf('http://hl7.org/fhir/ValueSet/iso3166-1-2')).exists()",
             "source": "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient"
           }
         ],
@@ -1810,8 +2332,8 @@
           {
             "key": "pat-cnt-2or3-char",
             "severity": "warning",
-            "human": "The content of the country element (if present) SHALL be selected EITHER from ValueSet ISO Country Alpha-2 http://hl7.org/fhir/ValueSet/iso3166-1-2 OR MAY be selected from ISO Country Alpha-3 Value Set http://hl7.org/fhir/ValueSet/iso3166-1-3, IF the country is not specified in value Set ISO Country Alpha-2 http://hl7.org/fhir/ValueSet/iso3166-1-2.",
-            "expression": "country.empty() or (country.memberOf('http://hl7.org/fhir/ValueSet/iso3166-1-2') or country.memberOf('http://hl7.org/fhir/ValueSet/iso3166-1-3'))",
+            "human": "If the country element is present, the country SHOULD also be coded in the extension countryCode (http://hl7.org/fhir/StructureDefinition/iso21090-codedString) with a code from ValueSet ISO Country Alpha-2 http://hl7.org/fhir/ValueSet/iso3166-1-2. Address.country itself may carry other values (e.g. DEÜV country codes).",
+            "expression": "country.empty() or country.extension('http://hl7.org/fhir/StructureDefinition/iso21090-codedString').where(value.memberOf('http://hl7.org/fhir/ValueSet/iso3166-1-2')).exists()",
             "source": "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient"
           }
         ],

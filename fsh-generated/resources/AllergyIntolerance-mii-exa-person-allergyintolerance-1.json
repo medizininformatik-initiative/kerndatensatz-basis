@@ -1,0 +1,62 @@
+{
+  "resourceType": "AllergyIntolerance",
+  "id": "mii-exa-person-allergyintolerance-1",
+  "meta": {
+    "profile": [
+      "https://www.medizininformatik-initiative.de/fhir/modul-person/StructureDefinition/AllergieUnvertraeglichkeit"
+    ]
+  },
+  "category": [
+    "medication"
+  ],
+  "code": {
+    "coding": [
+      {
+        "code": "764146007",
+        "system": "http://snomed.info/sct",
+        "display": "Penicillin"
+      }
+    ]
+  },
+  "reaction": [
+    {
+      "manifestation": [
+        {
+          "coding": [
+            {
+              "code": "247471006",
+              "system": "http://snomed.info/sct",
+              "display": "Maculopapular eruption"
+            }
+          ]
+        }
+      ],
+      "severity": "severe"
+    }
+  ],
+  "clinicalStatus": {
+    "coding": [
+      {
+        "code": "active",
+        "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical"
+      }
+    ]
+  },
+  "verificationStatus": {
+    "coding": [
+      {
+        "code": "confirmed",
+        "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification"
+      }
+    ]
+  },
+  "type": "allergy",
+  "criticality": "high",
+  "patient": {
+    "reference": "Patient/mii-exa-person-patient-1"
+  },
+  "encounter": {
+    "reference": "Encounter/mii-exa-fall-kontakt-gesundheitseinrichtung-9"
+  },
+  "recordedDate": "2020-01-08"
+}

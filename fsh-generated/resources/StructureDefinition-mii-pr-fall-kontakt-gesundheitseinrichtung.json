@@ -16,7 +16,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.rc1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -152,7 +152,7 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung",
-  "version": "2027.0.0-ballot.rc1",
+  "version": "2027.0.0",
   "name": "MII_PR_Fall_KontaktGesundheitseinrichtung",
   "title": "MII PR Fall Kontakt mit einer Gesundheitseinrichtung",
   "_title": {
@@ -260,6 +260,13 @@
             "severity": "warning",
             "human": "Kontakte mit unbekannten Status SOLLTEN einen Start-Zeitpunkt angeben",
             "expression": "status = 'unknown' implies period.start.exists()",
+            "source": "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung"
+          },
+          {
+            "key": "mii-enc-8",
+            "severity": "warning",
+            "human": "Abgeschlossene, ambulante Kontakte SOLLTEN einen Start-Zeitpunkt angeben",
+            "expression": "status = 'finished' and class.code = 'AMB' implies period.start.exists()",
             "source": "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung"
           }
         ]
@@ -765,7 +772,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "Aufnahmenummer/Fallnummer, die Patient:in bei einer Aufnahme bekommt."
+                  "valueString": "Aufnahmenummer, die Patient:in bei einer Aufnahme bekommt; nicht die Fallnummer des Abrechnungsfalls."
                 }
               ]
             },
@@ -778,7 +785,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "Admission number, the patient receives during an admission."
+                  "valueString": "Admission number, the patient receives during an admission; not the case number of the billing case."
                 }
               ]
             }
@@ -1966,8 +1973,7 @@
         "id": "Encounter.hospitalization.admitSource",
         "path": "Encounter.hospitalization.admitSource",
         "short": "Aufnahmeanlass",
-        "definition": "VERPFLICHTEND, Aufnahmeanlass. Preferred Binding auf http://fhir.de/ValueSet/dgkev/Aufnahmeanlass",
-        "min": 1,
+        "definition": "OPTIONAL, Aufnahmeanlass. Preferred Binding auf http://fhir.de/ValueSet/dgkev/Aufnahmeanlass",
         "mustSupport": true,
         "binding": {
           "strength": "preferred",
@@ -2098,7 +2104,7 @@
             }
           ]
         },
-        "definition": "OPTIONAL, Details zum Kontaktort wie Zimmer, Bett, Station",
+        "definition": "OPTIONAL, Details zum Kontaktort wie Zimmer, Bettenstellplatz, Station",
         "_definition": {
           "extension": [
             {
@@ -2110,7 +2116,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "Details zum Kontaktort wie Zimmer, Bett, Station"
+                  "valueString": "Details zum Kontaktort wie Zimmer, Bettenstellplatz, Station"
                 }
               ]
             },
@@ -2123,7 +2129,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "Details about location such as room, bed, ward"
+                  "valueString": "Details about location such as room, bed space, ward"
                 }
               ]
             }
@@ -2188,24 +2194,84 @@
         "mustSupport": true
       },
       {
-        "id": "Encounter.location:Bett",
+        "id": "Encounter.location:Bettenstellplatz",
         "path": "Encounter.location",
-        "sliceName": "Bett",
-        "short": "Bett",
-        "definition": "Von Patient oder Patientin während des Kontaktes belegter Bettenstellplatz.",
+        "sliceName": "Bettenstellplatz",
+        "short": "Bettenstellplatz",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Bettenstellplatz"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Bed space"
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Von Patient oder Patientin während des Kontaktes belegter Bettenstellplatz, also der Ort, an dem das Bett steht, nicht das Bett als Gerät.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Von Patient oder Patientin während des Kontaktes belegter Bettenstellplatz, also der Ort, an dem das Bett steht, nicht das Bett als Gerät."
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Bed space occupied by the patient during the encounter, i.e. the location where the bed stands, not the bed as a device."
+                }
+              ]
+            }
+          ]
+        },
         "min": 0,
         "max": "1",
         "mustSupport": true
       },
       {
-        "id": "Encounter.location:Bett.status",
+        "id": "Encounter.location:Bettenstellplatz.status",
         "path": "Encounter.location.status",
         "min": 1,
         "patternCode": "active",
         "mustSupport": true
       },
       {
-        "id": "Encounter.location:Bett.physicalType",
+        "id": "Encounter.location:Bettenstellplatz.physicalType",
         "path": "Encounter.location.physicalType",
         "min": 1,
         "patternCodeableConcept": {
@@ -2219,17 +2285,17 @@
         "mustSupport": true
       },
       {
-        "id": "Encounter.location:Bett.physicalType.coding",
+        "id": "Encounter.location:Bettenstellplatz.physicalType.coding",
         "path": "Encounter.location.physicalType.coding",
         "mustSupport": true
       },
       {
-        "id": "Encounter.location:Bett.physicalType.coding.system",
+        "id": "Encounter.location:Bettenstellplatz.physicalType.coding.system",
         "path": "Encounter.location.physicalType.coding.system",
         "mustSupport": true
       },
       {
-        "id": "Encounter.location:Bett.physicalType.coding.code",
+        "id": "Encounter.location:Bettenstellplatz.physicalType.coding.code",
         "path": "Encounter.location.physicalType.coding.code",
         "mustSupport": true
       },

@@ -79,7 +79,7 @@
       ]
     }
   ],
-  "version": "2027.0.0-ballot.rc1",
+  "version": "2027.0.0",
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
@@ -88,6 +88,10 @@
         "system": "http://hl7.org/fhir/version-algorithm",
         "display": "SemVer"
       }
+    },
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
+      "valueCode": "shareable"
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability",
@@ -208,7 +212,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.rc1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -218,6 +222,7 @@
       }
     ],
     "profile": [
+      "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablecodesystem",
       "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablecodesystem"
     ]
   },

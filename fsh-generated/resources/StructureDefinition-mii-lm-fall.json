@@ -16,7 +16,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.rc1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -152,7 +152,7 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/LogicalModel/Fall",
-  "version": "2027.0.0-ballot.rc1",
+  "version": "2027.0.0",
   "name": "MII_LM_Fall",
   "title": "MII LM Fall",
   "status": "active",
@@ -248,8 +248,8 @@
       {
         "id": "Fall.Einrichtungskontakt.PatientenIdentifikator",
         "path": "Fall.Einrichtungskontakt.PatientenIdentifikator",
-        "short": "Bei der internen Nutzung dient die sogenannte Patientennummer als Identifikator. Diese wird bei der ersten Aufnahme in die Einrichtung parallel zur ersten Fallnummer (Aufnahmenummer) vergeben. Bei jeder Wiederaufnahme (oder korrigierend danach) erfolgt eine Zuordnung zu dieser konstanten Patientennummer und die Vergabe einer neuen wechselnden Fallnummer.",
-        "definition": "Bei der internen Nutzung dient die sogenannte Patientennummer als Identifikator. Diese wird bei der ersten Aufnahme in die Einrichtung parallel zur ersten Fallnummer (Aufnahmenummer) vergeben. Bei jeder Wiederaufnahme (oder korrigierend danach) erfolgt eine Zuordnung zu dieser konstanten Patientennummer und die Vergabe einer neuen wechselnden Fallnummer.",
+        "short": "Bei der internen Nutzung dient die sogenannte Patientennummer als Identifikator. Diese wird bei der ersten Aufnahme in die Einrichtung vergeben. Bei jeder Wiederaufnahme (oder korrigierend danach) erfolgt eine Zuordnung zu dieser konstanten Patientennummer, während jede Aufnahme eine eigene Aufnahmenummer erhält.",
+        "definition": "Bei der internen Nutzung dient die sogenannte Patientennummer als Identifikator. Diese wird bei der ersten Aufnahme in die Einrichtung vergeben. Bei jeder Wiederaufnahme (oder korrigierend danach) erfolgt eine Zuordnung zu dieser konstanten Patientennummer, während jede Aufnahme eine eigene Aufnahmenummer erhält.",
         "min": 0,
         "max": "*",
         "type": [
@@ -267,8 +267,8 @@
       {
         "id": "Fall.Einrichtungskontakt.Aufnahmenummer",
         "path": "Fall.Einrichtungskontakt.Aufnahmenummer",
-        "short": "Jeder Patient erhält bei der Planung einer Aufnahme oder bei der Aufnahme selbst eine Aufnahmenummer (auch Fallnummer oder Krankenhausinternes Kennzeichen genannt). Im Prinzip gilt diese Aufnahmenummer von der Aufnahme bis zur Entlassung - und auch bei den zugehörigen vorstationären und nachstationären Kontakten. Sie dient bei allen digital unterstüzten Vorgängen der Zuordnung zu dem Aufenthalt des Patienten in der Einrichtung.",
-        "definition": "Jeder Patient erhält bei der Planung einer Aufnahme oder bei der Aufnahme selbst eine Aufnahmenummer (auch Fallnummer oder Krankenhausinternes Kennzeichen genannt). Im Prinzip gilt diese Aufnahmenummer von der Aufnahme bis zur Entlassung - und auch bei den zugehörigen vorstationären und nachstationären Kontakten. Sie dient bei allen digital unterstüzten Vorgängen der Zuordnung zu dem Aufenthalt des Patienten in der Einrichtung.",
+        "short": "Jeder Patient erhält bei der Planung einer Aufnahme oder bei der Aufnahme selbst eine Aufnahmenummer, die den Kontakt eindeutig identifiziert. Die Aufnahmenummer ist nicht die Fallnummer: Die Fallnummer identifiziert den Abrechnungsfall (FHIR Account), dem mehrere Kontakte zugeordnet sein können (z. B. vorstationärer, stationärer und nachstationärer Kontakt), und wird als logische Referenz in Encounter.account.identifier angegeben.",
+        "definition": "Jeder Patient erhält bei der Planung einer Aufnahme oder bei der Aufnahme selbst eine Aufnahmenummer, die den Kontakt eindeutig identifiziert. Die Aufnahmenummer ist nicht die Fallnummer: Die Fallnummer identifiziert den Abrechnungsfall (FHIR Account), dem mehrere Kontakte zugeordnet sein können (z. B. vorstationärer, stationärer und nachstationärer Kontakt), und wird als logische Referenz in Encounter.account.identifier angegeben.",
         "min": 0,
         "max": "*",
         "type": [
@@ -432,8 +432,8 @@
       {
         "id": "Fall.Abteilungskontakt.PatientenIdentifikator",
         "path": "Fall.Abteilungskontakt.PatientenIdentifikator",
-        "short": "Bei der internen Nutzung dient die sogenannte Patientennummer als Identifikator. Diese wird bei der ersten Aufnahme in die Einrichtung parallel zur ersten Fallnummer (Aufnahmenummer) vergeben. Bei jeder Wiederaufnahme (oder korrigierend danach) erfolgt eine Zuordnung zu dieser konstanten Patientennummer und die Vergabe einer neuen wechselnden Fallnummer.",
-        "definition": "Bei der internen Nutzung dient die sogenannte Patientennummer als Identifikator. Diese wird bei der ersten Aufnahme in die Einrichtung parallel zur ersten Fallnummer (Aufnahmenummer) vergeben. Bei jeder Wiederaufnahme (oder korrigierend danach) erfolgt eine Zuordnung zu dieser konstanten Patientennummer und die Vergabe einer neuen wechselnden Fallnummer.",
+        "short": "Bei der internen Nutzung dient die sogenannte Patientennummer als Identifikator. Diese wird bei der ersten Aufnahme in die Einrichtung vergeben. Bei jeder Wiederaufnahme (oder korrigierend danach) erfolgt eine Zuordnung zu dieser konstanten Patientennummer, während jede Aufnahme eine eigene Aufnahmenummer erhält.",
+        "definition": "Bei der internen Nutzung dient die sogenannte Patientennummer als Identifikator. Diese wird bei der ersten Aufnahme in die Einrichtung vergeben. Bei jeder Wiederaufnahme (oder korrigierend danach) erfolgt eine Zuordnung zu dieser konstanten Patientennummer, während jede Aufnahme eine eigene Aufnahmenummer erhält.",
         "min": 0,
         "max": "*",
         "type": [
@@ -451,8 +451,8 @@
       {
         "id": "Fall.Abteilungskontakt.Aufnahmenummer",
         "path": "Fall.Abteilungskontakt.Aufnahmenummer",
-        "short": "Jeder Patient erhält bei der Planung einer Aufnahme oder bei der Aufnahme selbst eine Aufnahmenummer (auch Fallnummer oder Krankenhausinternes Kennzeichen genannt). Im Prinzip gilt diese Aufnahmenummer von der Aufnahme bis zur Entlassung - und auch bei den zugehörigen vorstationären und nachstationären Kontakten. Sie dient bei allen digital unterstüzten Vorgängen der Zuordnung zu dem Aufenthalt des Patienten in der Einrichtung. Im MII KDS dient sie als Identifikator bzw. Referenz zum Einrichtungskontakt.",
-        "definition": "Jeder Patient erhält bei der Planung einer Aufnahme oder bei der Aufnahme selbst eine Aufnahmenummer (auch Fallnummer oder Krankenhausinternes Kennzeichen genannt). Im Prinzip gilt diese Aufnahmenummer von der Aufnahme bis zur Entlassung - und auch bei den zugehörigen vorstationären und nachstationären Kontakten. Sie dient bei allen digital unterstüzten Vorgängen der Zuordnung zu dem Aufenthalt des Patienten in der Einrichtung. Im MII KDS dient sie als Identifikator bzw. Referenz zum Einrichtungskontakt.",
+        "short": "Jeder Patient erhält bei der Planung einer Aufnahme oder bei der Aufnahme selbst eine Aufnahmenummer, die den Kontakt eindeutig identifiziert. Die Aufnahmenummer ist nicht die Fallnummer: Die Fallnummer identifiziert den Abrechnungsfall (FHIR Account), dem mehrere Kontakte zugeordnet sein können (z. B. vorstationärer, stationärer und nachstationärer Kontakt), und wird als logische Referenz in Encounter.account.identifier angegeben. Die Zuordnung zum übergeordneten Kontakt erfolgt über Encounter.partOf, nicht über die Aufnahmenummer.",
+        "definition": "Jeder Patient erhält bei der Planung einer Aufnahme oder bei der Aufnahme selbst eine Aufnahmenummer, die den Kontakt eindeutig identifiziert. Die Aufnahmenummer ist nicht die Fallnummer: Die Fallnummer identifiziert den Abrechnungsfall (FHIR Account), dem mehrere Kontakte zugeordnet sein können (z. B. vorstationärer, stationärer und nachstationärer Kontakt), und wird als logische Referenz in Encounter.account.identifier angegeben. Die Zuordnung zum übergeordneten Kontakt erfolgt über Encounter.partOf, nicht über die Aufnahmenummer.",
         "min": 0,
         "max": "*",
         "type": [
@@ -572,8 +572,8 @@
       {
         "id": "Fall.Versorgungsstellenkontakt.PatientenIdentifikator",
         "path": "Fall.Versorgungsstellenkontakt.PatientenIdentifikator",
-        "short": "Bei der internen Nutzung dient die sogenannte Patientennummer als Identifikator. Diese wird bei der ersten Aufnahme in die Einrichtung parallel zur ersten Fallnummer (Aufnahmenummer) vergeben. Bei jeder Wiederaufnahme (oder korrigierend danach) erfolgt eine Zuordnung zu dieser konstanten Patientennummer und die Vergabe einer neuen wechselnden Fallnummer.",
-        "definition": "Bei der internen Nutzung dient die sogenannte Patientennummer als Identifikator. Diese wird bei der ersten Aufnahme in die Einrichtung parallel zur ersten Fallnummer (Aufnahmenummer) vergeben. Bei jeder Wiederaufnahme (oder korrigierend danach) erfolgt eine Zuordnung zu dieser konstanten Patientennummer und die Vergabe einer neuen wechselnden Fallnummer.",
+        "short": "Bei der internen Nutzung dient die sogenannte Patientennummer als Identifikator. Diese wird bei der ersten Aufnahme in die Einrichtung vergeben. Bei jeder Wiederaufnahme (oder korrigierend danach) erfolgt eine Zuordnung zu dieser konstanten Patientennummer, während jede Aufnahme eine eigene Aufnahmenummer erhält.",
+        "definition": "Bei der internen Nutzung dient die sogenannte Patientennummer als Identifikator. Diese wird bei der ersten Aufnahme in die Einrichtung vergeben. Bei jeder Wiederaufnahme (oder korrigierend danach) erfolgt eine Zuordnung zu dieser konstanten Patientennummer, während jede Aufnahme eine eigene Aufnahmenummer erhält.",
         "min": 0,
         "max": "*",
         "type": [
@@ -591,8 +591,8 @@
       {
         "id": "Fall.Versorgungsstellenkontakt.Aufnahmenummer",
         "path": "Fall.Versorgungsstellenkontakt.Aufnahmenummer",
-        "short": "Jeder Patient erhält bei der Planung einer Aufnahme oder bei der Aufnahme selbst eine Aufnahmenummer (auch Fallnummer oder Krankenhausinternes Kennzeichen genannt). Im Prinzip gilt diese Aufnahmenummer von der Aufnahme bis zur Entlassung - und auch bei den zugehörigen vorstationären und nachstationären Kontakten. Sie dient bei allen digital unterstüzten Vorgängen der Zuordnung zu dem Aufenthalt des Patienten in der Einrichtung. Im MII KDS dient sie als Identifikator bzw. Referenz zum Einrichtungskontakt.",
-        "definition": "Jeder Patient erhält bei der Planung einer Aufnahme oder bei der Aufnahme selbst eine Aufnahmenummer (auch Fallnummer oder Krankenhausinternes Kennzeichen genannt). Im Prinzip gilt diese Aufnahmenummer von der Aufnahme bis zur Entlassung - und auch bei den zugehörigen vorstationären und nachstationären Kontakten. Sie dient bei allen digital unterstüzten Vorgängen der Zuordnung zu dem Aufenthalt des Patienten in der Einrichtung. Im MII KDS dient sie als Identifikator bzw. Referenz zum Einrichtungskontakt.",
+        "short": "Jeder Patient erhält bei der Planung einer Aufnahme oder bei der Aufnahme selbst eine Aufnahmenummer, die den Kontakt eindeutig identifiziert. Die Aufnahmenummer ist nicht die Fallnummer: Die Fallnummer identifiziert den Abrechnungsfall (FHIR Account), dem mehrere Kontakte zugeordnet sein können (z. B. vorstationärer, stationärer und nachstationärer Kontakt), und wird als logische Referenz in Encounter.account.identifier angegeben. Die Zuordnung zum übergeordneten Kontakt erfolgt über Encounter.partOf, nicht über die Aufnahmenummer.",
+        "definition": "Jeder Patient erhält bei der Planung einer Aufnahme oder bei der Aufnahme selbst eine Aufnahmenummer, die den Kontakt eindeutig identifiziert. Die Aufnahmenummer ist nicht die Fallnummer: Die Fallnummer identifiziert den Abrechnungsfall (FHIR Account), dem mehrere Kontakte zugeordnet sein können (z. B. vorstationärer, stationärer und nachstationärer Kontakt), und wird als logische Referenz in Encounter.account.identifier angegeben. Die Zuordnung zum übergeordneten Kontakt erfolgt über Encounter.partOf, nicht über die Aufnahmenummer.",
         "min": 0,
         "max": "*",
         "type": [

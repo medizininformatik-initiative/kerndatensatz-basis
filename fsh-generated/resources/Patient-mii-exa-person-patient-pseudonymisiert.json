@@ -18,7 +18,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.rc1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -29,7 +29,7 @@
       }
     ],
     "profile": [
-      "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert|2027.0.0-ballot.rc1"
+      "https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert|2027.0.0"
     ]
   },
   "identifier": [
@@ -77,7 +77,19 @@
     {
       "type": "both",
       "postalCode": "10",
-      "country": "DE"
+      "country": "DE",
+      "_country": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/iso21090-codedString",
+            "valueCoding": {
+              "code": "DE",
+              "system": "urn:iso:std:iso:3166",
+              "display": "Germany"
+            }
+          }
+        ]
+      }
     }
   ],
   "gender": "female",

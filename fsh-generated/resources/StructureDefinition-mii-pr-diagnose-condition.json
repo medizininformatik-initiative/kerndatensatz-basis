@@ -16,7 +16,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.rc1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -152,7 +152,7 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose",
-  "version": "2027.0.0-ballot.rc1",
+  "version": "2027.0.0",
   "name": "MII_PR_Diagnose_Condition",
   "title": "MII PR Diagnose Condition",
   "_title": {
@@ -283,6 +283,68 @@
         "id": "Condition.extension:ReferenzPrimaerdiagnose",
         "path": "Condition.extension",
         "sliceName": "ReferenzPrimaerdiagnose",
+        "short": "Referenz auf Primärdiagnose",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Referenz auf Primärdiagnose"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Reference to primary diagnosis"
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Referenz einer Sekundärdiagnose, z. B. eines Stern- oder Ausrufezeichen-Codes im ICD-10-GM-Kreuz-Stern-System, auf die zugehörige Primärdiagnose mit Kreuz-Code.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Referenz einer Sekundärdiagnose, z. B. eines Stern- oder Ausrufezeichen-Codes im ICD-10-GM-Kreuz-Stern-System, auf die zugehörige Primärdiagnose mit Kreuz-Code."
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Reference from a secondary diagnosis, e.g. an asterisk or exclamation mark code in the ICD-10-GM dagger-asterisk system, to the associated primary diagnosis with the dagger code."
+                }
+              ]
+            }
+          ]
+        },
         "min": 0,
         "max": "1",
         "type": [
@@ -398,6 +460,83 @@
         "id": "Condition.extension:Feststellungsdatum.value[x]",
         "path": "Condition.extension.value[x]",
         "mustSupport": true
+      },
+      {
+        "id": "Condition.extension:Ursache",
+        "path": "Condition.extension",
+        "sliceName": "Ursache",
+        "short": "Ursache der Diagnose",
+        "_short": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Ursache der Diagnose"
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Cause of the condition"
+                }
+              ]
+            }
+          ]
+        },
+        "definition": "Bekannte Ursache der Diagnose, z. B. eine Condition, Procedure oder Medikation, die nicht über das ICD-10-GM-Kreuz-Stern-System ausgedrückt wird. Für Kreuz-Stern-Paare wird nur ReferenzPrimaerdiagnose verwendet.",
+        "_definition": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "de-DE"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Bekannte Ursache der Diagnose, z. B. eine Condition, Procedure oder Medikation, die nicht über das ICD-10-GM-Kreuz-Stern-System ausgedrückt wird. Für Kreuz-Stern-Paare wird nur ReferenzPrimaerdiagnose verwendet."
+                }
+              ]
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/translation",
+              "extension": [
+                {
+                  "url": "lang",
+                  "valueCode": "en-US"
+                },
+                {
+                  "url": "content",
+                  "valueString": "Known cause of the condition, e.g. a Condition, Procedure or medication, that is not expressed by the ICD-10-GM dagger-asterisk system. Dagger-asterisk pairs use ReferenzPrimaerdiagnose only."
+                }
+              ]
+            }
+          ]
+        },
+        "min": 0,
+        "max": "*",
+        "type": [
+          {
+            "code": "Extension",
+            "profile": [
+              "http://hl7.org/fhir/StructureDefinition/condition-dueTo"
+            ]
+          }
+        ]
       },
       {
         "id": "Condition.clinicalStatus",
@@ -1507,7 +1646,7 @@
             }
           ]
         },
-        "definition": "Geschätztes oder tatsächliches Datum oder Zeitraum, an dem die Erkrankung begonnen hat, nach Meinung des Klinikers.",
+        "definition": "Geschätztes oder tatsächliches Datum oder Alter, an dem die Erkrankung begonnen hat.",
         "_definition": {
           "extension": [
             {
@@ -1519,7 +1658,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "Geschätztes oder tatsächliches Datum oder Zeitraum, an dem die Erkrankung begonnen hat, nach Meinung des Klinikers."
+                  "valueString": "Geschätztes oder tatsächliches Datum oder Alter, an dem die Erkrankung begonnen hat."
                 }
               ]
             },
@@ -1532,7 +1671,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "Estimated or actual date or date-time the condition began, in the opinion of the clinician."
+                  "valueString": "Estimated or actual date, date-time, or age when the condition began."
                 }
               ]
             }
@@ -1547,6 +1686,9 @@
           },
           {
             "code": "Period"
+          },
+          {
+            "code": "Range"
           }
         ],
         "mustSupport": true,
@@ -1556,171 +1698,6 @@
             "map": "KlinischRelevanterZeitraum"
           }
         ]
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod",
-        "path": "Condition.onset[x]",
-        "sliceName": "onsetPeriod",
-        "short": "Beginn Zeitraum",
-        "definition": "Der Zeitraum, in dem die Erkrankung begonnen hat, nach Meinung des Klinikers.",
-        "min": 0,
-        "max": "1",
-        "type": [
-          {
-            "code": "Period"
-          }
-        ],
-        "mustSupport": true,
-        "mapping": [
-          {
-            "identity": "LogicalModel",
-            "map": "KlinischRelevanterZeitraum.Zeitraum"
-          }
-        ]
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.start",
-        "path": "Condition.onset[x].start",
-        "mustSupport": true,
-        "mapping": [
-          {
-            "identity": "LogicalModel",
-            "map": "KlinischRelevanterZeitraum.Zeitraum.von"
-          }
-        ]
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.start.extension",
-        "path": "Condition.onset[x].start.extension",
-        "slicing": {
-          "discriminator": [
-            {
-              "type": "value",
-              "path": "url"
-            }
-          ],
-          "ordered": false,
-          "rules": "open"
-        }
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.start.extension:lebensphase-von",
-        "path": "Condition.onset[x].start.extension",
-        "sliceName": "lebensphase-von",
-        "min": 0,
-        "max": "1",
-        "type": [
-          {
-            "code": "Extension",
-            "profile": [
-              "http://fhir.de/StructureDefinition/lebensphase"
-            ]
-          }
-        ],
-        "mustSupport": true
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.start.extension:lebensphase-von.url",
-        "path": "Condition.onset[x].start.extension.url",
-        "mustSupport": true
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.start.extension:lebensphase-von.value[x]",
-        "path": "Condition.onset[x].start.extension.value[x]",
-        "mustSupport": true,
-        "mapping": [
-          {
-            "identity": "LogicalModel",
-            "map": "KlinischRelevanterZeitraum.Lebensphase.von"
-          }
-        ]
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.start.extension:lebensphase-von.value[x].coding",
-        "path": "Condition.onset[x].start.extension.value[x].coding",
-        "mustSupport": true
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.start.extension:lebensphase-von.value[x].coding.system",
-        "path": "Condition.onset[x].start.extension.value[x].coding.system",
-        "mustSupport": true
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.start.extension:lebensphase-von.value[x].coding.code",
-        "path": "Condition.onset[x].start.extension.value[x].coding.code",
-        "mustSupport": true
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.end",
-        "path": "Condition.onset[x].end",
-        "mustSupport": true,
-        "mapping": [
-          {
-            "identity": "LogicalModel",
-            "map": "KlinischRelevanterZeitraum.Zeitraum.bis"
-          }
-        ]
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.end.extension",
-        "path": "Condition.onset[x].end.extension",
-        "slicing": {
-          "discriminator": [
-            {
-              "type": "value",
-              "path": "url"
-            }
-          ],
-          "ordered": false,
-          "rules": "open"
-        }
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.end.extension:lebensphase-bis",
-        "path": "Condition.onset[x].end.extension",
-        "sliceName": "lebensphase-bis",
-        "min": 0,
-        "max": "1",
-        "type": [
-          {
-            "code": "Extension",
-            "profile": [
-              "http://fhir.de/StructureDefinition/lebensphase"
-            ]
-          }
-        ],
-        "mustSupport": true
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.end.extension:lebensphase-bis.url",
-        "path": "Condition.onset[x].end.extension.url",
-        "mustSupport": true
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.end.extension:lebensphase-bis.value[x]",
-        "path": "Condition.onset[x].end.extension.value[x]",
-        "mustSupport": true,
-        "mapping": [
-          {
-            "identity": "LogicalModel",
-            "map": "KlinischRelevanterZeitraum.Lebensphase.bis"
-          }
-        ]
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.end.extension:lebensphase-bis.value[x].coding",
-        "path": "Condition.onset[x].end.extension.value[x].coding",
-        "mustSupport": true
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.end.extension:lebensphase-bis.value[x].coding.system",
-        "path": "Condition.onset[x].end.extension.value[x].coding.system",
-        "mustSupport": true
-      },
-      {
-        "id": "Condition.onset[x]:onsetPeriod.end.extension:lebensphase-bis.value[x].coding.code",
-        "path": "Condition.onset[x].end.extension.value[x].coding.code",
-        "mustSupport": true
       },
       {
         "id": "Condition.onset[x]:onsetDateTime",
@@ -1735,7 +1712,13 @@
             "code": "dateTime"
           }
         ],
-        "mustSupport": true
+        "mustSupport": true,
+        "mapping": [
+          {
+            "identity": "LogicalModel",
+            "map": "KlinischRelevanterZeitraum.Zeitraum.von"
+          }
+        ]
       },
       {
         "id": "Condition.onset[x]:onsetAge",
@@ -1752,7 +1735,21 @@
         "mustSupport": true
       },
       {
-        "id": "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn",
+        "id": "Condition.onset[x]:onsetRange",
+        "path": "Condition.onset[x]",
+        "sliceName": "onsetRange",
+        "short": "Erkrankungsbeginn als Altersbereich",
+        "min": 0,
+        "max": "1",
+        "type": [
+          {
+            "code": "Range"
+          }
+        ],
+        "mustSupport": true
+      },
+      {
+        "id": "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn",
         "path": "Condition.onset[x].extension",
         "sliceName": "Lebensphase-Beginn",
         "short": "Lebensphase des Erkrankungsbeginns",
@@ -1769,28 +1766,168 @@
         ]
       },
       {
-        "id": "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn.url",
+        "id": "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn.url",
         "path": "Condition.onset[x].extension.url",
         "mustSupport": true
       },
       {
-        "id": "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn.value[x]",
+        "id": "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x]",
         "path": "Condition.onset[x].extension.value[x]",
-        "mustSupport": true
+        "mustSupport": true,
+        "mapping": [
+          {
+            "identity": "LogicalModel",
+            "map": "KlinischRelevanterZeitraum.Lebensphase.von"
+          }
+        ]
       },
       {
-        "id": "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn.value[x].coding",
+        "id": "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x].coding",
         "path": "Condition.onset[x].extension.value[x].coding",
         "mustSupport": true
       },
       {
-        "id": "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn.value[x].coding.system",
+        "id": "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x].coding.system",
         "path": "Condition.onset[x].extension.value[x].coding.system",
         "mustSupport": true
       },
       {
-        "id": "Condition.onset[x]:onsetAge.extension:Lebensphase-Beginn.value[x].coding.code",
+        "id": "Condition.onset[x]:onsetRange.extension:Lebensphase-Beginn.value[x].coding.code",
         "path": "Condition.onset[x].extension.value[x].coding.code",
+        "mustSupport": true
+      },
+      {
+        "id": "Condition.abatement[x]",
+        "path": "Condition.abatement[x]",
+        "slicing": {
+          "discriminator": [
+            {
+              "type": "type",
+              "path": "$this"
+            }
+          ],
+          "ordered": false,
+          "rules": "open"
+        },
+        "short": "Ende",
+        "definition": "Geschätztes oder tatsächliches Datum oder Alter, an dem die Erkrankung beendet wurde.",
+        "type": [
+          {
+            "code": "dateTime"
+          },
+          {
+            "code": "Age"
+          },
+          {
+            "code": "Period"
+          },
+          {
+            "code": "Range"
+          }
+        ],
+        "mustSupport": true,
+        "mapping": [
+          {
+            "identity": "LogicalModel",
+            "map": "KlinischRelevanterZeitraum"
+          }
+        ]
+      },
+      {
+        "id": "Condition.abatement[x]:abatementDateTime",
+        "path": "Condition.abatement[x]",
+        "sliceName": "abatementDateTime",
+        "short": "Ende Datum",
+        "definition": "Das Datum, an dem die Erkrankung beendet wurde.",
+        "min": 0,
+        "max": "1",
+        "type": [
+          {
+            "code": "dateTime"
+          }
+        ],
+        "mustSupport": true,
+        "mapping": [
+          {
+            "identity": "LogicalModel",
+            "map": "KlinischRelevanterZeitraum.Zeitraum.bis"
+          }
+        ]
+      },
+      {
+        "id": "Condition.abatement[x]:abatementAge",
+        "path": "Condition.abatement[x]",
+        "sliceName": "abatementAge",
+        "short": "Erkrankungsende als Alter",
+        "min": 0,
+        "max": "1",
+        "type": [
+          {
+            "code": "Age"
+          }
+        ],
+        "mustSupport": true
+      },
+      {
+        "id": "Condition.abatement[x]:abatementRange",
+        "path": "Condition.abatement[x]",
+        "sliceName": "abatementRange",
+        "short": "Erkrankungsende als Altersbereich",
+        "min": 0,
+        "max": "1",
+        "type": [
+          {
+            "code": "Range"
+          }
+        ],
+        "mustSupport": true
+      },
+      {
+        "id": "Condition.abatement[x]:abatementRange.extension:Lebensphase-Ende",
+        "path": "Condition.abatement[x].extension",
+        "sliceName": "Lebensphase-Ende",
+        "short": "Lebensphase des Erkrankungsendes",
+        "comment": "Alternative Angabe, wenn genauere Eingrenzungen des Zeitraums nicht möglich sind, insbesondere im Kontext anamnestischer Diagnosen",
+        "min": 0,
+        "max": "1",
+        "type": [
+          {
+            "code": "Extension",
+            "profile": [
+              "http://fhir.de/StructureDefinition/lebensphase"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Condition.abatement[x]:abatementRange.extension:Lebensphase-Ende.url",
+        "path": "Condition.abatement[x].extension.url",
+        "mustSupport": true
+      },
+      {
+        "id": "Condition.abatement[x]:abatementRange.extension:Lebensphase-Ende.value[x]",
+        "path": "Condition.abatement[x].extension.value[x]",
+        "mustSupport": true,
+        "mapping": [
+          {
+            "identity": "LogicalModel",
+            "map": "KlinischRelevanterZeitraum.Lebensphase.bis"
+          }
+        ]
+      },
+      {
+        "id": "Condition.abatement[x]:abatementRange.extension:Lebensphase-Ende.value[x].coding",
+        "path": "Condition.abatement[x].extension.value[x].coding",
+        "mustSupport": true
+      },
+      {
+        "id": "Condition.abatement[x]:abatementRange.extension:Lebensphase-Ende.value[x].coding.system",
+        "path": "Condition.abatement[x].extension.value[x].coding.system",
+        "mustSupport": true
+      },
+      {
+        "id": "Condition.abatement[x]:abatementRange.extension:Lebensphase-Ende.value[x].coding.code",
+        "path": "Condition.abatement[x].extension.value[x].coding.code",
         "mustSupport": true
       },
       {

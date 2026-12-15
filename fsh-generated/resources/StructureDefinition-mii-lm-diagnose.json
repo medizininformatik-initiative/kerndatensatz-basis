@@ -16,7 +16,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.rc1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -152,7 +152,7 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/LogicalModel/Diagnose",
-  "version": "2027.0.0-ballot.rc1",
+  "version": "2027.0.0",
   "name": "MII_LM_Diagnose",
   "title": "MII LM Diagnose",
   "status": "active",
@@ -548,12 +548,6 @@
           {
             "code": "BackboneElement"
           }
-        ],
-        "mapping": [
-          {
-            "identity": "FHIR",
-            "map": "Condition.onset[x]"
-          }
         ]
       },
       {
@@ -566,12 +560,6 @@
         "type": [
           {
             "code": "BackboneElement"
-          }
-        ],
-        "mapping": [
-          {
-            "identity": "FHIR",
-            "map": "Condition.onsetPeriod"
           }
         ]
       },
@@ -590,7 +578,7 @@
         "mapping": [
           {
             "identity": "FHIR",
-            "map": "Condition.onsetPeriod.start"
+            "map": "Condition.onsetDateTime"
           }
         ]
       },
@@ -609,7 +597,7 @@
         "mapping": [
           {
             "identity": "FHIR",
-            "map": "Condition.onsetPeriod.end"
+            "map": "Condition.abatementDateTime"
           }
         ]
       },
@@ -641,7 +629,7 @@
         "mapping": [
           {
             "identity": "FHIR",
-            "map": "Condition.onsetPeriod.start.extension('http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
+            "map": "Condition.onsetRange.extension('http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
           }
         ]
       },
@@ -660,7 +648,7 @@
         "mapping": [
           {
             "identity": "FHIR",
-            "map": "Condition.onsetPeriod.end.extension('http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
+            "map": "Condition.abatementRange.extension('http://fhir.de/StructureDefinition/lebensphase').valueCodeableConcept"
           }
         ]
       },

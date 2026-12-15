@@ -16,7 +16,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot.rc1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -152,7 +152,7 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure",
-  "version": "2027.0.0-ballot.rc1",
+  "version": "2027.0.0",
   "name": "MII_PR_Prozedur_Procedure",
   "title": "MII PR Prozedur Procedure",
   "_title": {
@@ -1337,7 +1337,7 @@
             }
           ]
         },
-        "definition": "Körperstelle der Prozedur mittels SNOMED CT inklusive Lateralität.",
+        "definition": "Körperstelle der Prozedur, vorzugsweise mittels SNOMED CT. SNOMED-CT-Prozedurcodes enthalten Körperstelle und Lateralität in der Regel bereits präkoordiniert; bei OPS wird die Lateralität über die Extension Seitenlokalisation angegeben. bodySite SOLL diese Angaben nicht lediglich wiederholen, sondern zusätzliche anatomische Details liefern.",
         "_definition": {
           "extension": [
             {
@@ -1349,7 +1349,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "Körperstelle der Prozedur mittels SNOMED CT inklusive Lateralität."
+                  "valueString": "Körperstelle der Prozedur, vorzugsweise mittels SNOMED CT. SNOMED-CT-Prozedurcodes enthalten Körperstelle und Lateralität in der Regel bereits präkoordiniert; bei OPS wird die Lateralität über die Extension Seitenlokalisation angegeben. bodySite SOLL diese Angaben nicht lediglich wiederholen, sondern zusätzliche anatomische Details liefern."
                 }
               ]
             },
@@ -1362,7 +1362,7 @@
                 },
                 {
                   "url": "content",
-                  "valueString": "The body site of the procedure using SNOMED CT including laterality."
+                  "valueString": "Body site of the procedure, preferably using SNOMED CT. SNOMED CT procedure codes usually already include body site and laterality precoordinated; for OPS, laterality is given in the extension Seitenlokalisation. bodySite SHOULD NOT merely repeat this information but provide additional anatomical detail."
                 }
               ]
             }
