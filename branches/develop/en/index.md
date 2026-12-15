@@ -1,14 +1,6 @@
 # Home - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Home**
-
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-base/ImplementationGuide/mii-ig-base | *Version*:2027.0.0 |
-| Active as of 2026-12-15 | *Computable Name*:MII_IG_Base |
 
 ### Introduction
 

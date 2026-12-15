@@ -1,15 +1,6 @@
 # MII CPS Diagnose CapabilityStatement - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CPS Diagnose CapabilityStatement**
-
 ## CapabilityStatement: MII CPS Diagnose CapabilityStatement 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/CapabilityStatement/metadata | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_CPS_Diagnose_CapabilityStatement |
 
  [Rohdatei der OpenAPI-/Swagger-Definition](../mii-cps-diagnose-capabilitystatement.openapi.json) | [Download](../mii-cps-diagnose-capabilitystatement.openapi.json) 
 

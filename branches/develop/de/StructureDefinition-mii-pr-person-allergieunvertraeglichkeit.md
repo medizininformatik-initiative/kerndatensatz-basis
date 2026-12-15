@@ -1,15 +1,6 @@
 # MII PR Person Allergy Intolerance - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Person Allergy Intolerance**
-
 ## Ressourcenprofil: MII PR Person Allergy Intolerance 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-person/StructureDefinition/AllergieUnvertraeglichkeit | *Version*:2027.0.0 |
-| Active Stand: 2026-09-04 | *Maschinenlesbarer Name*:MII_PR_Person_AllergieUnvertraeglichkeit |
 
 Das MII-Profil Allergie / Unverträglichkeit ist eine neue Ergänzung des Moduls Person und strebt eine abgestimmte Abbildung patientenbezogener Allergien und Unverträglichkeiten an mit:
 

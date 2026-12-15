@@ -1,15 +1,6 @@
 # MII PR Biobank Specimen Bioprobe Core - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Biobank Specimen Bioprobe Core**
-
 ## Ressourcenprofil: MII PR Biobank Specimen Bioprobe Core 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore | *Version*:2027.0.0 |
-| Active Stand: 2026-12-14 | *Maschinenlesbarer Name*:MII_PR_Biobank_Specimen_Bioprobe_Core |
 
 **Usages:**
 

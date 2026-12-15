@@ -1,9 +1,5 @@
 # MII EXA Prozedur Procedure Appendectomy - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Prozedur Procedure Appendectomy**
-
 ## Example Procedure: MII EXA Prozedur Procedure Appendectomy
 
 -------

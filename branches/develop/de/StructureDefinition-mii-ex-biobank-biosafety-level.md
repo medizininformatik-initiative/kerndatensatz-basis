@@ -1,15 +1,6 @@
 # MII EX Biobank Biosafety-Level - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EX Biobank Biosafety-Level**
-
 ## Extension: MII EX Biobank Biosafety-Level 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-biosafety-level | *Version*:2027.0.0 |
-| Active Stand: 2026-12-14 | *Maschinenlesbarer Name*:MII_EX_Biobank_Biosafety_Level |
 
 **Context of Use**
 

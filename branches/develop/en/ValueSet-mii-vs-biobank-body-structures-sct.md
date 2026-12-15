@@ -1,16 +1,6 @@
 # MII VS Biobank BodyStructures SCT - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Biobank BodyStructures SCT**
-
 ## ValueSet: MII VS Biobank BodyStructures SCT 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-body-structures-sct | *Version*:2027.0.0 |
-| Active as of 2026-12-14 | *Computable Name*:MII_VS_Biobank_BodyStructures_SCT |
-| **Copyright/Legal**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
 
  **References** 
 

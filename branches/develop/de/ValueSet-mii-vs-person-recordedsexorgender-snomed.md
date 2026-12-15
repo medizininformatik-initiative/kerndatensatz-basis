@@ -1,16 +1,6 @@
 # MII VS Person Recorded Sex or Gender SNOMED - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Person Recorded Sex or Gender SNOMED**
-
 ## ValueSet: MII VS Person Recorded Sex or Gender SNOMED 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-person/ValueSet/mii-vs-person-recordedsexorgender-snomed | *Version*:2027.0.0 |
-| Active Stand: 2026-09-02 | *Maschinenlesbarer Name*:MII_VS_Person_recordedSexOrGender_SNOMED |
-| **Copyright/Rechtliches**: This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license. | |
 
  **References** 
 

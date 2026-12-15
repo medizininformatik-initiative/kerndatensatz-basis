@@ -1,15 +1,6 @@
 # MII LM Fall - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII LM Fall**
-
 ## Logical Model: MII LM Fall 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/LogicalModel/Fall | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_LM_Fall |
 
 **Usages:**
 

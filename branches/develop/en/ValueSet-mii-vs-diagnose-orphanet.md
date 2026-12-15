@@ -1,16 +1,6 @@
 # MII VS Diagnose Orphanet - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Diagnose Orphanet**
-
 ## ValueSet: MII VS Diagnose Orphanet (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_VS_Diagnose_Orphanet |
-| **Copyright/Legal**: INSERM US14 (Institut national de la santé et de la recherche médicale) | |
 
  **References** 
 

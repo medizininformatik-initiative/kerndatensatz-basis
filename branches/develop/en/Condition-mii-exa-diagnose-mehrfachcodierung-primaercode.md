@@ -1,9 +1,5 @@
 # MII EXA Diagnose Mehrfachcodierung Primaercode - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Diagnose Mehrfachcodierung Primaercode**
-
 ## Example Condition: MII EXA Diagnose Mehrfachcodierung Primaercode
 
 -------

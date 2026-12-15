@@ -1,15 +1,6 @@
 # MII CS Person Vitalstatus - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Person Vitalstatus**
-
 ## CodeSystem: MII CS Person Vitalstatus 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_CS_Person_Vitalstatus |
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 

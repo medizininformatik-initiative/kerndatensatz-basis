@@ -1,9 +1,5 @@
 # MII EXA Prozedur Procedure Physiotherapy - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Prozedur Procedure Physiotherapy**
-
 ## Beispiel Procedure: MII EXA Prozedur Procedure Physiotherapy
 
 -------

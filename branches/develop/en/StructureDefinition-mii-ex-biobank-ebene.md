@@ -1,15 +1,6 @@
 # MII EX Biobank Ebene - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EX Biobank Ebene**
-
 ## Extension: Extension - Level 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene | *Version*:2027.0.0 |
-| Active as of 2026-12-14 | *Computable Name*:MII_EX_Biobank_Ebene |
 
 **Context of Use**
 

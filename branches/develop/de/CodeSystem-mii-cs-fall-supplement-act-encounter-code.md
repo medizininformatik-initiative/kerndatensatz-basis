@@ -1,15 +1,6 @@
 # MII CS Fall Supplement ActEncounterCode - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Fall Supplement ActEncounterCode**
-
 ## CodeSystem: MII CS Fall Supplement ActEncounterCode 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-fall/CodeSystem/SupplementActEncounterCode | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_CS_Fall_SupplementActEncounterCode |
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 

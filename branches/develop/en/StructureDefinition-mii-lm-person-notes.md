@@ -1,8 +1,8 @@
 ### Table View
 
-{% include sql-18-fragment.xhtml %}
+{% include sql-42-fragment.xhtml %}
 
 ### Mapping LogicalModel Person -> FHIR
 
-{% include sql-19-fragment.xhtml %}
+{% include sql-43-fragment.xhtml %}
 *** Delete File: input/intro-notes/StructureDefinition-mii-lm-diagnose-notes.md

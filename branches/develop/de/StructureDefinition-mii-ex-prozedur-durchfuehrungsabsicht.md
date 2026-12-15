@@ -1,15 +1,6 @@
 # MII EX Prozedur Durchführungsabsicht - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EX Prozedur Durchführungsabsicht**
-
 ## Extension: MII EX Prozedur Durchführungsabsicht 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_EX_Prozedur_Durchfuehrungsabsicht |
 
 **Context of Use**
 

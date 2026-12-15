@@ -1,15 +1,6 @@
 # MII VS Biobank Probenebene - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Biobank Probenebene**
-
 ## ValueSet: MII VS Biobank Probenebene 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenebene | *Version*:2027.0.0 |
-| Active Stand: 2026-12-14 | *Maschinenlesbarer Name*:MII_VS_Biobank_Probenebene |
 
  **References** 
 

@@ -1,15 +1,6 @@
 # MII LM Person - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII LM Person**
-
 ## Logical Model: MII LM Person 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/LogicalModel/Person | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_LM_Person |
 
 **Usages:**
 

@@ -1,15 +1,6 @@
 # MII VS Person Vitalstatus - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Person Vitalstatus**
-
 ## ValueSet: MII VS Person Vitalstatus 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/ValueSet/Vitalstatus | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_VS_Person_Vitalstatus |
 
  **References** 
 

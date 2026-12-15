@@ -1,15 +1,6 @@
 # MII PR Person Patient (Pseudonymisiert) - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Person Patient (Pseudonymisiert)**
-
 ## Resource Profile: MII PR Person Patient (Pseudonymisiert) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_PR_Person_PatientPseudonymisiert |
 
 **Example Usage Scenarios:**
 

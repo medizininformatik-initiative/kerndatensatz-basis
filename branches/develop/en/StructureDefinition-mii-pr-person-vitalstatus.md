@@ -1,15 +1,6 @@
 # MII PR Person Vitalstatus - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Person Vitalstatus**
-
 ## Resource Profile: MII PR Person Vitalstatus 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_PR_Person_Vitalstatus |
 
 **Example Usage Scenarios:**
 

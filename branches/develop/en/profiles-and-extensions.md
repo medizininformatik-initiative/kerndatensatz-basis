@@ -1,8 +1,5 @@
 # Profiles and Extensions - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Profiles and Extensions**
-
 ## Profiles and Extensions
 
 ### Profiles

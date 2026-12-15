@@ -1,9 +1,5 @@
 # MII EXA Diagnose Multiple Codings - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Diagnose Multiple Codings**
-
 ## Example Condition: MII EXA Diagnose Multiple Codings
 
 -------

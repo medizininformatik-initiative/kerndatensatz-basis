@@ -1,8 +1,5 @@
 # Ballot Reconciliation 2027.0.0-ballot - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Ballot Reconciliation 2027.0.0-ballot**
-
 ## Ballot Reconciliation 2027.0.0-ballot
 
 This page documents the reconciliation of the ballot comments on version `2027.0.0-ballot` of the MII Kerndatensatz Basis. It lists the tickets from the HL7 Germany ballot ([Jira query](https://hl7germany.atlassian.net/issues/?jql=project%20%3D%20HDB%20AND%20created%20%3E%3D%20-200d%20AND%20%22Project%5BDropdown%5D%22%20in%20%28%22MII%20%E2%80%93%20Modul%20Basis%20%28Person%2C%20Fall%2C%20Diagnose%20%26%20Prozedur%29%22%29%20ORDER%20BY%20created%20DESC)), grouped by category, with the decision and its implementation. The individual changes are listed in the [changelog](changes.md) under version `2027.0.0`.

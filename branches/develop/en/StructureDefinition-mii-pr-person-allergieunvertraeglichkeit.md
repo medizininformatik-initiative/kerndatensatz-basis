@@ -1,15 +1,6 @@
 # MII PR Person Allergy Intolerance - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR Person Allergy Intolerance**
-
 ## Resource Profile: MII PR Person Allergy Intolerance 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-person/StructureDefinition/AllergieUnvertraeglichkeit | *Version*:2027.0.0 |
-| Active as of 2026-09-04 | *Computable Name*:MII_PR_Person_AllergieUnvertraeglichkeit |
 
 The MII `AllergyIntolerance` profile is a new addition to the Person module and aims to align the representation of patient-related allergies and intolerances with
 

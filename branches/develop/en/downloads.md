@@ -1,8 +1,5 @@
 # Downloads - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Downloads**
-
 ## Downloads
 
 ### Downloads

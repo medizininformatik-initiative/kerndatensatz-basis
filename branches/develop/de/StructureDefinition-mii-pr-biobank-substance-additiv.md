@@ -1,15 +1,6 @@
 # MII PR Biobank Substance Additiv - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Biobank Substance Additiv**
-
 ## Ressourcenprofil: MII PR Biobank Substance Additiv 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance | *Version*:2027.0.0 |
-| Active Stand: 2026-12-14 | *Maschinenlesbarer Name*:MII_PR_Biobank_Substance_Additiv |
 
 **Usages:**
 

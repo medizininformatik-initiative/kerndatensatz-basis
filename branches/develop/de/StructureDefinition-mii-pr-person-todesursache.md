@@ -1,15 +1,6 @@
 # MII PR Person Todesursache - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Person Todesursache**
-
 ## Ressourcenprofil: MII PR Person Todesursache 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Todesursache | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_PR_Person_Todesursache |
 
 **Beispielhafte Anwendungsszenarien:**
 

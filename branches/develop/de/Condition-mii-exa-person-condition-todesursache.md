@@ -1,9 +1,5 @@
 # MII EXA Person Condition (Todesursache) - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Person Condition (Todesursache)**
-
 ## Beispiel Condition: MII EXA Person Condition (Todesursache)
 
 -------

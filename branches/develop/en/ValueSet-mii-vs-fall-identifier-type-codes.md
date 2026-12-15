@@ -1,15 +1,6 @@
 # MII VS Fall Identifier Type Codes - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Fall Identifier Type Codes**
-
 ## ValueSet: MII VS Fall Identifier Type Codes 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-fall/ValueSet/identifier-type-codes | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_VS_Fall_IdentifierTypeCodes |
 
  **References** 
 

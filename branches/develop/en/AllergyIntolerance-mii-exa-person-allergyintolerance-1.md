@@ -1,9 +1,5 @@
 # mii-exa-person-allergyintolerance-1 - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-exa-person-allergyintolerance-1**
-
 ## Example AllergyIntolerance: mii-exa-person-allergyintolerance-1
 
 -------

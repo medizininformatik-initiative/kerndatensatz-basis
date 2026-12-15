@@ -1,15 +1,6 @@
 # MII PR Prozedur Procedure - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Prozedur Procedure**
-
 ## Ressourcenprofil: MII PR Prozedur Procedure 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_PR_Prozedur_Procedure |
 
 **Beispielhafte Anwendungsszenarien:**
 

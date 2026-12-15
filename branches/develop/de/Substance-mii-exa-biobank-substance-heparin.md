@@ -1,9 +1,5 @@
 # MII EXA Biobank Substance Heparin - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Biobank Substance Heparin**
-
 ## Beispiel Substance: MII EXA Biobank Substance Heparin
 
 -------

@@ -1,9 +1,5 @@
 # MII EXA Biobank Specimen Core - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Biobank Specimen Core**
-
 ## Beispiel Specimen: MII EXA Biobank Specimen Core
 
 -------

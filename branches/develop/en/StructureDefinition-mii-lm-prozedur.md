@@ -1,15 +1,6 @@
 # MII LM Prozedur - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII LM Prozedur**
-
 ## Logical Model: MII LM Prozedur 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/LogicalModel/Prozedur | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_LM_Prozedur |
 
 **Usages:**
 

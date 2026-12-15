@@ -1,15 +1,6 @@
 # MII CS Biobank Probenebene - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII CS Biobank Probenebene**
-
 ## CodeSystem: MII CS Biobank Probenebene 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene | *Version*:2027.0.0 |
-| Active as of 2026-12-14 | *Computable Name*:MII_CS_Biobank_Probenebene |
 
 This Code system is referenced in the definition of the following value sets:
 

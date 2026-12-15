@@ -1,15 +1,6 @@
 # MII CPS Fall CapabilityStatement - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CPS Fall CapabilityStatement**
-
 ## CapabilityStatement: MII CPS Fall CapabilityStatement 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/modul-fall/CapabilityStatement/metadata | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_CPS_Fall_CapabilityStatement |
 
  [Rohdatei der OpenAPI-/Swagger-Definition](../mii-cps-fall-capabilitystatement.openapi.json) | [Download](../mii-cps-fall-capabilitystatement.openapi.json) 
 

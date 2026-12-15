@@ -1,9 +1,5 @@
 # MII EXA Person Patient - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Person Patient**
-
 ## Example Patient: MII EXA Person Patient
 
 -------

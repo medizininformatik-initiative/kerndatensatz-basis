@@ -1,9 +1,5 @@
 # MII EXA Diagnose Condition Wundinfektion mit Ursache - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII EXA Diagnose Condition Wundinfektion mit Ursache**
-
 ## Example Condition: MII EXA Diagnose Condition Wundinfektion mit Ursache
 
 -------

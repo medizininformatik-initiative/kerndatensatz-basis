@@ -1,8 +1,5 @@
 # Examples - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Examples**
-
 ## Examples
 
 This Implementation Guide includes example instances for all profiles. See the [Artifacts](artifacts.md) page for a complete list of all examples organized by resource type.

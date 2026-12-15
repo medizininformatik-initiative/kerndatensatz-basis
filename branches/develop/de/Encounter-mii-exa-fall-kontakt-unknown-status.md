@@ -1,9 +1,5 @@
 # MII EXA Fall Kontakt Gesundheitseinrichtung (Status unknown) - MII Implementation Guide Core Dataset Base v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Fall Kontakt Gesundheitseinrichtung (Status unknown)**
-
 ## Beispiel Encounter: MII EXA Fall Kontakt Gesundheitseinrichtung (Status unknown)
 
 -------
