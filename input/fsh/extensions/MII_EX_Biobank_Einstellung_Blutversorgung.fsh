@@ -24,6 +24,7 @@ Description: "Zeitpunkt der Einstellung der Blutversorgung während der Entnahme
 * insert CRMIArtifactUsageExtension
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C70699)
 
+* ^experimental = false
 * ^date = "2026-12-14"
 * ^purpose = "Represent the time of blood supply cessation during collection. Used for calculating cold and warm ischemia times."
 * insert ExtensionContext(Specimen.collection)

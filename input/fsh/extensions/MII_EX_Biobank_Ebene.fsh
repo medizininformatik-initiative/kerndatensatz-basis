@@ -25,6 +25,7 @@ Description: "Mittels dieser Extension kann ausgedrückt werden, welcher Probene
 * insert CRMIArtifactUsageExtension
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C70699)
 
+* ^experimental = false
 * ^date = "2026-12-14"
 * ^purpose = "Represent the level in the Specimen hierarchy to which this specimen is assigned."
 * insert ExtensionContext(Specimen)

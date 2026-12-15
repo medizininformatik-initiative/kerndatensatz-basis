@@ -28,6 +28,7 @@ Description: "Basisprofil zur Abbildung einer MII Bioprobe. Nicht zur direkten I
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C70699)
 * insert CRMIArtifactContributorsBiobank
 
+* ^experimental = false
 * ^date = "2026-12-14"
 * ^purpose = "Constrain the FHIR Specimen resource for consistent exchange of specimen data in multiple modules of the MII Core Data Set."
 

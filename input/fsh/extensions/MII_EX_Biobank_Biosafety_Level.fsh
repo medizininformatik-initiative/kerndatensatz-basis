@@ -25,6 +25,7 @@ Description: "Stellt die Anforderungen bezüglich Biosafety-Level an ein Labor d
 * insert CRMIArtifactUsageExtension
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C70699)
 
+* ^experimental = false
 * ^date = "2026-12-14"
 * ^purpose = "Represent the biosafety level requirements a laboratory must meet in order to process this specimen due to its suspected or confirmed infectiosity."
 

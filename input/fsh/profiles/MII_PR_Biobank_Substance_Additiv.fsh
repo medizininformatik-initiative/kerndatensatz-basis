@@ -28,6 +28,7 @@ Description: "Abbildung eines Additives, das zu einer Probe hinzugefügt werden 
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C63495)
 * insert CRMIArtifactContributorsBiobank
 
+* ^experimental = false
 * ^date = "2026-12-14"
 * ^purpose = "Constrain the FHIR Substance resource for use with the Specimen profile in the MII Core Data Set."
 

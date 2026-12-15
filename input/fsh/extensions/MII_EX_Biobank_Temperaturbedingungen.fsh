@@ -25,6 +25,7 @@ Description: "Um zu einer Verarbeitung oder Lagerung die jeweils herrschenden Te
 * insert CRMIArtifactUsageExtension
 * insert CRMIArtifactTopic(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C70699)
 
+* ^experimental = false
 * ^date = "2026-12-14"
 * ^purpose = "Represent the prevailing temperature conditions in °C during processing or storage."
 * insert ExtensionContext(Specimen.processing)
