@@ -18,7 +18,7 @@
 * Enable health insurance-based analyses (e.g., NUM-CON-MON use case) using IK numbers without revealing individual insurance IDs
 * Maintain coarse demographic granularity for research cohort formation while preventing re-identification
 
-##### ⚠️ Important: Pseudonymization Validation Limitations
+### ⚠️ Important: Pseudonymization Validation Limitations
 
 This profile **does not contain rules to validate correct pseudonymization**. Successful validation against this profile does **not** guarantee that technically or legally compliant pseudonymization has been performed.
 
@@ -28,7 +28,7 @@ Pseudonymization requirements vary by project context and cannot be fully repres
 
 This section provides detailed implementation guidance for the MII Pseudonymized Patient Profile.
 
-##### FHIR Core Extension Note
+#### FHIR Core Extension Note
 
 The pseudonymized Patient profile also carries the FHIR core Patient extensions `patient-birthPlace`, `patient-citizenship`, and `patient-nationality` to represent the patient's place of birth, legal citizenship, and nationality where available under the pseudonymized representation.
 

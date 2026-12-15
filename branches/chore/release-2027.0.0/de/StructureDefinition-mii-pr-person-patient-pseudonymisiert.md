@@ -18,7 +18,7 @@
 * Ermöglichung krankenkassenbasierter Analysen (z.B. NUM-CON-MON Use Case) mittels IK-Nummern ohne Offenlegung individueller Versicherten-IDs
 * Aufrechterhaltung grober demografischer Granularität für die Bildung von Forschungskohorten unter Vermeidung von Re-Identifikation
 
-##### ⚠️ Wichtig: Einschränkungen bei der Pseudonymisierungs-Validierung
+### ⚠️ Wichtig: Einschränkungen bei der Pseudonymisierungs-Validierung
 
 Dieses Profil **enthält keine Regeln zur Prüfung der korrekten Pseudonymisierung**. Ein erfolgreiches Validieren gegen dieses Profil bedeutet daher **nicht**, dass eine fachlich oder datenschutzrechtlich korrekte Pseudonymisierung erfolgt ist.
 
@@ -28,7 +28,7 @@ Anforderungen an die Pseudonymisierung können je nach Projektkontext variieren 
 
 Dieser Abschnitt enthält detaillierte Implementierungshinweise für das MII-Profil für pseudonymisierte Patientendaten.
 
-##### Hinweis zu FHIR-Core-Extensions
+#### Hinweis zu FHIR-Core-Extensions
 
 Das pseudonymisierte Patientenprofil enthält ebenfalls die FHIR-Core-Extensions `patient-birthPlace`, `patient-citizenship` und `patient-nationality`, um Geburtsort, Staatsangehörigkeit und Nationalität dort abzubilden, wo sie in der pseudonymisierten Darstellung verfügbar sind.
 

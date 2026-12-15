@@ -1,10 +1,10 @@
 MII_IG_Base : Validation Results
 =========================================
 
-err = 10, warn = 1635, info = 4052, broken links = 0
+err = 3, warn = 1635, info = 4052, broken links = 0
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.base#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/modul-base)
- Build Errors : 6 / 939 / 6
+ Build Errors : 0 / 939 / 6
  /workspace/fsh-generated/resources/AllergyIntolerance-mii-exa-person-allergyintolerance-1 : 0 / 2 / 3
  /workspace/fsh-generated/resources/Bundle-mii-exa-base-test-data-bundle-1 : 0 / 55 / 68
  /workspace/fsh-generated/resources/CapabilityStatement-mii-cps-diagnose-capabilitystatement : 0 / 2 / 48
@@ -58,7 +58,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /workspace/fsh-generated/resources/StructureDefinition-mii-lm-prozedur : 0 / 30 / 37
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-biobank-specimen-core : 0 / 14 / 283
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-biobank-substance-additiv : 0 / 2 / 67
- /workspace/fsh-generated/resources/StructureDefinition-mii-pr-diagnose-condition : 1 / 16 / 312
+ /workspace/fsh-generated/resources/StructureDefinition-mii-pr-diagnose-condition : 0 / 16 / 312
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung : 0 / 7 / 416
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-person-allergieunvertraeglichkeit : 0 / 4 / 230
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-person-patient : 2 / 35 / 675
@@ -392,8 +392,6 @@ WARNING: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudony
 WARNING: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert-examples.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert-mappings.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert-testing.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-ERROR: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert.html: The page skips a heading level: <h5> '⚠️ Wichtig: Einschränkungen bei der Pseudonymisierungs-Va...' follows <h2> 'Ressourcenprofil: MII PR Person Patient (Pseudonymisiert)' (id=root), so it should be <h3>. Heading levels must not skip a level going down (WCAG compliance test)
-ERROR: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert.html: The page skips a heading level: <h5> 'Hinweis zu FHIR-Core-Extensions' follows <h3> 'Profilspezifische Implementierungshinweise' (id=profilspezifische-implementierungshinweise), so it should be <h4>. Heading levels must not skip a level going down (WCAG compliance test)
 WARNING: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert.profile.history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/StructureDefinition-mii-pr-person-patient-pseudonymisiert.profile.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
@@ -542,7 +540,6 @@ WARNING: /workspace/output/de/ValueSet-mii-vs-prozedur-prozeduren-snomedct.html#
 WARNING: /workspace/output/de/ValueSet-mii-vs-prozedur-prozeduren-snomedct.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/ValueSet-mii-vs-prozedur-prozeduren-snomedct.xml.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/artifacts.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-ERROR: /workspace/output/de/ballot-reconciliation.html: The page skips a heading level: <h4> 'Legende' (id=legende) follows <h2> 'Ballot-Kommentierung 2027.0.0-ballot', so it should be <h3>. Heading levels must not skip a level going down (WCAG compliance test)
 WARNING: /workspace/output/de/ballot-reconciliation.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/capability-statements.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/changes.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
@@ -864,8 +861,6 @@ WARNING: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudony
 WARNING: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert-examples.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert-mappings.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert-testing.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-ERROR: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert.html: The page skips a heading level: <h5> '⚠️ Important: Pseudonymization Validation Limitations' follows <h2> 'Resource Profile: MII PR Person Patient (Pseudonymisiert)' (id=root), so it should be <h3>. Heading levels must not skip a level going down (WCAG compliance test)
-ERROR: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert.html: The page skips a heading level: <h5> 'FHIR Core Extension Note' follows <h3> 'Profile Specific Implementation Guidance' (id=profile-specific-implementation-guidance), so it should be <h4>. Heading levels must not skip a level going down (WCAG compliance test)
 WARNING: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert.profile.history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/StructureDefinition-mii-pr-person-patient-pseudonymisiert.profile.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
@@ -1014,7 +1009,6 @@ WARNING: /workspace/output/en/ValueSet-mii-vs-prozedur-prozeduren-snomedct.html#
 WARNING: /workspace/output/en/ValueSet-mii-vs-prozedur-prozeduren-snomedct.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/ValueSet-mii-vs-prozedur-prozeduren-snomedct.xml.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/artifacts.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
-ERROR: /workspace/output/en/ballot-reconciliation.html: The page skips a heading level: <h4> 'Legend' (id=legend) follows <h2> 'Ballot Reconciliation 2027.0.0-ballot', so it should be <h3>. Heading levels must not skip a level going down (WCAG compliance test)
 WARNING: /workspace/output/en/ballot-reconciliation.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/capability-statements.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/changes.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
@@ -3281,7 +3275,6 @@ INFORMATION: StructureDefinition/mii-pr-diagnose-condition: StructureDefinition.
 INFORMATION: StructureDefinition/mii-pr-diagnose-condition: StructureDefinition.extension[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-diagnose-condition: StructureDefinition.meta.extension[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-diagnose-condition could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: StructureDefinition: Profile test case failed - test for valid/diagnose-valid-ursache-procedure.json failed but it should have passed
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung.json ==
