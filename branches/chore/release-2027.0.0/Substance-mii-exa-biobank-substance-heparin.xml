@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Substance xmlns="http://hl7.org/fhir">
+  <id value="mii-exa-biobank-substance-heparin"/>
+  <meta>
+    <extension url="http://hl7.org/fhir/StructureDefinition/package-source">
+      <extension url="packageId">
+        <valueId value="de.medizininformatikinitiative.kerndatensatz.base"/>
+      </extension>
+      <extension url="version">
+        <valueString value="2027.0.0"/>
+      </extension>
+      <extension url="uri">
+        <valueUri value="https://www.medizininformatik-initiative.de/fhir/modul-base"/>
+      </extension>
+    </extension>
+    <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance|2027.0.0"/>
+    <security>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+      <code value="HTEST"/>
+      <display value="test health data"/>
+    </security>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Substance mii-exa-biobank-substance-heparin</b></p><a name="mii-exa-biobank-substance-heparin"> </a><a name="hcmii-exa-biobank-substance-heparin"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-mii-pr-biobank-substance-additiv.html">MII PR Biobank Substance Additiv</a> version: 2027.0.0</p><p style="margin-bottom: 0px">Security Label: <a href="http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 372877000}">Heparin (substance)</span></p></div><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Substance mii-exa-biobank-substance-heparin</b></p><a name="de-mii-exa-biobank-substance-heparin"> </a><a name="de-hcmii-exa-biobank-substance-heparin"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-mii-pr-biobank-substance-additiv.html">MII PR Biobank Substance Additiv</a> version: 2027.0.0</p><p style="margin-bottom: 0px">Security Label: <a href="http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 372877000}">Heparin (substance)</span></p></div></div>
+  </text>
+  <code>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <code value="372877000"/>
+      <display value="Heparin (substance)"/>
+    </coding>
+  </code>
+</Substance>
