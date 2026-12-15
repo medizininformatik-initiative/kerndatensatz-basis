@@ -1,6 +1,7 @@
 ValueSet: MII_VS_Biobank_Probenart_SCT
 Id: mii-vs-biobank-probenart-sct
 Title: "MII VS Biobank Probenart SCT"
+* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-probenart-sct"
 
 * insert PR_CS_VS_Version
 * insert Publisher
@@ -18,7 +19,7 @@ Title: "MII VS Biobank Probenart SCT"
 
 * ^date = "2026-12-14"
 * ^status = #active
-* ^purpose = "Include SNOMED CT concepts used to represent the type ofbiobank specimens."
+* ^purpose = "Include SNOMED CT concepts used to represent the type of biobank specimens."
 
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablevalueset"
 * ^experimental = false

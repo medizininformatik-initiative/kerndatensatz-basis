@@ -1,6 +1,7 @@
 ValueSet: MII_VS_Biobank_Containertyp_SCT
 Id: mii-vs-biobank-containertyp-sct
 Title: "MII VS Biobank Containertyp SCT"
+* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-containertyp-sct"
 
 * insert PR_CS_VS_Version
 * insert Publisher

@@ -1,6 +1,7 @@
 ValueSet: MII_VS_Biobank_BodyStructures_SCT
 Id: mii-vs-biobank-body-structures-sct
 Title: "MII VS Biobank BodyStructures SCT"
+* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-body-structures-sct"
 
 //Meta
 * insert PR_CS_VS_Version

@@ -1,6 +1,7 @@
 ValueSet: MII_VS_Biobank_Substance_Additive_SCT
 Id: mii-vs-biobank-substance-additive-sct
 Title: "MII VS Biobank Substance Additive"
+* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-substance-additive-sct"
 
 * insert PR_CS_VS_Version
 * insert Publisher

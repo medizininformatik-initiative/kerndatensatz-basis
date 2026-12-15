@@ -3,6 +3,7 @@ Extension: MII_EX_Biobank_Ebene
 Id: mii-ex-biobank-ebene
 Title: "MII EX Biobank Ebene"
 Description: "Mittels dieser Extension kann ausgedrückt werden, welcher Probenebene dieses Specimen zuzuordnen ist."
+* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene"
 
 //Translation
 * insert Translation(^name, en-US, MII_EX_Biobank_Level)

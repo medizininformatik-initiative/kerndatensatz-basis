@@ -2,6 +2,7 @@ CodeSystem: MII_CS_Biobank_Probenebene
 Id: mii-cs-biobank-probenebene
 Title: "MII CS Biobank Probenebene"
 Description: "Codes um die Probenebene anzugeben"
+* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene"
 
 * ^meta.profile = "http://hl7.org/fhir/StructureDefinition/shareablecodesystem"
 * insert Translation(^name, en-US, MII_CS_Biobank_Specimen_Level)
@@ -13,9 +14,11 @@ Description: "Codes um die Probenebene anzugeben"
 * ^experimental = false
 * ^date = "2026-12-14"
 * ^purpose = "Provide Codes for indicating the level in the Specimen hierarchy in the MII Core Data Set."
+* insert PR_CS_VS_Version
 * insert Publisher
+* insert CRMIShareableCodeSystem
 * insert CRMIPublishableCodeSystem
-* insert CRMIKnowledgeCapabilitiesCodeSystemPublishable
+* insert CRMIKnowledgeCapabilitiesCodeSystem
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
 * insert CRMIApprovalDate(2025-12-17)

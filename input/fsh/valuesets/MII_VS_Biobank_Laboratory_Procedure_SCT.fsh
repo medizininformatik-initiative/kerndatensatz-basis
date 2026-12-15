@@ -1,6 +1,7 @@
 ValueSet: MII_VS_Biobank_Laboratory_Procedure_SCT
 Id: mii-vs-biobank-laboratory-procedure-sct
 Title: "MII VS Biobank Laboratory Procedure SCT"
+* ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/ValueSet/mii-vs-biobank-laboratory-procedure-sct"
 
 * insert PR_CS_VS_Version
 * insert Publisher

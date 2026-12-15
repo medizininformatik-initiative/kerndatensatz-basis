@@ -3,15 +3,15 @@ Profile: MII_PR_Biobank_Specimen_Bioprobe_Core
 Parent: Specimen
 Id: mii-pr-biobank-specimen-core
 Title: "MII PR Biobank Specimen Bioprobe Core"
-Description: "Basisiprofil zur Abbildung einer MII Bioprobe. Nicht zur direkten Implementierung gedacht, Module leiten bei Bedarf eigene Profile von diesem Profil ab."
+Description: "Basisprofil zur Abbildung einer MII Bioprobe. Nicht zur direkten Implementierung gedacht, Module leiten bei Bedarf eigene Profile von diesem Profil ab."
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore"
 
 //Translation Meta
 * insert Translation(^name, en-US, MII_PR_Biobank_Specimen_Bioprobe_Core)
 * insert Translation(^title, de-DE, Specimen Bioprobe Core)
 * insert Translation(^title, en-US, Specimen Bioprobe Core)
-* insert Translation(^description, de-DE, Basisiprofil zur Abbildung einer MII Bioprobe. Nicht zur direkten Implementierung gedacht\, Module leiten bei Bedarf eigene Profile von diesem Profil ab.)
-* insert Translation(^description, en-US, Base profile for representing a MII bioprobe. Not intended for direct implementation\, modules derive their own profiles from this profile as needed.)
+* insert Translation(^description, de-DE, Basisprofil zur Abbildung einer MII Bioprobe. Nicht zur direkten Implementierung gedacht\, Module leiten bei Bedarf eigene Profile von diesem Profil ab.)
+* insert Translation(^description, en-US, Base profile for representing an MII biospecimen. Not intended for direct implementation\, modules derive their own profiles from this profile as needed.)
 
 //Meta
 * insert PR_CS_VS_Version
@@ -38,7 +38,7 @@ Description: "Basisiprofil zur Abbildung einer MII Bioprobe. Nicht zur direkten 
 
 //Profile
 
-* extension contains MII_EX_Biobank_Feature_R5 named feature 0..* 
+* extension contains http://hl7.org/fhir/5.0/StructureDefinition/extension-Specimen.feature named feature 0..* 
   and MII_EX_Biobank_Ebene named probenebene 0..* MS 
   and MII_EX_Biobank_Biosafety_Level named biosafety-level 0..1 MS
   and http://hl7.eu/fhir/laboratory/StructureDefinition/specimen-focus named focus 0..1 MS
