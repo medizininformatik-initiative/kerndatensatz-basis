@@ -142,6 +142,9 @@ test("allows Publisher to reach only the configured loopback terminology proxy",
         allowPrivateNetwork: true,
       },
     ],
+    trustedTemplates: [
+      "https://github.com/medizininformatik-initiative/ig-template-mii-kds",
+    ],
   });
   assert.match(
     previewWorkflow,

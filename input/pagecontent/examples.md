@@ -1,4 +1,4 @@
-This Implementation Guide includes example instances for all profiles. See the [Artifacts](artifacts.html#example-example-instances) page for a complete list of all examples organized by resource type.
+This Implementation Guide includes example instances for all profiles. See the [Artifacts](artifacts.html) page for a complete list of all examples organized by resource type.
 
 ---
 

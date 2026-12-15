@@ -5,7 +5,7 @@ Title: "MII CM Person Recorded Sex or Gender SNOMED to Administrative Gender"
 Description: "Maps the SNOMED CT codes of MII VS Person Recorded Sex or Gender SNOMED to FHIR AdministrativeGender. Recorded sex (e.g. sex assigned at birth) and administrative gender are different concepts, so no mapping is equivalent; each relationship is qualified."
 * url = "https://www.medizininformatik-initiative.de/fhir/modul-person/ConceptMap/mii-cm-person-recordedsexorgender-snomed-administrative-gender"
 * name = "MII_CM_Person_RecordedSexOrGender_SNOMED_AdministrativeGender"
-* version = "2027.0.0-ballot"
+* version = "2027.0.0"
 * status = #active
 * experimental = false
 * date = "2026-11-12"

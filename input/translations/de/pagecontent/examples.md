@@ -1,4 +1,4 @@
-Dieser Implementierungsleitfaden enthält Beispielinstanzen für alle Profile. Eine vollständige Liste aller Beispiele, geordnet nach Ressourcentyp, finden Sie auf der Seite [Artefakte](artifacts.html#beispiel-beispielinstanzen).
+Dieser Implementierungsleitfaden enthält Beispielinstanzen für alle Profile. Eine vollständige Liste aller Beispiele, geordnet nach Ressourcentyp, finden Sie auf der Seite [Artefakte](artifacts.html).
 
 ---
 
