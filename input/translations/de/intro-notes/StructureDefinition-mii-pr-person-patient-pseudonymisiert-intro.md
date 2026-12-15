@@ -6,7 +6,7 @@
 - Aufrechterhaltung grober demografischer Granularität für die Bildung von Forschungskohorten unter Vermeidung von Re-Identifikation
 
 <div style="background-color: #FFE5E5; border-left: 5px solid #D32F2F; padding: 15px; margin: 10px 0;">
-<h5 style="color: #C62828; margin-top: 0;">⚠️ Wichtig: Einschränkungen bei der Pseudonymisierungs-Validierung</h5>
+<h3 style="font-size: 14px; color: #C62828; margin-top: 0;">⚠️ Wichtig: Einschränkungen bei der Pseudonymisierungs-Validierung</h3>
 
 <p>Dieses Profil <strong>enthält keine Regeln zur Prüfung der korrekten Pseudonymisierung</strong>. Ein erfolgreiches Validieren gegen dieses Profil bedeutet daher <strong>nicht</strong>, dass eine fachlich oder datenschutzrechtlich korrekte Pseudonymisierung erfolgt ist.</p>
 
@@ -18,7 +18,7 @@
 Dieser Abschnitt enthält detaillierte Implementierungshinweise für das MII-Profil für pseudonymisierte Patientendaten.
 
 <div style="background-color: #E8F4F8; border-left: 5px solid #5C8DB3; padding: 15px; margin: 10px 0;">
-<h5 style="color: #406A99; margin-top: 0;">Hinweis zu FHIR-Core-Extensions</h5>
+<h4 style="font-size: 14px; color: #406A99; margin-top: 0;">Hinweis zu FHIR-Core-Extensions</h4>
 
 <p>Das pseudonymisierte Patientenprofil enthält ebenfalls die FHIR-Core-Extensions <code>patient-birthPlace</code>, <code>patient-citizenship</code> und <code>patient-nationality</code>, um Geburtsort, Staatsangehörigkeit und Nationalität dort abzubilden, wo sie in der pseudonymisierten Darstellung verfügbar sind.</p>
 </div>

@@ -1,6 +1,6 @@
 Diese Seite dokumentiert die Bearbeitung der Ballot-Kommentare zur Version `2027.0.0-ballot` des MII Kerndatensatz Basis. Sie listet die Tickets aus dem Ballot von HL7 Deutschland ([Jira-Abfrage](https://hl7germany.atlassian.net/issues/?jql=project%20%3D%20HDB%20AND%20created%20%3E%3D%20-200d%20AND%20%22Project%5BDropdown%5D%22%20in%20%28%22MII%20%E2%80%93%20Modul%20Basis%20%28Person%2C%20Fall%2C%20Diagnose%20%26%20Prozedur%29%22%29%20ORDER%20BY%20created%20DESC)) nach Kategorie gruppiert mit der Entscheidung und ihrer Umsetzung auf. Die einzelnen Änderungen stehen im [Changelog](changes.html) unter Version `2027.0.0`.
 
-#### Legende
+### Legende
 
 | Status | Bedeutung |
 | --- | --- |

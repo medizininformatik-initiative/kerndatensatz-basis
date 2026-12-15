@@ -6,7 +6,7 @@
 - Maintain coarse demographic granularity for research cohort formation while preventing re-identification
 
 <div style="background-color: #FFE5E5; border-left: 5px solid #D32F2F; padding: 15px; margin: 10px 0;">
-<h5 style="color: #C62828; margin-top: 0;">⚠️ Important: Pseudonymization Validation Limitations</h5>
+<h3 style="font-size: 14px; color: #C62828; margin-top: 0;">⚠️ Important: Pseudonymization Validation Limitations</h3>
 
 <p>This profile <strong>does not contain rules to validate correct pseudonymization</strong>. Successful validation against this profile does <strong>not</strong> guarantee that technically or legally compliant pseudonymization has been performed.</p>
 
@@ -18,7 +18,7 @@
 This section provides detailed implementation guidance for the MII Pseudonymized Patient Profile.
 
 <div style="background-color: #E8F4F8; border-left: 5px solid #5C8DB3; padding: 15px; margin: 10px 0;">
-<h5 style="color: #406A99; margin-top: 0;">FHIR Core Extension Note</h5>
+<h4 style="font-size: 14px; color: #406A99; margin-top: 0;">FHIR Core Extension Note</h4>
 
 <p>The pseudonymized Patient profile also carries the FHIR core Patient extensions <code>patient-birthPlace</code>, <code>patient-citizenship</code>, and <code>patient-nationality</code> to represent the patient's place of birth, legal citizenship, and nationality where available under the pseudonymized representation.</p>
 </div>
