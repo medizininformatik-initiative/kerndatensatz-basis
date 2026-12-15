@@ -420,7 +420,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <h4 id="biobank-module">Biobank Module</h4>
 
 <ul>
-  <li><strong>Added:</strong> <a href="StructureDefinition-mii-pr-biobank-specimen-core.html">MII PR Biobank Specimen Bioprobe Core</a> — moved from the Biobank module to Basis, together with <a href="StructureDefinition-mii-pr-biobank-substance-additiv.html">MII PR Biobank Substance Additiv</a> and the extensions, value sets and code system they use. Other modules can now derive Specimen profiles without depending on the Biobank package. The profile URLs are unchanged.</li>
+  <li><strong>Added:</strong> <a href="StructureDefinition-mii-pr-biobank-specimen-core.html">MII PR Biobank Specimen Bioprobe Core</a> — moved from the Biobank module to Basis, together with <a href="StructureDefinition-mii-pr-biobank-substance-additiv.html">MII PR Biobank Substance Additiv</a> and the extensions, value sets and code system they use. Other modules can now derive Specimen profiles without depending on the Biobank package. The profile URLs are unchanged. The extension <code class="language-plaintext highlighter-rouge">mii-ex-biobank-infektiositaetsstatus</code> from the Biobank ballot is now called <a href="StructureDefinition-mii-ex-biobank-biosafety-level.html">MII EX Biobank Biosafety-Level</a> and has a new URL.</li>
   <li><strong>Changed:</strong> <a href="StructureDefinition-mii-pr-biobank-specimen-core.html">MII PR Biobank Specimen Bioprobe Core</a> — the ICD-O-3 slice of <code class="language-plaintext highlighter-rouge">collection.bodySite</code> is bound to the topography value set from the BfArM package <code class="language-plaintext highlighter-rouge">bfarm.terminologien.icdo3</code> instead of the value set of the Oncology module.</li>
 </ul>
 
@@ -808,7 +808,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/en">Medical Informatics Initiative (MII)</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.base#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Tue, Dec 15, 2026 09:28+0000">2026-12-15</span>
+          Generated <span title="Tue, Dec 15, 2026 09:55+0000">2026-12-15</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

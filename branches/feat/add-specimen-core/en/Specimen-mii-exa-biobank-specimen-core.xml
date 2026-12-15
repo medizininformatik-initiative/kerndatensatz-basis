@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Specimen xmlns="http://hl7.org/fhir">
+  <id value="mii-exa-biobank-specimen-core"/>
+  <meta>
+    <extension url="http://hl7.org/fhir/StructureDefinition/package-source">
+      <extension url="packageId">
+        <valueId value="de.medizininformatikinitiative.kerndatensatz.base"/>
+      </extension>
+      <extension url="version">
+        <valueString value="2027.0.0-ballot"/>
+      </extension>
+      <extension url="uri">
+        <valueUri value="https://www.medizininformatik-initiative.de/fhir/modul-base"/>
+      </extension>
+    </extension>
+    <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore|2027.0.0-ballot"/>
+    <security>
+      <system value="http://terminology.hl7.org/CodeSystem/v3-ActReason"/>
+      <code value="HTEST"/>
+      <display value="test health data"/>
+    </security>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="extensions"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Specimen mii-exa-biobank-specimen-core</b></p><a name="mii-exa-biobank-specimen-core"> </a><a name="hcmii-exa-biobank-specimen-core"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-mii-pr-biobank-specimen-core.html">MII PR Biobank Specimen Bioprobe Core</a> version: 2027.0.0-ballot</p><p style="margin-bottom: 0px">Security Label: <a href="http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActReason.html">test health data (Details: ActReason code HTEST = 'test health data')</a></p></div><p><b>MII EX Biobank Ebene</b>: <a href="CodeSystem-mii-cs-biobank-probenebene.html#mii-cs-biobank-probenebene-PRIM.196RPROBE">MII CS Biobank Probenebene: PRIMÄRPROBE</a> (Primärprobe)</p><p><b>identifier</b>: <code>https://biobank.uk-musterstadt.de/fhir/sid/proben</code>/12345</p><p><b>status</b>: Available</p><p><b>type</b>: <span title="Codes:{http://snomed.info/sct 122555007}">Venous blood specimen (specimen)</span></p><p><b>subject</b>: <a href="Patient-mii-exa-person-patient-1.html">Maja Julia Van-der-Dussen (official) Female, DoB: 1998-09-19 ( Medical record number: 42285243 (use: usual))</a></p><p><b>receivedTime</b>: 2018-06-07 16:00:00+0100</p><h3>Collections</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Collected[x]</b></td><td><b>BodySite</b></td><td><b>FastingStatus[x]</b></td></tr><tr><td style="display: none">*</td><td>2018-06-07 15:54:00+0100</td><td><span title="Codes:{http://snomed.info/sct 128553008}">Structure of antecubital vein (body structure)</span></td><td><span title="Codes:{http://terminology.hl7.org/CodeSystem/v2-0916 NG}">Not Given - Patient was not asked at the time of the procedure.</span></td></tr></table><blockquote><p><b>processing</b></p><p><b>MII EX Biobank Temperaturbedingungen</b>: 15-25 °C</p><p><b>procedure</b>: <span title="Codes:{http://snomed.info/sct 1186936003}">Storage of specimen (procedure)</span></p><p><b>time</b>: 2018-06-07 15:54:00+0100 --&gt; 2018-06-07 16:27:00+0100</p></blockquote><blockquote><p><b>processing</b></p><p><b>MII EX Biobank Temperaturbedingungen</b>: 15-25 °C</p><p><b>procedure</b>: <span title="Codes:{http://snomed.info/sct 73373003}">Specimen centrifugation (procedure)</span></p><p><b>time</b>: 2018-06-07 16:27:00+0100 --&gt; 2018-06-07 16:37:00+0100</p></blockquote><h3>Containers</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Type</b></td><td><b>Capacity</b></td><td><b>SpecimenQuantity</b></td><td><b>Additive[x]</b></td></tr><tr><td style="display: none">*</td><td><span title="Codes:{http://snomed.info/sct 706052002}">Evacuated blood collection tube (physical object)</span></td><td>10 mL<span style="background: LightGoldenRodYellow"> (Details: UCUM  codemL = 'mL')</span></td><td>10 mL<span style="background: LightGoldenRodYellow"> (Details: UCUM  codemL = 'mL')</span></td><td><a href="Substance-mii-exa-biobank-substance-heparin.html">Substance Heparin (substance)</a></td></tr></table></div>
+  </text>
+  <extension url="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene">
+    <valueCoding>
+      <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene"/>
+      <code value="PRIMÄRPROBE"/>
+      <display value="Primärprobe"/>
+    </valueCoding>
+  </extension>
+  <identifier>
+    <system value="https://biobank.uk-musterstadt.de/fhir/sid/proben"/>
+    <value value="12345"/>
+  </identifier>
+  <status value="available"/>
+  <type>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <code value="122555007"/>
+      <display value="Venous blood specimen (specimen)"/>
+    </coding>
+  </type>
+  <subject>
+    <reference value="Patient/mii-exa-person-patient-1"/>
+  </subject>
+  <receivedTime value="2018-06-07T16:00:00+01:00"/>
+  <collection>
+    <collectedDateTime value="2018-06-07T15:54:00+01:00"/>
+    <bodySite>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <code value="128553008"/>
+        <display value="Structure of antecubital vein (body structure)"/>
+      </coding>
+    </bodySite>
+    <fastingStatusCodeableConcept>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0916"/>
+        <code value="NG"/>
+        <display value="Not Given - Patient was not asked at the time of the procedure."/>
+      </coding>
+    </fastingStatusCodeableConcept>
+  </collection>
+  <processing>
+    <extension url="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen">
+      <valueRange>
+        <low>
+          <value value="15"/>
+          <unit value="°C"/>
+          <system value="http://unitsofmeasure.org"/>
+          <code value="Cel"/>
+        </low>
+        <high>
+          <value value="25"/>
+          <unit value="°C"/>
+          <system value="http://unitsofmeasure.org"/>
+          <code value="Cel"/>
+        </high>
+      </valueRange>
+    </extension>
+    <procedure>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <code value="1186936003"/>
+        <display value="Storage of specimen (procedure)"/>
+      </coding>
+    </procedure>
+    <timePeriod>
+      <start value="2018-06-07T15:54:00+01:00"/>
+      <end value="2018-06-07T16:27:00+01:00"/>
+    </timePeriod>
+  </processing>
+  <processing>
+    <extension url="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen">
+      <valueRange>
+        <low>
+          <value value="15"/>
+          <unit value="°C"/>
+          <system value="http://unitsofmeasure.org"/>
+          <code value="Cel"/>
+        </low>
+        <high>
+          <value value="25"/>
+          <unit value="°C"/>
+          <system value="http://unitsofmeasure.org"/>
+          <code value="Cel"/>
+        </high>
+      </valueRange>
+    </extension>
+    <procedure>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <code value="73373003"/>
+        <display value="Specimen centrifugation (procedure)"/>
+      </coding>
+    </procedure>
+    <timePeriod>
+      <start value="2018-06-07T16:27:00+01:00"/>
+      <end value="2018-06-07T16:37:00+01:00"/>
+    </timePeriod>
+  </processing>
+  <container>
+    <type>
+      <coding>
+        <system value="http://snomed.info/sct"/>
+        <code value="706052002"/>
+        <display value="Evacuated blood collection tube (physical object)"/>
+      </coding>
+    </type>
+    <capacity>
+      <value value="10"/>
+      <unit value="mL"/>
+      <system value="http://unitsofmeasure.org"/>
+      <code value="mL"/>
+    </capacity>
+    <specimenQuantity>
+      <value value="10"/>
+      <unit value="mL"/>
+      <system value="http://unitsofmeasure.org"/>
+      <code value="mL"/>
+    </specimenQuantity>
+    <additiveReference>
+      <reference value="Substance/mii-exa-biobank-substance-heparin"/>
+    </additiveReference>
+  </container>
+</Specimen>

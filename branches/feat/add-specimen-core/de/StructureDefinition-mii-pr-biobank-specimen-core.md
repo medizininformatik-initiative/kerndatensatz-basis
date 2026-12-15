@@ -13,7 +13,7 @@
 
 **Usages:**
 
-* This Profil is not used by any profiles in this Specification
+* Examples for this Profil: [Specimen/mii-exa-biobank-specimen-core](Specimen-mii-exa-biobank-specimen-core.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.base|current/StructureDefinition/StructureDefinition-mii-pr-biobank-specimen-core.json)
 

@@ -18,6 +18,7 @@
 **Usages:**
 
 * Use this Extension: [MII PR Biobank Specimen Bioprobe Core](StructureDefinition-mii-pr-biobank-specimen-core.md)
+* Examples for this Extension: [Specimen/mii-exa-biobank-specimen-core](Specimen-mii-exa-biobank-specimen-core.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.base|current/StructureDefinition/StructureDefinition-mii-ex-biobank-temperaturbedingungen.json)
 

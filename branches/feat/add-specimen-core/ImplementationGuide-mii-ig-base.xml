@@ -1262,6 +1262,28 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Specimen"/>
+      </extension>
+      <reference>
+        <reference value="Specimen/mii-exa-biobank-specimen-core"/>
+      </reference>
+      <name value="MII EXA Biobank Specimen Core"/>
+      <description value="Specimen: venous blood sample (primary specimen) with centrifugation, storage and heparin tube"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Substance"/>
+      </extension>
+      <reference>
+        <reference value="Substance/mii-exa-biobank-substance-heparin"/>
+      </reference>
+      <name value="MII EXA Biobank Substance Heparin"/>
+      <description value="Substance: heparin as an additive to a specimen"/>
+      <exampleCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Condition"/>
       </extension>
       <reference>

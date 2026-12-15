@@ -1,10 +1,10 @@
 MII_IG_Base : Validation Results
 =========================================
 
-err = 10, warn = 1660, info = 4043, broken links = 2
+err = 10, warn = 1675, info = 4052, broken links = 2
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.base#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/modul-base)
- Build Errors : 8 / 923 / 6
+ Build Errors : 8 / 939 / 6
  /workspace/fsh-generated/resources/AllergyIntolerance-mii-exa-person-allergyintolerance-1 : 0 / 2 / 3
  /workspace/fsh-generated/resources/Bundle-mii-exa-base-test-data-bundle-1 : 0 / 55 / 68
  /workspace/fsh-generated/resources/CapabilityStatement-mii-cps-diagnose-capabilitystatement : 0 / 2 / 48
@@ -38,7 +38,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /workspace/fsh-generated/resources/Encounter-mii-exa-fall-kontakt-in-progress-status : 0 / 1 / 3
  /workspace/fsh-generated/resources/Encounter-mii-exa-fall-kontakt-onleave-status : 0 / 1 / 3
  /workspace/fsh-generated/resources/Encounter-mii-exa-fall-kontakt-unknown-status : 0 / 1 / 3
- /workspace/fsh-generated/resources/ImplementationGuide-mii-ig-base : 0 / 11 / 94
+ /workspace/fsh-generated/resources/ImplementationGuide-mii-ig-base : 0 / 11 / 96
  /workspace/fsh-generated/resources/Observation-mii-exa-person-observation-vitalstatus : 0 / 2 / 2
  /workspace/fsh-generated/resources/Observation-mii-exa-person-observation-vitalstatus-discharge : 0 / 2 / 2
  /workspace/fsh-generated/resources/Patient-mii-exa-person-patient-1 : 0 / 2 / 3
@@ -46,17 +46,18 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /workspace/fsh-generated/resources/Procedure-mii-exa-prozedur-imaging : 0 / 1 / 2
  /workspace/fsh-generated/resources/Procedure-mii-exa-prozedur-procedure : 0 / 1 / 2
  /workspace/fsh-generated/resources/Procedure-mii-exa-prozedur-procedure-2 : 0 / 1 / 3
+ /workspace/fsh-generated/resources/Specimen-mii-exa-biobank-specimen-core : 0 / 2 / 9
  /workspace/fsh-generated/resources/StructureDefinition-mii-ex-biobank-biosafety-level : 0 / 5 / 29
- /workspace/fsh-generated/resources/StructureDefinition-mii-ex-biobank-ebene : 0 / 5 / 29
+ /workspace/fsh-generated/resources/StructureDefinition-mii-ex-biobank-ebene : 0 / 4 / 29
  /workspace/fsh-generated/resources/StructureDefinition-mii-ex-biobank-einstellung-blutversorgung : 0 / 5 / 27
- /workspace/fsh-generated/resources/StructureDefinition-mii-ex-biobank-temperaturbedingungen : 0 / 5 / 37
+ /workspace/fsh-generated/resources/StructureDefinition-mii-ex-biobank-temperaturbedingungen : 0 / 4 / 37
  /workspace/fsh-generated/resources/StructureDefinition-mii-ex-prozedur-durchfuehrungsabsicht : 0 / 4 / 38
  /workspace/fsh-generated/resources/StructureDefinition-mii-lm-diagnose : 0 / 82 / 67
  /workspace/fsh-generated/resources/StructureDefinition-mii-lm-fall : 0 / 65 / 40
  /workspace/fsh-generated/resources/StructureDefinition-mii-lm-person : 0 / 179 / 144
  /workspace/fsh-generated/resources/StructureDefinition-mii-lm-prozedur : 0 / 32 / 37
- /workspace/fsh-generated/resources/StructureDefinition-mii-pr-biobank-specimen-core : 0 / 17 / 283
- /workspace/fsh-generated/resources/StructureDefinition-mii-pr-biobank-substance-additiv : 0 / 5 / 67
+ /workspace/fsh-generated/resources/StructureDefinition-mii-pr-biobank-specimen-core : 0 / 16 / 283
+ /workspace/fsh-generated/resources/StructureDefinition-mii-pr-biobank-substance-additiv : 0 / 4 / 67
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-diagnose-condition : 1 / 18 / 312
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-fall-kontakt-gesundheitseinrichtung : 0 / 9 / 416
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-person-allergieunvertraeglichkeit : 0 / 6 / 230
@@ -65,6 +66,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-person-todesursache : 0 / 6 / 154
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-person-vitalstatus : 0 / 4 / 152
  /workspace/fsh-generated/resources/StructureDefinition-mii-pr-prozedur-procedure : 0 / 6 / 201
+ /workspace/fsh-generated/resources/Substance-mii-exa-biobank-substance-heparin : 0 / 1 / 2
  /workspace/fsh-generated/resources/ValueSet-mii-vs-biobank-biosafety-level-snomedct : 0 / 3 / 19
  /workspace/fsh-generated/resources/ValueSet-mii-vs-biobank-body-structures-sct : 0 / 3 / 22
  /workspace/fsh-generated/resources/ValueSet-mii-vs-biobank-containertyp-sct : 0 / 3 / 19
@@ -270,6 +272,10 @@ WARNING: /workspace/output/de/Procedure-mii-exa-prozedur-procedure.change.histor
 WARNING: /workspace/output/de/Procedure-mii-exa-prozedur-procedure.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/Procedure-mii-exa-prozedur-procedure.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/Procedure-mii-exa-prozedur-procedure.xml.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/de/Specimen-mii-exa-biobank-specimen-core.change.history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/de/Specimen-mii-exa-biobank-specimen-core.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/de/Specimen-mii-exa-biobank-specimen-core.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/de/Specimen-mii-exa-biobank-specimen-core.xml.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/StructureDefinition-mii-ex-biobank-biosafety-level-definitions.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/StructureDefinition-mii-ex-biobank-biosafety-level-mappings.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/StructureDefinition-mii-ex-biobank-biosafety-level-testing.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
@@ -421,6 +427,10 @@ WARNING: /workspace/output/de/StructureDefinition-mii-pr-prozedur-procedure.html
 WARNING: /workspace/output/de/StructureDefinition-mii-pr-prozedur-procedure.profile.history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/StructureDefinition-mii-pr-prozedur-procedure.profile.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/StructureDefinition-mii-pr-prozedur-procedure.profile.xml.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/de/Substance-mii-exa-biobank-substance-heparin.change.history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/de/Substance-mii-exa-biobank-substance-heparin.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/de/Substance-mii-exa-biobank-substance-heparin.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/de/Substance-mii-exa-biobank-substance-heparin.xml.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/ValueSet-mii-vs-biobank-biosafety-level-snomedct-testing.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/ValueSet-mii-vs-biobank-biosafety-level-snomedct.change.history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/de/ValueSet-mii-vs-biobank-biosafety-level-snomedct.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
@@ -735,6 +745,10 @@ WARNING: /workspace/output/en/Procedure-mii-exa-prozedur-procedure.change.histor
 WARNING: /workspace/output/en/Procedure-mii-exa-prozedur-procedure.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/Procedure-mii-exa-prozedur-procedure.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/Procedure-mii-exa-prozedur-procedure.xml.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/en/Specimen-mii-exa-biobank-specimen-core.change.history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/en/Specimen-mii-exa-biobank-specimen-core.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/en/Specimen-mii-exa-biobank-specimen-core.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/en/Specimen-mii-exa-biobank-specimen-core.xml.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/StructureDefinition-mii-ex-biobank-biosafety-level-definitions.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/StructureDefinition-mii-ex-biobank-biosafety-level-mappings.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/StructureDefinition-mii-ex-biobank-biosafety-level-testing.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
@@ -886,6 +900,10 @@ WARNING: /workspace/output/en/StructureDefinition-mii-pr-prozedur-procedure.html
 WARNING: /workspace/output/en/StructureDefinition-mii-pr-prozedur-procedure.profile.history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/StructureDefinition-mii-pr-prozedur-procedure.profile.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/StructureDefinition-mii-pr-prozedur-procedure.profile.xml.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/en/Substance-mii-exa-biobank-substance-heparin.change.history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/en/Substance-mii-exa-biobank-substance-heparin.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/en/Substance-mii-exa-biobank-substance-heparin.json.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
+WARNING: /workspace/output/en/Substance-mii-exa-biobank-substance-heparin.xml.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/ValueSet-mii-vs-biobank-biosafety-level-snomedct-testing.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/ValueSet-mii-vs-biobank-biosafety-level-snomedct.change.history.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
 WARNING: /workspace/output/en/ValueSet-mii-vs-biobank-biosafety-level-snomedct.html#/html/body: The event handler onload="document.body.style.opacity='1'" is not allowed: event handlers aren't, use data-fhir-action (see fhir-publisher-scripts.js) (this is not allowed on the HL7 ci-build)
@@ -1627,14 +1645,14 @@ INFORMATION: Encounter/mii-exa-fall-kontakt-unknown-status: Encounter.status: Re
 INFORMATION: ImplementationGuide.meta.profile[0]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareableimplementationguide to 3.0.0-ballot
 INFORMATION: ImplementationGuide.meta.profile[1]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishableimplementationguide to 3.0.0-ballot
 INFORMATION: ImplementationGuide.meta.profile[2]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-implementationguide to 3.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[16].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[17].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[16].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[17].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[18].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[19].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[20].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[21].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[22].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[23].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[22].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[23].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[24].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[25].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[26].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
@@ -1647,15 +1665,17 @@ INFORMATION: ImplementationGuide.definition.resource[32].profile[0]: Pinned the 
 INFORMATION: ImplementationGuide.definition.resource[33].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[34].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[35].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[36].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Todesursache to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[37].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[38].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[39].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[40].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[41].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[42].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[36].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[37].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-fall/StructureDefinition/KontaktGesundheitseinrichtung to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[38].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Todesursache to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[39].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[40].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[41].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Patient to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[42].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.definition.resource[43].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0-ballot
-INFORMATION: ImplementationGuide.definition.resource[80].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-person/StructureDefinition/AllergieUnvertraeglichkeit to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[44].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[45].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Procedure to 2027.0.0-ballot
+INFORMATION: ImplementationGuide.definition.resource[82].profile[0]: Pinned the version of https://www.medizininformatik-initiative.de/fhir/modul-person/StructureDefinition/AllergieUnvertraeglichkeit to 2027.0.0-ballot
 INFORMATION: ImplementationGuide.description: Unused 'de' translation 'Implementation Guide for the Core Dataset Base Modules Person, Diagnosis, Procedure, and Treatment Case' -> 'Implementierungsleitfaden für die Kerndatensatz Basismodule Person, Diagnose, Prozedur, und Fall'
 INFORMATION: ImplementationGuide/mii-ig-base: ImplementationGuide.language: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
 INFORMATION: ImplementationGuide/mii-ig-base: ImplementationGuide.language: Reference to trial-use ValueSet http://hl7.org/fhir/ValueSet/languages|4.0.1
@@ -1762,6 +1782,18 @@ WARNING: Procedure/mii-exa-prozedur-procedure-2: Procedure.meta.extension[0].ext
 INFORMATION: Procedure/mii-exa-prozedur-procedure-2: Procedure: 85562004 ('Hand structure') can be on either side, but no side is given - in the code, the body site, or a laterality
 
 
+== fsh-generated/resources/Specimen-mii-exa-biobank-specimen-core.json ==
+INFORMATION: Specimen/mii-exa-biobank-specimen-core: Specimen.processing[1]: This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore|2027.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
+WARNING: Specimen/mii-exa-biobank-specimen-core: Specimen.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
+WARNING: Specimen/mii-exa-biobank-specimen-core: Specimen.identifier[0].system: No definition could be found for URL value 'https://biobank.uk-musterstadt.de/fhir/sid/proben'
+INFORMATION: Specimen/mii-exa-biobank-specimen-core: Specimen.processing[0].extension[0].value.ofType(Range).low: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Specimen/mii-exa-biobank-specimen-core: Specimen.processing[0].extension[0].value.ofType(Range).high: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Specimen/mii-exa-biobank-specimen-core: Specimen.processing[1].extension[0].value.ofType(Range).low: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Specimen/mii-exa-biobank-specimen-core: Specimen.processing[1].extension[0].value.ofType(Range).high: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Specimen/mii-exa-biobank-specimen-core: Specimen.container[0].capacity: Reference to experimental CodeSystem http://unitsofmeasure.org|
+INFORMATION: Specimen/mii-exa-biobank-specimen-core: Specimen.container[0].specimenQuantity: Reference to experimental CodeSystem http://unitsofmeasure.org|
+
+
 == fsh-generated/resources/StructureDefinition-mii-ex-biobank-biosafety-level.json ==
 INFORMATION: StructureDefinition.meta.profile[0]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablestructuredefinition to 3.0.0-ballot
 INFORMATION: StructureDefinition.meta.profile[1]: Pinned the version of http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition to 3.0.0-ballot
@@ -1825,7 +1857,6 @@ INFORMATION: StructureDefinition/mii-ex-biobank-ebene: StructureDefinition.exten
 INFORMATION: StructureDefinition/mii-ex-biobank-ebene: StructureDefinition.extension[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-ex-biobank-ebene: StructureDefinition.meta.extension[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Resource: The resource StructureDefinition/mii-ex-biobank-ebene could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-WARNING: StructureDefinition.where(url = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/mii-ex-biobank-ebene'): The Implementation Guide contains no examples for this extension
 
 
 == fsh-generated/resources/StructureDefinition-mii-ex-biobank-einstellung-blutversorgung.json ==
@@ -1897,7 +1928,6 @@ INFORMATION: StructureDefinition/mii-ex-biobank-temperaturbedingungen: Structure
 INFORMATION: StructureDefinition/mii-ex-biobank-temperaturbedingungen: StructureDefinition.extension[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-ex-biobank-temperaturbedingungen: StructureDefinition.meta.extension[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Resource: The resource StructureDefinition/mii-ex-biobank-temperaturbedingungen could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-WARNING: StructureDefinition.where(url = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Temperaturbedingungen'): The Implementation Guide contains no examples for this extension
 
 
 == fsh-generated/resources/StructureDefinition-mii-ex-prozedur-durchfuehrungsabsicht.json ==
@@ -2879,7 +2909,6 @@ INFORMATION: StructureDefinition/mii-pr-biobank-specimen-core: StructureDefiniti
 INFORMATION: StructureDefinition/mii-pr-biobank-specimen-core: StructureDefinition.extension[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-biobank-specimen-core: StructureDefinition.meta.extension[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-biobank-specimen-core could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-WARNING: StructureDefinition.where(url = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/SpecimenCore'): The Implementation Guide contains no examples for this profile
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-biobank-substance-additiv.json ==
@@ -2950,7 +2979,6 @@ INFORMATION: StructureDefinition/mii-pr-biobank-substance-additiv: StructureDefi
 INFORMATION: StructureDefinition/mii-pr-biobank-substance-additiv: StructureDefinition.extension[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-biobank-substance-additiv: StructureDefinition.meta.extension[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-biobank-substance-additiv could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-WARNING: StructureDefinition.where(url = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/StructureDefinition/Substance'): The Implementation Guide contains no examples for this profile
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-diagnose-condition.json ==
@@ -5430,6 +5458,10 @@ INFORMATION: StructureDefinition/mii-pr-prozedur-procedure: StructureDefinition.
 INFORMATION: StructureDefinition/mii-pr-prozedur-procedure: StructureDefinition.extension[3]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: StructureDefinition/mii-pr-prozedur-procedure: StructureDefinition.meta.extension[0]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablestructuredefinition|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-prozedur-procedure could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/Substance-mii-exa-biobank-substance-heparin.json ==
+WARNING: Substance/mii-exa-biobank-substance-heparin: Substance.meta.extension[0].extension[2].value.ofType(uri): No definition could be found for URL value 'https://www.medizininformatik-initiative.de/fhir/modul-base'
 
 
 == fsh-generated/resources/ValueSet-mii-vs-biobank-biosafety-level-snomedct.json ==

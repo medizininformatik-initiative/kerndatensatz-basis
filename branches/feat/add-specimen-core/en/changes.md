@@ -66,7 +66,7 @@ Changes from the ballot reconciliation of `2027.0.0-ballot`. From this version o
 
 #### Biobank Module
 
-* **Added:** [MII PR Biobank Specimen Bioprobe Core](StructureDefinition-mii-pr-biobank-specimen-core.md) — moved from the Biobank module to Basis, together with [MII PR Biobank Substance Additiv](StructureDefinition-mii-pr-biobank-substance-additiv.md) and the extensions, value sets and code system they use. Other modules can now derive Specimen profiles without depending on the Biobank package. The profile URLs are unchanged.
+* **Added:** [MII PR Biobank Specimen Bioprobe Core](StructureDefinition-mii-pr-biobank-specimen-core.md) — moved from the Biobank module to Basis, together with [MII PR Biobank Substance Additiv](StructureDefinition-mii-pr-biobank-substance-additiv.md) and the extensions, value sets and code system they use. Other modules can now derive Specimen profiles without depending on the Biobank package. The profile URLs are unchanged. The extension `mii-ex-biobank-infektiositaetsstatus` from the Biobank ballot is now called [MII EX Biobank Biosafety-Level](StructureDefinition-mii-ex-biobank-biosafety-level.md) and has a new URL.
 * **Changed:** [MII PR Biobank Specimen Bioprobe Core](StructureDefinition-mii-pr-biobank-specimen-core.md) — the ICD-O-3 slice of `collection.bodySite` is bound to the topography value set from the BfArM package `bfarm.terminologien.icdo3` instead of the value set of the Oncology module.
 
 #### Terminology Updates

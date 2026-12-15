@@ -14,6 +14,7 @@
 **Usages:**
 
 * Refer to this Profil: [MII PR Biobank Specimen Bioprobe Core](StructureDefinition-mii-pr-biobank-specimen-core.md)
+* Examples for this Profil: [Substance/mii-exa-biobank-substance-heparin](Substance-mii-exa-biobank-substance-heparin.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.base|current/StructureDefinition/StructureDefinition-mii-pr-biobank-substance-additiv.json)
 

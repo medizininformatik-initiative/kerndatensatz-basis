@@ -66,7 +66,7 @@ Diese Seite dokumentiert die Änderungen und Updates über Versionen des MII-Imp
 
 #### Modul Biobank
 
-* **Added:** [MII PR Biobank Specimen Bioprobe Core](StructureDefinition-mii-pr-biobank-specimen-core.md) — aus dem Modul Biobank nach Basis verschoben, zusammen mit [MII PR Biobank Substance Additiv](StructureDefinition-mii-pr-biobank-substance-additiv.md) und den verwendeten Extensions, ValueSets und dem CodeSystem. Andere Module können Specimen-Profile damit ableiten, ohne vom Biobank-Package abzuhängen. Die URLs der Profile bleiben unverändert.
+* **Added:** [MII PR Biobank Specimen Bioprobe Core](StructureDefinition-mii-pr-biobank-specimen-core.md) — aus dem Modul Biobank nach Basis verschoben, zusammen mit [MII PR Biobank Substance Additiv](StructureDefinition-mii-pr-biobank-substance-additiv.md) und den verwendeten Extensions, ValueSets und dem CodeSystem. Andere Module können Specimen-Profile damit ableiten, ohne vom Biobank-Package abzuhängen. Die URLs der Profile bleiben unverändert. Die Extension `mii-ex-biobank-infektiositaetsstatus` aus der Biobank-Ballotversion heißt jetzt [MII EX Biobank Biosafety-Level](StructureDefinition-mii-ex-biobank-biosafety-level.md) und hat eine neue URL.
 * **Changed:** [MII PR Biobank Specimen Bioprobe Core](StructureDefinition-mii-pr-biobank-specimen-core.md) — der ICD-O-3-Slice von `collection.bodySite` ist an das Topographie-ValueSet aus dem BfArM-Package `bfarm.terminologien.icdo3` gebunden statt an das ValueSet des Moduls Onkologie.
 
 #### Terminologie-Updates
