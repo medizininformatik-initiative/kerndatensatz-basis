@@ -217,6 +217,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-ex-bioba
     }]
   },
   "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-14",
   "publisher" : "Medical Informatics Initiative (MII)",
   "contact" : [{

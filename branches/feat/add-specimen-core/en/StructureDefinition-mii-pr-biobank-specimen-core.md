@@ -203,6 +203,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-biobank-sp
     }]
   },
   "status" : "active",
+  "experimental" : false,
   "date" : "2026-12-14",
   "publisher" : "Medical Informatics Initiative (MII)",
   "contact" : [{

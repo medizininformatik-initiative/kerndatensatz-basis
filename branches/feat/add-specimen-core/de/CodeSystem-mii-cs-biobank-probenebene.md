@@ -227,7 +227,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   {
     "code" : "ALIQUOT",
     "display" : "Aliquot",
-    "definition" : "Eine Probe, von der identische Geschwisterproben existieren können, die derselben Aliquotgruppe angehören. "
+    "definition" : "Eine Probe, von der identische Geschwisterproben existieren können, die derselben Aliquotgruppe angehören."
   }]
 }
 
