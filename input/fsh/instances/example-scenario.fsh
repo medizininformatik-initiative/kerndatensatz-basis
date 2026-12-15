@@ -51,6 +51,8 @@ Description: "Patient: with insurance identifier, name and address"
 * address.state = "DE-BE"
 * address.postalCode = "10178"
 * address.country = "DE"
+* address.country.extension[0].url = "http://hl7.org/fhir/StructureDefinition/iso21090-codedString"
+* address.country.extension[0].valueCoding = urn:iso:std:iso:3166#DE "Germany"
 // * managingOrganization = Reference(Organization/Charite-Universitaetsmedizin-Berlin)
 
 /*
@@ -290,6 +292,25 @@ Description: "Condition: Acute appendicitis diagnosis as admission diagnosis"
 * encounter = Reference(mii-exa-fall-kontakt-gesundheitseinrichtung-2)
 * onsetDateTime = "2020-01-08T04:00:00+01:00"
 * recordedDate = "2020-01-08T09:00:00+01:00"
+
+// Diagnosis 1b: Surgical site infection after appendectomy (cause given with condition-dueTo)
+Instance: mii-exa-diagnose-wundinfektion-ursache
+InstanceOf: MII_PR_Diagnose_Condition
+Usage: #example
+Title: "MII EXA Diagnose Condition Wundinfektion mit Ursache"
+Description: "Condition: Surgical site infection coded with SNOMED CT only; extension:Ursache (condition-dueTo) references the appendectomy as its cause"
+* insert TestDataLabel
+* insert CRMIPackageSource
+* insert MetaProfile(https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose)
+* extension[Ursache].valueReference = Reference(mii-exa-prozedur-procedure)
+* clinicalStatus = $condition-clinical#resolved
+* verificationStatus = $condition-ver-status#confirmed
+* code.coding[sct] = $sct-no-ver#433202001 "Surgical site infection"
+* code.text = "Postoperative Wundinfektion"
+* subject = Reference(mii-exa-person-patient-1)
+* encounter = Reference(mii-exa-fall-kontakt-gesundheitseinrichtung-2)
+* onsetDateTime = "2020-01-11"
+* recordedDate = "2020-01-11T10:00:00+01:00"
 
 // Diagnosis 2: Elbow Contusion
 Instance: mii-exa-diagnose-condition-elbow-contusion

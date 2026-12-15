@@ -21,6 +21,11 @@ The MII Fall module distinguishes three levels of encounters using `Encounter.ty
 
 These levels are linked using `Encounter.partOf` to create a hierarchical structure.
 
+**Form of the `partOf` reference:** A Versorgungsstellenkontakt **SHOULD** reference its Abteilungskontakt with a literal reference (`partOf.reference`), because the department contact is normally available in the same data set. An Abteilungskontakt **SHOULD** reference its Einrichtungskontakt with `partOf.reference` as well; if the facility contact is not available as a resource, it **MAY** reference it only by a logical reference (`partOf.identifier`, the Aufnahmenummer). Data consumers **SHOULD** resolve both forms ([#43](https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/43)).
+
+<a id="encounter-partof-across-patients"></a>
+**`partOf` across patients:** Within the contact hierarchy, `Encounter.partOf` references an Encounter of the same patient. As the only exception, a newborn's Einrichtungskontakt **MAY** reference the mother's delivery Einrichtungskontakt (see [Mother and Newborn](StructureDefinition-mii-pr-person-patient.html#mother-and-newborn)). Such a reference to an Encounter with a different `Encounter.subject` only expresses the maternity association: hierarchy traversal **SHALL** stop at an Encounter whose `partOf` target has a different `subject`.
+
 **Example Encounter Hierarchy:**
 
 The following diagram illustrates how different encounter levels are linked together using `partOf` references, along with optional connections to EpisodeOfCare and Account resources:
@@ -54,6 +59,7 @@ graph BT
 
   A1E -->|partOf| E0
   A2E -->|partOf| E0
+  A2E -->|account| A1
 
   %% CARE UNIT LEVEL
   VS1["`**Encounter VS1**
@@ -79,7 +85,12 @@ graph BT
   VS3 -->|partOf| A2E
   VS4 -->|partOf| A2E
   VS5 -->|partOf| A2E
+  VS5 -->|account| A1
 </code></pre>
+
+**Account linkage:** The `account` references shown for selected Encounters illustrate how Encounters at each level of the hierarchy can be linked to the same Account, thereby assigning multiple Encounters to a shared billing context. To keep the diagram readable, Account references are shown only for selected Encounters; the other Encounters in the hierarchy can reference the same Account in the same way. For implementation guidance, including the recommended use of the logical reference `Encounter.account.identifier`, see [Best Practice - Aufnahmenummer vs. Fallnummer](#best-practice-aufnahmenummer-vs-fallnummer).
+
+**Several facility encounters per Account:** An Account can also be referenced by several facility encounters (Einrichtungskontakte), for example when separate pre-inpatient, inpatient and post-inpatient facility encounters are billed as one case, or when readmissions are merged into one DRG case (Fallzusammenführung). The relationship is n:1 from Encounter to Account: each Encounter references the Account in `Encounter.account`; the Account does not reference its Encounters.
 
 In this example:
 - **E0** represents the overall facility contact (Einrichtungskontakt) for the hospital stay
@@ -87,7 +98,7 @@ In this example:
 - **A2E** is the department contact (Abteilungskontakt) for General Surgery (Allgemeinchirurgie)
 - **VS1-VS5** are care unit contacts (Versorgungsstellenkontakte) for specific locations: Emergency treatment room 3, Radiology CT, OR 4 (laparoscopic appendectomy), PACU, and Surgical Ward C3
 - The hierarchy is established through `partOf` references pointing upward from care units to departments to facility
-- **EP1** (EpisodeOfCare) and **A1** (Account) are shown for completeness but are not currently part of the MII Kerndatensatz specification. Note that for simplicity, only E0 is shown referencing these resources, but in practice any encounter in the hierarchy can reference the EpisodeOfCare and Account it belongs to.
+- **EP1** (EpisodeOfCare) and **A1** (Account) are shown for completeness but are not currently part of the MII Kerndatensatz specification. Selected Encounters at each hierarchy level are shown referencing A1 to illustrate their shared billing context; E0 additionally references EP1.
 
 #### Representation of Encounter Types in FHIR
 
@@ -113,8 +124,6 @@ In this example:
 </style>
 
 ##### Primary Encounters
-
-Based on the [FHIR DE Basisprofile guidance](https://ig.fhir.de/basisprofile-de/1.4.0/Ressourcen-AmbulanterStationaererFall.html):
 
 <table class="encounter-type-table">
 <thead>
@@ -203,6 +212,15 @@ Based on the [FHIR DE Basisprofile guidance](https://ig.fhir.de/basisprofile-de/
 </tbody>
 </table>
 
+*External source: The mapping of primary encounter types to HL7 V2 and FHIR in this table was adopted from the [German FHIR Base Profiles 1.6.0 – Ambulatory/inpatient case/contact](https://ig.fhir.de/basisprofile-de/1.6.0/ig-markdown-Ressourcen-AmbulanterStationaererFall.html).*
+
+**Partial inpatient encounters: `IMP` or `SS`.** Partial inpatient (teilstationär) treatment covers different settings, so both classes are allowed:
+
+- `IMP` (inpatient encounter) when the patient is allocated a bed for the treatment, e.g. in a night clinic where the patient stays overnight;
+- `SS` (short stay) when the patient is treated without a bed allocation and does not stay overnight, typically in a day clinic.
+
+Whether an encounter is partial inpatient is expressed by `Encounter.type` (`teilstationaer`, `tagesklinik` or `nachtklinik`) and the admission reason `03`, not by `Encounter.class`. Data consumers SHOULD therefore evaluate these elements instead of relying on `Encounter.class` alone.
+
 ##### Secondary Encounters During Inpatient Stay
 
 <table class="encounter-type-table">
@@ -232,6 +250,18 @@ Based on the [FHIR DE Basisprofile guidance](https://ig.fhir.de/basisprofile-de/
 </tbody>
 </table>
 
+*External source: The mapping of secondary encounters to HL7 V2 and FHIR in this table was adopted from the [German FHIR Base Profiles 1.6.0 – Ambulatory/inpatient case/contact](https://ig.fhir.de/basisprofile-de/1.6.0/ig-markdown-Ressourcen-AmbulanterStationaererFall.html).*
+
+##### Outpatient Encounter Hierarchy
+
+Outpatient encounters **SHOULD** also use all three encounter hierarchy levels—facility contact (Einrichtungskontakt), department contact (Abteilungskontakt), and care unit contact (Versorgungsstellenkontakt)—represented by separate Encounter resources and linked using `Encounter.partOf`.
+
+If the organizational units involved are known, they **SHOULD** be represented by the corresponding Encounter resources. If this information is unavailable, the Encounter resources for the hierarchy levels **SHOULD** still be created. An outpatient department (Ambulanz) **MAY** be represented at the facility, department, and care unit levels simultaneously and can therefore occur at all three encounter hierarchy levels.
+
+A finished outpatient encounter (`Encounter.class` = `AMB`) **SHOULD** give `Encounter.period.start` (warning invariant `mii-enc-8`, taken from `ISiK-enc-1`).
+
+If actual patient tracking data are unavailable, timestamps **SHOULD NOT** be fabricated, and `Encounter.period.start` and `Encounter.period.end` **SHOULD NOT** be set to the same value merely to provide an end timestamp. If the end timestamp is unavailable, the Data Absent Reason extension on `Encounter.period.end` **SHOULD** be set with `valueCode = unsupported`. At the same time, `Encounter.status` **SHOULD** be set to `finished`.
+
 #### Encounter Diagnosis
 
 The `Encounter.diagnosis` element establishes the relationship between encounters and diagnoses/procedures, specifying their role within the encounter context.
@@ -253,11 +283,13 @@ The `Encounter.diagnosis` element establishes the relationship between encounter
 <p><strong>Example:</strong> If a Condition serves as both a Diagnosetyp and a Diagnosesubtyp (or additional roles such as CC/CM), create separate <code>Encounter.diagnosis</code> references for each role, all pointing to the same Condition resource. A single Condition can be referenced multiple times with different <code>use</code> values.</p>
 
 <p><strong>Note on CC/CM Classification:</strong> If you want to classify a diagnosis as CC (Complication or Comorbidity) or CM (Comorbidity), this is typically billing-related information and <strong>SHOULD</strong> be placed in the Account resource rather than in <code>Encounter.diagnosis</code>. The Account resource is the appropriate location for billing case context and DRG-relevant classifications.</p>
+
+<p><strong>Note on DRG Diagnoses:</strong> The same applies to the DRG main and secondary diagnosis (<code>principle-DRG</code>, <code>secondary-DRG</code>) and to <code>hospital-main-diagnosis</code> from <code>http://fhir.de/CodeSystem/KontaktDiagnoseProzedur</code>. Because the binding of <code>Encounter.diagnosis.use</code> is extensible, such a coding is technically allowed, but these roles describe the billing case rather than a single encounter. They <strong>SHOULD</strong> therefore be given on the Account using the extension <code>http://fhir.de/StructureDefinition/ExtensionAbrechnungsDiagnoseProzedur</code> (ValueSet <code>http://fhir.de/ValueSet/AbrechnungsDiagnoseProzedur</code>), as in the ISiK Abrechnungsfall profile (see <a href="#best-practice-aufnahmenummer-vs-fallnummer">Best Practice - Aufnahmenummer vs. Fallnummer</a>). For the same reason, the code <code>billing</code> from <code>http://terminology.hl7.org/CodeSystem/diagnosis-role</code> <strong>SHOULD NOT</strong> be used in <code>Encounter.diagnosis.use</code>, although <code>mii-vs-fall-diagnosis-use</code> contains it; ISiK 6.0.0 forbids it (<code>ISiK-enc-8</code>).</p>
 </div>
 
 #### Encounter Location
 
-- Location details (room, bed, ward) can be specified using `Encounter.location`.
+- Location details (room, bed space, ward) can be specified using `Encounter.location`.
 - The physical type **SHOULD** use the MII-specific ValueSet for location physical types.
 - Location details are primarily relevant for Versorgungsstellenkontakt (care unit contacts).
 
@@ -268,12 +300,23 @@ The `Encounter.diagnosis` element establishes the relationship between encounter
 | Slice | physicalType | status | Cardinality |
 |---|---|---|---|
 | `Zimmer` (Room) | `ro` | `active` | 0..1 |
-| `Bett` (Bed) | `bd` | `active` | 0..1 |
+| `Bettenstellplatz` (Bed space) | `bd` | `active` | 0..1 |
 | `Station` (Ward) | `wa` | `active` | 0..1 |
 
-Each slice constrains `status = active` with cardinality 0..1. A conformant implementation SHALL NOT populate more than one active room, one active bed, or one active ward simultaneously within a single encounter.
+The slice `Bettenstellplatz` (bed space) describes the location where the patient's bed stands, as a Location with physical type `bd`. It does not describe the bed as a device. Up to version 2027.0.0-ballot the slice was named `Bett`.
+
+Each slice constrains `status = active` with cardinality 0..1. A conformant implementation SHALL NOT populate more than one active room, one active bed space, or one active ward simultaneously within a single encounter.
 
 Because the slicing is **open**, implementations MAY include additional `Encounter.location` entries beyond these three named slices. To record movement history during an encounter (e.g., previous wards, rooms, or beds the patient passed through), implementations SHOULD use `status = completed` for those entries. This keeps the historical record separate from the active-location slices without conflicting with them.
+
+**Ward as Location or Organization**
+
+A ward (Station) has a physical and an organizational aspect, which FHIR and [ISiK Kontakt Gesundheitseinrichtung 6.0.0](https://gemspec.gematik.de/ig/fhir/isik/basis/6.0.0/StructureDefinition-ISiKKontaktGesundheitseinrichtung.html) represent separately:
+
+- **As a Location:** `Encounter.location:Station` (`physicalType = wa`, `status = active`) references the ward as the physical place where the patient currently stays. ISiK uses the same slice and additionally requires `location.identifier` and `location.display`; implementers SHOULD populate both to stay compatible with ISiK.
+- **As an Organization:** `Encounter.serviceProvider` references the Organization responsible for the encounter. For care unit contacts (Versorgungsstellenkontakte) this can be the ward as an organizational unit, identified by its organizational unit ID as in the ISiK Organisation profile, whose identifier `OrganisationseinheitenID` explicitly covers departments and wards.
+
+Both representations MAY be used together. Data consumers SHOULD NOT assume that ward information is always given in only one of these elements.
 
 #### Planned Encounters
 
@@ -283,9 +326,20 @@ Planned encounters are represented with `Encounter.status = planned` and **SHOUL
 
 #### Admission and Discharge
 
-- **Admission source** (Aufnahmeanlass) is mandatory when hospitalization data is provided and uses codes from § 301 SGB V.
+- **Admission source** (Aufnahmeanlass) is optional (0..1, Must Support) and uses codes from § 301 SGB V. It is often not available in the HL7 v2 feed, so `hospitalization`, e.g. with `dischargeDisposition`, can be provided without it ([#53](https://github.com/medizininformatik-initiative/kerndatensatz-basis/issues/53)).
 - **Admission reason** (Aufnahmegrund) with four-part structure (erste und zweite Stelle, dritte Stelle, vierte Stelle) according to § 301 SGB V.
 - **Discharge disposition** with Entlassungsgrund extension provides detailed discharge/transfer reasons.
+
+#### Differences to ISiK 6.0.0
+
+The following cardinalities and constraints deliberately differ from [ISiK Kontakt Gesundheitseinrichtung 6.0.0](https://gemspec.gematik.de/ig/fhir/isik/basis/6.0.0/StructureDefinition-ISiKKontaktGesundheitseinrichtung.html), for backwards compatibility with earlier MII versions ([HDB-1016](https://hl7germany.atlassian.net/browse/HDB-1016)):
+
+| Element | MII | ISiK 6.0.0 | Reason |
+|---|---|---|---|
+| `Encounter.type:Kontaktebene` | 0..1 | 1..1, fixed to `abteilungskontakt` | MII represents all three contact levels; ISiK only the department contact |
+| `Encounter.diagnosis.use.coding:Diagnosetyp` | 0..1 | 1..1 | not tightened for backwards compatibility |
+| Start time of finished outpatient encounters (`AMB`) | `mii-enc-8`, warning | `ISiK-enc-1`, error | added in 2027.0.0; a warning, so that existing instances stay valid |
+| `Encounter.diagnosis.use` = `billing` | allowed by the ValueSet, **SHOULD NOT** be used | forbidden (`ISiK-enc-8`, error) | ValueSet unchanged for backwards compatibility; billing roles belong to the Account |
 
 #### Encounter Identification
 
@@ -304,7 +358,7 @@ In most cases, the "Fallnummer" is a unique identifier for the billing case (Acc
 Previously, it was recommended that the Aufnahmenummer (admission number) should be provided across all Encounter resources regardless of contact level and type. However, this recommendation did not clearly distinguish between Aufnahmenummer and Fallnummer.
 
 <div style="background-color: #E8F4F8; border-left: 5px solid #5C8DB3; padding: 15px; margin: 10px 0;">
-<h5 style="color: #406A99; margin-top: 0;">Best Practice - Aufnahmenummer vs. Fallnummer</h5>
+<h5 id="best-practice-aufnahmenummer-vs-fallnummer" style="color: #406A99; margin-top: 0;">Best Practice - Aufnahmenummer vs. Fallnummer</h5>
 
 <p><em>Note: This guidance is based on the <a href="https://simplifier.net/packages/de.gematik.isik/5.1.0/files/3020028" target="_blank">ISiK specification</a>.</em></p>
 

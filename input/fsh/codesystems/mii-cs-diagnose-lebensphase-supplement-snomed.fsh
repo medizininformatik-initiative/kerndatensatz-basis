@@ -8,8 +8,9 @@ Description: "CodeSystem Supplement mit Definitionen zu den SNOMED-Konzepten fü
 * ^content = #supplement
 * insert PR_CS_VS_Version
 * insert LicenseCodeableCCBY40
+* insert CRMIShareableCodeSystem
 * insert CRMIPublishableCodeSystem
-* insert CRMIKnowledgeCapabilitiesCodeSystemPublishable
+* insert CRMIKnowledgeCapabilitiesCodeSystem
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
 * insert CRMIResourceEffectivePeriod
@@ -21,12 +22,6 @@ Description: "CodeSystem Supplement mit Definitionen zu den SNOMED-Konzepten fü
 * ^purpose = "Provide German language descriptions for SNOMED CT concepts related to life phases used in the MII Diagnosis module."
 * insert Publisher
 * ^copyright = "This material includes SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International. All rights reserved. SNOMED CT®, was originally created by The College of American Pathologists. SNOMED and SNOMED CT are registered trademarks of SNOMED International. Implementers of these artefacts must have the appropriate SNOMED CT Affiliate license."
-/*
-CRMI ShareableCodeSystem requires CodeSystem.caseSensitive (1..1), but IG publisher QA says:
-CodeSystems SHOULD NOT have a stated value for the caseSensitive element when they are a supplement
-* insert CRMIShareableCodeSystem
-* ^caseSensitive = true
-*/
 * ^supplements = "http://snomed.info/sct"
 * ^property[0].code = #comment
 * ^property[0].uri = "http://hl7.org/fhir/concept-properties#comment"

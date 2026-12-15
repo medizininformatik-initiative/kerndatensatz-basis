@@ -57,6 +57,11 @@
           "valid": true
         },
         {
+          "source": "valid/diagnose-valid-ursache-procedure.json",
+          "description": "Valid: SNOMED CT-coded Condition with extension:Ursache (condition-dueTo) referencing a Procedure (#106)",
+          "valid": true
+        },
+        {
           "source": "invalid/diagnose-invalid-missing-code.json",
           "description": "Invalid: Condition.code is absent (violates code 1..)",
           "valid": false,
@@ -66,7 +71,7 @@
               {
                 "severity": "error",
                 "details": {
-                  "text": "Condition.code: minimum required = 1, but only found 0 (from https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose|2027.0.0-ballot.rc1)"
+                  "text": "Condition.code: minimum required = 1, but only found 0 (from https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose|2027.0.0)"
                 }
               }
             ]
@@ -82,7 +87,7 @@
               {
                 "severity": "error",
                 "details": {
-                  "text": "Condition.recordedDate: minimum required = 1, but only found 0 (from https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose|2027.0.0-ballot.rc1)"
+                  "text": "Condition.recordedDate: minimum required = 1, but only found 0 (from https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/StructureDefinition/Diagnose|2027.0.0)"
                 }
               }
             ]
@@ -135,7 +140,7 @@
               {
                 "severity": "error",
                 "details": {
-                  "text": "Patient.identifier:PseudonymisierterIdentifier.type.coding:mr: max allowed = 1, but found 2 (from https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert|2027.0.0-ballot.rc1)"
+                  "text": "Patient.identifier:PseudonymisierterIdentifier.type.coding:mr: max allowed = 1, but found 2 (from https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/PatientPseudonymisiert|2027.0.0)"
                 }
               }
             ]
@@ -231,6 +236,16 @@
               }
             ]
           }
+        },
+        {
+          "source": "valid/kontakt-valid-finished-outpatient.json",
+          "description": "Valid finished outpatient encounter (class=AMB) with period.start (mii-enc-8 satisfied)",
+          "valid": true
+        },
+        {
+          "source": "valid/kontakt-valid-mii-enc-8-warning.json",
+          "description": "Still valid: finished outpatient encounter (class=AMB) without period.start only triggers the warning mii-enc-8, not an error",
+          "valid": true
         }
       ]
     }
@@ -296,7 +311,7 @@
               {
                 "severity": "error",
                 "details": {
-                  "text": "Observation.effective[x]: minimum required = 1, but only found 0 (from https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus|2027.0.0-ballot.rc1)"
+                  "text": "Observation.effective[x]: minimum required = 1, but only found 0 (from https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Vitalstatus|2027.0.0)"
                 }
               }
             ]
@@ -322,7 +337,7 @@
               {
                 "severity": "error",
                 "details": {
-                  "text": "Condition.code: minimum required = 1, but only found 0 (from https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Todesursache|2027.0.0-ballot.rc1)"
+                  "text": "Condition.code: minimum required = 1, but only found 0 (from https://www.medizininformatik-initiative.de/fhir/core/modul-person/StructureDefinition/Todesursache|2027.0.0)"
                 }
               }
             ]

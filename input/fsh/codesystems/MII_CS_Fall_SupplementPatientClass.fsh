@@ -9,16 +9,11 @@ Description: "CodeSystem Supplement für v2-0004"
 * ^experimental = false
 * ^date = "2026-09-01"
 * ^purpose = "Provide German language designations for PatientClass codes used in the MII Treatment Case module."
-/*
-CRMI ShareableCodeSystem requires CodeSystem.caseSensitive (1..1), but IG publisher QA says:
-CodeSystems SHOULD NOT have a stated value for the caseSensitive element when they are a supplement
-* insert CRMIShareableCodeSystem
-* ^caseSensitive = true
-*/
 * insert Publisher
 * insert LicenseCodeableCCBY40
+* insert CRMIShareableCodeSystem
 * insert CRMIPublishableCodeSystem
-* insert CRMIKnowledgeCapabilitiesCodeSystemPublishable
+* insert CRMIKnowledgeCapabilitiesCodeSystem
 * insert CRMIVersionPolicyStrict
 * insert CRMIPackageSourceDefinitionalResource
 * insert CRMIApprovalDate(2024-03-07)

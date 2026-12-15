@@ -31,7 +31,8 @@ Description: "Dieses Profil beschreibt eine Diagnose der Medizininformatik Initi
 * meta.profile MS
 * extension contains 
     $condition-related named ReferenzPrimaerdiagnose 0..1 MS and
-    $condition-assertedDate named Feststellungsdatum 0..1 MS
+    $condition-assertedDate named Feststellungsdatum 0..1 MS and
+    $condition-dueTo named Ursache 0..*
 * extension[Feststellungsdatum] ^short = "Feststellungsdatum"
 * insert Translation(extension[Feststellungsdatum] ^short, de-DE, Feststellungsdatum)
 * insert Translation(extension[Feststellungsdatum] ^short, en-US, Asserted date)
@@ -40,8 +41,20 @@ Description: "Dieses Profil beschreibt eine Diagnose der Medizininformatik Initi
 * insert Translation(extension[Feststellungsdatum] ^definition, en-US, Date the condition was first asserted)
 * extension[Feststellungsdatum].url MS
 * extension[Feststellungsdatum].valueDateTime MS
+* extension[ReferenzPrimaerdiagnose] ^short = "Referenz auf Primärdiagnose"
+* insert Translation(extension[ReferenzPrimaerdiagnose] ^short, de-DE, Referenz auf Primärdiagnose)
+* insert Translation(extension[ReferenzPrimaerdiagnose] ^short, en-US, Reference to primary diagnosis)
+* extension[ReferenzPrimaerdiagnose] ^definition = "Referenz einer Sekundärdiagnose, z. B. eines Stern- oder Ausrufezeichen-Codes im ICD-10-GM-Kreuz-Stern-System, auf die zugehörige Primärdiagnose mit Kreuz-Code."
+* insert Translation(extension[ReferenzPrimaerdiagnose] ^definition, de-DE, Referenz einer Sekundärdiagnose\, z. B. eines Stern- oder Ausrufezeichen-Codes im ICD-10-GM-Kreuz-Stern-System\, auf die zugehörige Primärdiagnose mit Kreuz-Code.)
+* insert Translation(extension[ReferenzPrimaerdiagnose] ^definition, en-US, Reference from a secondary diagnosis\, e.g. an asterisk or exclamation mark code in the ICD-10-GM dagger-asterisk system\, to the associated primary diagnosis with the dagger code.)
 * extension[ReferenzPrimaerdiagnose].url MS
 * extension[ReferenzPrimaerdiagnose].valueReference MS
+* extension[Ursache] ^short = "Ursache der Diagnose"
+* insert Translation(extension[Ursache] ^short, de-DE, Ursache der Diagnose)
+* insert Translation(extension[Ursache] ^short, en-US, Cause of the condition)
+* extension[Ursache] ^definition = "Bekannte Ursache der Diagnose, z. B. eine Condition, Procedure oder Medikation, die nicht über das ICD-10-GM-Kreuz-Stern-System ausgedrückt wird. Für Kreuz-Stern-Paare wird nur ReferenzPrimaerdiagnose verwendet."
+* insert Translation(extension[Ursache] ^definition, de-DE, Bekannte Ursache der Diagnose\, z. B. eine Condition\, Procedure oder Medikation\, die nicht über das ICD-10-GM-Kreuz-Stern-System ausgedrückt wird. Für Kreuz-Stern-Paare wird nur ReferenzPrimaerdiagnose verwendet.)
+* insert Translation(extension[Ursache] ^definition, en-US, Known cause of the condition\, e.g. a Condition\, Procedure or medication\, that is not expressed by the ICD-10-GM dagger-asterisk system. Dagger-asterisk pairs use ReferenzPrimaerdiagnose only.)
 * clinicalStatus MS
 * clinicalStatus ^short = "Klinischer Status"
 * insert Translation(clinicalStatus ^short, de-DE, Klinischer Status)
@@ -161,44 +174,48 @@ Description: "Dieses Profil beschreibt eine Diagnose der Medizininformatik Initi
 * insert Translation(encounter ^definition, de-DE, Kontakt\, während dem die Diagnose erstellt wurde oder mit dem die Diagnose in Zusammenhang steht.)
 * insert Translation(encounter ^definition, en-US, The Encounter during which this Condition was created or to which the creation of this record is tightly associated.)
 * encounter.reference MS
-* onset[x] only dateTime or Period or Age
+* onset[x] only dateTime or Period or Age or Range
 * onset[x] MS
 * onset[x] ^short = "Beginn"
 * insert Translation(onset[x] ^short, de-DE, Beginn)
 * insert Translation(onset[x] ^short, en-US, Onset)
-* onset[x] ^definition = "Geschätztes oder tatsächliches Datum oder Zeitraum, an dem die Erkrankung begonnen hat, nach Meinung des Klinikers."
-* insert Translation(onset[x] ^definition, de-DE, Geschätztes oder tatsächliches Datum oder Zeitraum\, an dem die Erkrankung begonnen hat\, nach Meinung des Klinikers.)
-* insert Translation(onset[x] ^definition, en-US, Estimated or actual date or date-time the condition began\, in the opinion of the clinician.)
-* onsetPeriod MS
-* onsetPeriod ^short = "Beginn Zeitraum"
-* onsetPeriod ^definition = "Der Zeitraum, in dem die Erkrankung begonnen hat, nach Meinung des Klinikers."
-* onsetPeriod.start MS
-* onsetPeriod.start.extension contains ExtensionLebensphase named lebensphase-von 0..1 MS
-* onsetPeriod.start.extension[lebensphase-von].url MS
-* onsetPeriod.start.extension[lebensphase-von].valueCodeableConcept MS
-* onsetPeriod.start.extension[lebensphase-von].valueCodeableConcept.coding MS
-* onsetPeriod.start.extension[lebensphase-von].valueCodeableConcept.coding.system MS
-* onsetPeriod.start.extension[lebensphase-von].valueCodeableConcept.coding.code MS
-* onsetPeriod.end MS
-* onsetPeriod.end.extension contains ExtensionLebensphase named lebensphase-bis 0..1 MS
-* onsetPeriod.end.extension[lebensphase-bis].url MS
-* onsetPeriod.end.extension[lebensphase-bis].valueCodeableConcept MS
-* onsetPeriod.end.extension[lebensphase-bis].valueCodeableConcept.coding MS
-* onsetPeriod.end.extension[lebensphase-bis].valueCodeableConcept.coding.system MS
-* onsetPeriod.end.extension[lebensphase-bis].valueCodeableConcept.coding.code MS
+* onset[x] ^definition = "Geschätztes oder tatsächliches Datum oder Alter, an dem die Erkrankung begonnen hat."
+* insert Translation(onset[x] ^definition, de-DE, Geschätztes oder tatsächliches Datum oder Alter\, an dem die Erkrankung begonnen hat.)
+* insert Translation(onset[x] ^definition, en-US, Estimated or actual date\, date-time\, or age when the condition began.)
 * onsetDateTime MS
 * onsetDateTime ^short = "Beginn Datum"
 * onsetDateTime ^definition = "Das Datum, an dem die Erkrankung begonnen hat, nach Meinung des Klinikers."
 * onsetAge MS 
 * onsetAge ^short = "Erkrankungsbeginn als Alter"
-* onsetAge.extension contains ExtensionLebensphase named Lebensphase-Beginn 0..1
-* onsetAge.extension[Lebensphase-Beginn] ^short = "Lebensphase des Erkrankungsbeginns"
-* onsetAge.extension[Lebensphase-Beginn] ^comment = "Alternative Angabe, wenn genauere Eingrenzungen des Zeitraums nicht möglich sind, insbesondere im Kontext anamnestischer Diagnosen"
-* onsetAge.extension[Lebensphase-Beginn].url MS
-* onsetAge.extension[Lebensphase-Beginn].valueCodeableConcept MS
-* onsetAge.extension[Lebensphase-Beginn].valueCodeableConcept.coding MS
-* onsetAge.extension[Lebensphase-Beginn].valueCodeableConcept.coding.system MS
-* onsetAge.extension[Lebensphase-Beginn].valueCodeableConcept.coding.code MS
+* onsetRange MS
+* onsetRange ^short = "Erkrankungsbeginn als Altersbereich"
+* onsetRange.extension contains ExtensionLebensphase named Lebensphase-Beginn 0..1
+* onsetRange.extension[Lebensphase-Beginn] ^short = "Lebensphase des Erkrankungsbeginns"
+* onsetRange.extension[Lebensphase-Beginn] ^comment = "Alternative Angabe, wenn genauere Eingrenzungen des Zeitraums nicht möglich sind, insbesondere im Kontext anamnestischer Diagnosen"
+* onsetRange.extension[Lebensphase-Beginn].url MS
+* onsetRange.extension[Lebensphase-Beginn].valueCodeableConcept MS
+* onsetRange.extension[Lebensphase-Beginn].valueCodeableConcept.coding MS
+* onsetRange.extension[Lebensphase-Beginn].valueCodeableConcept.coding.system MS
+* onsetRange.extension[Lebensphase-Beginn].valueCodeableConcept.coding.code MS
+* abatement[x] only dateTime or Period or Age or Range
+* abatement[x] MS
+* abatement[x] ^short = "Ende"
+* abatement[x] ^definition = "Geschätztes oder tatsächliches Datum oder Alter, an dem die Erkrankung beendet wurde."
+* abatementDateTime MS
+* abatementDateTime ^short = "Ende Datum"
+* abatementDateTime ^definition = "Das Datum, an dem die Erkrankung beendet wurde."
+* abatementAge MS
+* abatementAge ^short = "Erkrankungsende als Alter"
+* abatementRange MS
+* abatementRange ^short = "Erkrankungsende als Altersbereich"
+* abatementRange.extension contains ExtensionLebensphase named Lebensphase-Ende 0..1
+* abatementRange.extension[Lebensphase-Ende] ^short = "Lebensphase des Erkrankungsendes"
+* abatementRange.extension[Lebensphase-Ende] ^comment = "Alternative Angabe, wenn genauere Eingrenzungen des Zeitraums nicht möglich sind, insbesondere im Kontext anamnestischer Diagnosen"
+* abatementRange.extension[Lebensphase-Ende].url MS
+* abatementRange.extension[Lebensphase-Ende].valueCodeableConcept MS
+* abatementRange.extension[Lebensphase-Ende].valueCodeableConcept.coding MS
+* abatementRange.extension[Lebensphase-Ende].valueCodeableConcept.coding.system MS
+* abatementRange.extension[Lebensphase-Ende].valueCodeableConcept.coding.code MS
 * recordedDate 1.. MS
 * recordedDate ^short = "Aufzeichnungsdatum"
 * insert Translation(recordedDate ^short, de-DE, Aufzeichnungsdatum)
@@ -232,11 +249,11 @@ Source: MII_PR_Diagnose_Condition
 * code.text -> "Freitextbeschreibung"
 * bodySite -> "Koerperstelle"
 * onset[x] -> "KlinischRelevanterZeitraum"
-* onsetPeriod -> "KlinischRelevanterZeitraum.Zeitraum"
-* onsetPeriod.start -> "KlinischRelevanterZeitraum.Zeitraum.von"
-* onsetPeriod.start.extension[lebensphase-von].valueCodeableConcept -> "KlinischRelevanterZeitraum.Lebensphase.von"
-* onsetPeriod.end -> "KlinischRelevanterZeitraum.Zeitraum.bis"
-* onsetPeriod.end.extension[lebensphase-bis].valueCodeableConcept -> "KlinischRelevanterZeitraum.Lebensphase.bis"
+* onsetDateTime -> "KlinischRelevanterZeitraum.Zeitraum.von"
+* onsetRange.extension[Lebensphase-Beginn].valueCodeableConcept -> "KlinischRelevanterZeitraum.Lebensphase.von"
+* abatement[x] -> "KlinischRelevanterZeitraum"
+* abatementDateTime -> "KlinischRelevanterZeitraum.Zeitraum.bis"
+* abatementRange.extension[Lebensphase-Ende].valueCodeableConcept -> "KlinischRelevanterZeitraum.Lebensphase.bis"
 * recordedDate -> "Dokumentationsdatum"
 * extension[Feststellungsdatum] -> "Feststellungsdatum"
 * note -> "Diagnoseerlaeuterung"
