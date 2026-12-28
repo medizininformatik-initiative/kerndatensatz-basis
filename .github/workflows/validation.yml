@@ -12,7 +12,7 @@ permissions:
 jobs:
   java-validation:
     name: HL7 Java validator
-    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_java_validation.yml@2700849d47c0d1a991b8780ff4b631fed8ec9eef # mii-kds-module-template dev @ 2026-11-13 (#57)
+    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_java_validation.yml@24fb6aeb5fddf946405ec79d662286adc3ec95cc # mii-kds-module-template dev @ 2026-11-13 (#57)
     with:
       ref: ${{ github.ref }}
       PATH_TO_CONFORMANCE_RESOURCES: fsh-generated/resources
